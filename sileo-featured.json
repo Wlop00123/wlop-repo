@@ -6,17 +6,17 @@
   },
   "banners": [
     {
-      "url": "https://wlop00123.github.io/wlop-repo/banner1.jpg",
+      "url": "https://wlop00123.github.io/wlop-repo/banner1.jpeg",
       "title": "Wlop备份源",
       "package": "com.wlop.ikundance"
     },
     {
-      "url": "https://wlop00123.github.io/wlop-repo/banner2.jpg",
+      "url": "https://wlop00123.github.io/wlop-repo/banner2.jpeg",
       "title": "Wlop备份源",
       "package": "com.wlop.ikundance"
     },
     {
-      "url": "https://wlop00123.github.io/wlop-repo/banner3.jpg",
+      "url": "https://wlop00123.github.io/wlop-repo/banner3.jpeg",
       "title": "Wlop备份源",
       "package": "com.wlop.ikundance"
     }
