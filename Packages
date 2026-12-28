@@ -202,3 +202,23 @@ Size: 35040
 MD5sum: 23b6e2de4b6fbcd526e98149d73e32c6
 SHA1: 1e6cb63a73a5180f57d73900159f490d5562b695
 SHA256: 659d05fccdcc886935fe3226790870f5c7e686bb68e1fe25fb22e9e5b3b6d585
+
+Package: com.wlop.dynamicseth
+Name: DynamicSeth灵动岛
+Version: 1.0.3
+Architecture: iphoneos-arm64
+Section: 系统增强
+Maintainer: wlop
+Author: Whoops
+Sponsor: wlop
+Depends: firmware (>= 15.0), firmware (<< 28.0), mobilesubstrate, preferenceloader
+Conflicts: com.whoops.dynamicseth, com.cydiabc.dynamicseth-rootless
+Replaces: com.whoops.dynamicseth
+Icon: https://wlop00123.github.io/wlop-repo/icons/dynamicseth.png
+Description: 为刘海屏（及无刘海）设备带来灵动岛体验，支持 iOS 15–26，全部功能可自定义。原作者 Whoops。
+A12: 1
+Filename: debs/com.wlop.dynamicseth_1.0.3_iphoneos-arm64.deb
+Size: 507992
+MD5sum: e48c61f042a880f2d8d0ecc93e733676
+SHA1: 3b2c884b4ce9a0e545fa75f8225c07f1811b0ce1
+SHA256: aba0db0ce8681c0dc551424dcd10299135651ea70e34ba96d0fda7dedaf236da
