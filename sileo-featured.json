@@ -1,0 +1,13 @@
+{
+  "class": "FeaturedBannersView",
+  "itemSize": "{263, 148}",
+  "itemCornerRadius": 10,
+  "banners": [
+    {
+      "url": "https://wlop00123.github.io/wlop-repo/banner.png",
+      "title": "Wlop备份源",
+      "package": "com.wlop.ikundance",
+      "hideShadow": false
+    }
+  ]
+}
