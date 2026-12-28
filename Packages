@@ -64,3 +64,99 @@ Size: 215928
 MD5sum: 285f531296103d0d63570a9772733048
 SHA1: f3702b7851a1950dd364fb5882a914c12db0ee29
 SHA256: c49cc178aab2d41fe4b9cc6e3b7a854f7cb592404625cd5c8bd6ce1da6df5a6c
+
+Package: com.wlop.hideserialnumber
+Version: 0.0.4
+Section: 系统增强
+Maintainer: wlop
+Depends: firmware (>= 12.2), mobilesubstrate, preferenceloader
+Architecture: iphoneos-arm64
+Name: HideSerialNumber隐藏序列号
+Author: ichitaso
+Sponsor: wlop
+Icon: https://wlop00123.github.io/wlop-repo/icons/hideserialnumber.png
+Description: 在“设置-关于本机”页面隐藏/伪装序列号等相关信息。
+Conflicts: byg.iosios.net.hideserialnumber
+Filename: debs/com.wlop.hideserialnumber_0.0.4_iphoneos-arm64.deb
+Size: 58600
+MD5sum: 3a95483b19586913f163a0bcb06f7a5f
+SHA1: 9256c07970419cc7377d762eff91e10d6b1f4123
+SHA256: 8de965583e225944b9e1ad79a624a9ced18b9d6558e4855117bdfd0b0d75505d
+
+Package: com.wlop.kunicondance
+Name: KunIconDance爱坤跳舞
+Description: 爱坤跳舞。触发方式：摇晃一下手机。
+Maintainer: wlop
+Author: wkk
+Section: 系统增强
+Depends: mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64e
+Version: 1.0-1
+Installed-Size: 352
+Pre-Depends: rootless-compat(>= 0.9)
+Sponsor: wlop
+Icon: https://wlop00123.github.io/wlop-repo/icons/kunicondance.png
+Conflicts: com.wkk.kunicondance
+Filename: debs/com.wlop.kunicondance_1.0-1_iphoneos-arm64e.deb
+Size: 62620
+MD5sum: fcdd566b8862b9075d6593731471c74f
+SHA1: ac5256431a3d6854a09274d9c79e2b4b47cb1101
+SHA256: 3c7e436682bdc7843c955af1f76c71ebed76aa3f7d93dffcb7670b3a8661cee4
+
+Package: com.wlop.pulloverx
+Version: 1.5
+Description: 侧边快捷唤出应用程序（侧边分屏）。
+Section: 系统增强
+Maintainer: wlop
+Depends: firmware (>= 5.0), mobilesubstrate, preferenceloader
+Replaces: com.mlgm.pulloverx.preferences
+Architecture: iphoneos-arm64e
+Name: PullOverX侧边分屏
+Author: mlgm
+Sponsor: wlop
+Icon: https://wlop00123.github.io/wlop-repo/icons/pulloverx.png
+Conflicts: com.cydiabc.pulloverx-roothide
+Filename: debs/com.wlop.pulloverx_1.5_iphoneos-arm64e.deb
+Size: 184632
+MD5sum: 5cb36ba7f4a82b068bf35e28592954da
+SHA1: 526075f33b9630a8096e840b260d7056044e6461
+SHA256: 118a1ddb9c067af38aa2b4818fa80f1cb4e9d52966cad302319b7604d7853088
+
+Package: com.wlop.lunora
+Name: Lunora玻璃状态栏
+Description: 可自定义玻璃状态栏胶囊：天气、媒体、通知和迷你 Dock。
+Maintainer: wlop
+Author: Banana
+Section: 系统增强
+Depends: firmware (>= 15.1), firmware (<< 27.0), mobilesubstrate, preferenceloader
+Conflicts: com.82flex.singlevpn, iya.banana.iphoneduoicon
+Suggests: iya.banana.audioservice (>= 1.0.4)
+Architecture: iphoneos-arm64e
+Version: 1.1.10
+Installed-Size: 6128
+Sponsor: wlop
+Icon: https://wlop00123.github.io/wlop-repo/icons/lunora.png
+Filename: debs/com.wlop.lunora_1.1.10_iphoneos-arm64e.deb
+Size: 1084064
+MD5sum: cbfeda9dfc22f7e798364d4521635d54
+SHA1: 5cc3877c2af2972536e39141472708455e09ac6f
+SHA256: ca47e580ab5cb4c015e6b1f2784d5c49962d704161292d6d44da369236213031
+
+Package: com.wlop.multitask
+Name: 一芽分屏
+Description: 可调分屏、浮动窗口和台前调度多任务，支持 iOS 15-26。
+Maintainer: wlop
+Author: Banana
+Section: 系统增强
+Depends: firmware (>= 15.0), firmware (<< 27.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport
+Architecture: iphoneos-arm64e
+Version: 0.1.11
+Installed-Size: 2832
+Sponsor: wlop
+Icon: https://wlop00123.github.io/wlop-repo/icons/multitask.png
+Conflicts: iya.banana.multitask
+Filename: debs/com.wlop.multitask_0.1.11_iphoneos-arm64e.deb
+Size: 508744
+MD5sum: ed0c3971015a8ca403b575962c592d27
+SHA1: e61fe816abaf2411e10ec13c8b0ae3359659a074
+SHA256: 1339ebca5088e4b54805306567b2a0bc054135c31f9593f143c596381f2f6938
