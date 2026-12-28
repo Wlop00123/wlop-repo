@@ -45,3 +45,22 @@ Size: 56264
 MD5sum: df3220c7058a48cb0dc759f2a3a60e28
 SHA1: 3682e8f01f1895d9cb037bf2c2eb58c718818056
 SHA256: a805eecf0e4a192545e5b3bd971b249c806b19bd424e87970d2ebf9dad43a539
+
+Package: com.wlop.eneko
+Version: 1.4-5
+Section: 系统增强
+Maintainer: wlop
+Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader
+Conflicts: love.litten.eneko, byg.iosios.net.eneko
+Architecture: iphoneos-arm64
+Installed-Size: 644
+Name: Eneko视频动态壁纸
+Author: Traurige & SINI
+Sponsor: wlop
+Icon: https://wlop00123.github.io/wlop-repo/icons/eneko.png
+Description: Eneko视频壁纸插件，非常酷炫！全中文操作。安装后去系统设置里开启，选择需要的视频壁纸，点右上角妙手回春注销生效。提醒：与灵动岛、分屏类插件可能冲突导致视频壁纸失效，请自行排查。
+Filename: debs/com.wlop.eneko_1.4-5_iphoneos-arm64.deb
+Size: 215928
+MD5sum: 285f531296103d0d63570a9772733048
+SHA1: f3702b7851a1950dd364fb5882a914c12db0ee29
+SHA256: c49cc178aab2d41fe4b9cc6e3b7a854f7cb592404625cd5c8bd6ce1da6df5a6c
