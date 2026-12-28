@@ -160,3 +160,24 @@ Size: 508744
 MD5sum: ed0c3971015a8ca403b575962c592d27
 SHA1: e61fe816abaf2411e10ec13c8b0ae3359659a074
 SHA256: 1339ebca5088e4b54805306567b2a0bc054135c31f9593f143c596381f2f6938
+
+Package: com.opa334.ccsupport
+Name: CCSupport控制中心依赖
+Version: 1.3.13-2-15+debug
+Architecture: iphoneos-arm64e
+Section: 系统依赖
+Maintainer: wlop
+Author: opa334
+Sponsor: wlop
+Depends: mobilesubstrate, firmware (>=11.0)
+Provides: com.ioscreatix.silo
+Replaces: com.ioscreatix.silo
+Conflicts: com.ioscreatix.silo
+Installed-Size: 716
+Icon: https://wlop00123.github.io/wlop-repo/icons/ccsupport.png
+Description: 控制中心模块支持依赖：一芽分屏等插件需要的系统依赖，支持第三方控制中心模块。原作者 opa334。
+Filename: debs/com.opa334.ccsupport_1.3.13-2-15+debug_iphoneos-arm64e.deb
+Size: 73552
+MD5sum: 913a0e1d8a7c2c052eaa8325e3254c4d
+SHA1: f1412d77db078091e618f01c8c952a2b004f1e37
+SHA256: c8bf8f89a9d5d6d909ea607d806030414dc2b97cee5aa291da1a1916e1445a69
