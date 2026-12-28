@@ -1,0 +1,30 @@
+Package: com.wlop.ikundance
+Version: 1.0.6
+Architecture: iphoneos-arm64e
+Maintainer: Wlop
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.wlop.ikundance_1.0.6_iphoneos-arm64e.deb
+Size: 443996
+MD5sum: edba7199fd95943d1102346176bc859f
+SHA1: 74d5ae618dfd0eea02f54aa22395e93b605222fa
+SHA256: 908ae6ba7af869c1a21df8f96bbc42cf62c5230f41d71a97d4ae4a007b88a371
+Section: Tweaks
+Description: 微信跳舞桌宠：绿幕抠像85帧循环、全屏拖动、捏合缩放、双击变小、长按隐藏。by Wlop，开源免费，付费就是被骗了。
+Author: Wlop
+Name: ikun跳舞
+
+Package: com.wlop.ikundance
+Version: 1.0.6
+Architecture: iphoneos-arm64
+Maintainer: Wlop
+Depends: mobilesubstrate
+Filename: debs/com.wlop.ikundance_1.0.6_iphoneos-arm64.deb
+Size: 443842
+MD5sum: bacd73fe9b0ebbed29bc5d03f7c505bd
+SHA1: 287cd513b45a097e9fdf3b9d5d04976372dd20fa
+SHA256: 6320a1af12dec5b79a3776e1a82b7c6b9134b64d85e7bd6cc1685a51a91ef313
+Section: Tweaks
+Description: 微信跳舞桌宠 by Wlop，开源免费
+Author: Wlop
+Name: ikun跳舞
+

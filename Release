@@ -1,0 +1,8 @@
+Origin: Wlop备份源
+Label: Wlop备份源
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm64 iphoneos-arm64e
+Components: main
+Description: Wlop 越狱源 - ikun跳舞等插件，开源免费
