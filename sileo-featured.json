@@ -1,24 +1,25 @@
 {
   "class": "FeaturedBannersView",
-  "itemSize": {
-    "width": 358,
-    "height": 179
-  },
+  "itemSize": "{358, 179}",
+  "itemCornerRadius": 10,
   "banners": [
     {
       "url": "https://wlop00123.github.io/wlop-repo/banner1.jpeg",
       "title": "Wlop备份源",
-      "package": "com.wlop.ikundance"
+      "package": "com.wlop.ikundance",
+      "hideShadow": false
     },
     {
       "url": "https://wlop00123.github.io/wlop-repo/banner2.jpeg",
       "title": "Wlop备份源",
-      "package": "com.wlop.ikundance"
+      "package": "com.wlop.ikundance",
+      "hideShadow": false
     },
     {
       "url": "https://wlop00123.github.io/wlop-repo/banner3.jpeg",
       "title": "Wlop备份源",
-      "package": "com.wlop.ikundance"
+      "package": "com.wlop.ikundance",
+      "hideShadow": false
     }
   ]
 }
