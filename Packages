@@ -263,3 +263,21 @@ Size: 1171192
 MD5sum: 1758e6f8da73f2e60fb4fbb19ff87d01
 SHA1: d46a417150416393be757fb67ee679799ea2841d
 SHA256: bba1e6fa609dd58722da18db80863ed230777c136a1aab71a79a7216b5a96ce4
+
+Package: com.wlop.settingsrevamp
+Name: SettingsRevamp设置美化
+Version: 3.0.1
+Architecture: iphoneos-arm64e
+Section: 系统增强
+Maintainer: wlop
+Author: SOPPPra
+Sponsor: wlop
+Depends: mobilesubstrate, preferenceloader, com.mrgcgamer.libgcuniversal, firmware (>= 14)
+Conflicts: xyz.cypwn.settingsrevamp, com.creaturecoding.shuffle, com.trappledestek.ikset, pro.ikghd.iksettings, xyz.cypwn.settingswidgets, org.mr.settingswidgets, com.trappledestek.settingswidgets, com.shepgoba.settingswidgets, zb.preferenceloader
+Icon: https://wlop00123.github.io/wlop-repo/icons/settingsrevamp.png
+Description: 自定义系统设置页面，可调整背景、横幅、颜色、标签与分组整理。
+Filename: debs/com.wlop.settingsrevamp_3.0.1_iphoneos-arm64e.deb
+Size: 228944
+MD5sum: 9249325de8331ee9a2133f0330237f3c
+SHA1: 4a15f7df31089450e32e0080f1cd2e5116d68153
+SHA256: 543dc24a0b74cdb1a52d69e483a3fe478cdf4060e2e1e2ba82334bf4149d88cd
