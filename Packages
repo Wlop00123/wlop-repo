@@ -339,3 +339,22 @@ Size: 41850
 MD5sum: 6bd6064bf5796ee6fad283c15125fb3b
 SHA1: bb4f6645c5db25c1b12ff032fe95ddbd94216c10
 SHA256: 50d5827af20bdba75fef8d8679cc91c2643ab68ff33268a43b6bea32e51838a5
+
+Package: com.wlop.qqmusicdesktoplyrics
+Name: 桌面歌词
+Version: 0.3.9~b1
+Architecture: iphoneos-arm64
+Section: 系统增强
+Maintainer: wlop
+Author: Brend0n
+Sponsor: wlop
+Depends: mobilesubstrate, com.rpetrich.rocketbootstrap (>= 1.1.0) | firmware (>= 15.0), preferenceloader
+Conflicts: com.brend0n.qqmusicdesktoplyrics
+Installed-Size: 2748
+Icon: https://wlop00123.github.io/wlop-repo/icons/qqmusicdesktoplyrics.png
+Description: 桌面歌词，任意位置显示，支持QQ音乐、网易云音乐、酷狗音乐、酷我音乐、咪咕音乐。原作者 Brend0n。
+Filename: debs/com.wlop.qqmusicdesktoplyrics_0.3.9~b1_iphoneos-arm64.deb
+Size: 623084
+MD5sum: 48b4549c1c4d2202d309c9844122d493
+SHA1: 38cc7f1d14b754a37c94f54c0504853747f50d7c
+SHA256: 0fd6baf0521668b1b3182bb2bfa55adb31bcb19ce5175416958b96691b61a9c7
