@@ -174,13 +174,12 @@ Provides: com.ioscreatix.silo
 Replaces: com.ioscreatix.silo
 Conflicts: com.ioscreatix.silo
 Installed-Size: 716
-Icon: https://wlop00123.github.io/wlop-repo/icons/ccsupport.png
 Description: 控制中心模块支持依赖：一芽分屏等插件需要的系统依赖，支持第三方控制中心模块。原作者 opa334。
 Filename: debs/com.opa334.ccsupport_1.3.13-2-15+debug_iphoneos-arm64e.deb
-Size: 73552
-MD5sum: 913a0e1d8a7c2c052eaa8325e3254c4d
-SHA1: f1412d77db078091e618f01c8c952a2b004f1e37
-SHA256: c8bf8f89a9d5d6d909ea607d806030414dc2b97cee5aa291da1a1916e1445a69
+Size: 73532
+MD5sum: 61e15e32cf8e6d1e4e9e1aca57cf0bc3
+SHA1: 3f58c92f876ad4e66fc82606ed24644a28a91c76
+SHA256: 921def752556b072c9ccd413e62337ca47927b56e2b8325a2e53fe97079e2927
 
 Package: ai.akemi.appsyncunified
 Name: AppSync Unified签名依赖
@@ -195,13 +194,12 @@ Provides: appsync, net.angelxwind.appsyncunified
 Replaces: us.hackulo.appsync50, net.angelxwind.appsyncunified
 Conflicts: us.hackulo.appsync50, us.hackulo.appsync50plus, com.hackyouriphone.appsync7, com.teiron.ppsync, appsync50plus2.25pp, com.linusyang.appsync, com.sull.appsyncunified, com.sull.appsyncunifiedbeta, com.xsellize.appsync50, com.xsellize.appsync50plus, appsync50plus.178, appsync50plus2.178, cydia.net.angelxwind.appsyncunified, com.ifucker.appsync, com.sexyphonetech.appsyncunified, appsyncunifiedofficial, org.digbick.asufixed, cn.mingmei.asu623517234615234813, technology.goated.appsync, technology.goated.appsyncunified, vaginalfisting.appsynctool, science.xnu.substitute, akemi.appsink, akemi.appsyncunifed, akemi.appsyncunifed2, akemi.appsyncunifedpatched, appsyncpatched, appsyncrootless, weaponized.autism.technology.appsyncunified, ellekit (<< 1.1)
 Installed-Size: 700
-Icon: https://wlop00123.github.io/wlop-repo/icons/appsyncunified.png
 Description: 允许安装未签名/伪签名的 iOS 应用，常用系统依赖。支持固件 5.0–18.2。原作者 Karen/あけみ、Linus Yang。
 Filename: debs/ai.akemi.appsyncunified_116.0_iphoneos-arm64e.deb
-Size: 35040
-MD5sum: 23b6e2de4b6fbcd526e98149d73e32c6
-SHA1: 1e6cb63a73a5180f57d73900159f490d5562b695
-SHA256: 659d05fccdcc886935fe3226790870f5c7e686bb68e1fe25fb22e9e5b3b6d585
+Size: 35028
+MD5sum: 6b1b50287051a520507de5edaa8a5416
+SHA1: 96d4c777e79cf784cb20f73f619409cfdfeaf253
+SHA256: 3bcf97e1078ae3b0c4a9716940522627c31313d168a82e22bea7b242bc65b3e2
 
 Package: com.wlop.dynamicseth
 Name: DynamicSeth灵动岛
@@ -293,14 +291,13 @@ Sponsor: wlop
 Depends: firmware (>= 14.0) | ws.hbang.alderis, firmware (>= 12.0)
 Provides: com.mrgcgamer.libgcimagepicker, com.mrgcgamer.libgccolorpicker
 Installed-Size: 380
-Icon: https://wlop00123.github.io/wlop-repo/icons/libgcuniversal.png
 Description: 设置美化等插件需要的通用依赖库，提供颜色选择、图片选择等功能。原作者 MrGcGamer。
 Tag: role::developer
 Filename: debs/com.mrgcgamer.libgcuniversal_1.7.0_iphoneos-arm64e.deb
-Size: 60932
-MD5sum: 598f913dd8eac54d127f9c50a65e9c48
-SHA1: ff83bc6ed03749fcb9139ba28b85a7655a6edfef
-SHA256: cf3547c9dcd9749663b88a0310ca15171bcaf54c29df9b0bcd1e5d6a66bb937f
+Size: 53072
+MD5sum: 163176b54ec501439163c5c2d1633aeb
+SHA1: c491291147d9e377db001afa83ffb2624ce2f664
+SHA256: d9a9bba7a2ccde8f9c8bdd115e222983d7003b096305323157851872d71a4036
 
 Package: com.wlop.n95
 Name: N95专辑封面遮罩
