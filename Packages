@@ -221,26 +221,6 @@ MD5sum: e48c61f042a880f2d8d0ecc93e733676
 SHA1: 3b2c884b4ce9a0e545fa75f8225c07f1811b0ce1
 SHA256: aba0db0ce8681c0dc551424dcd10299135651ea70e34ba96d0fda7dedaf236da
 
-Package: dev.px86.encore-lite
-Name: Encore Lite低系统装新应用
-Version: 0.5.6
-Architecture: iphoneos-arm64e
-Section: 系统增强
-Maintainer: wlop
-Author: px86
-Sponsor: wlop
-Depends: firmware (>= 16.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
-Conflicts: dev.px86.encore-lite17
-Replaces: dev.px86.encore-lite17
-Installed-Size: 44034
-Icon: https://wlop00123.github.io/wlop-repo/icons/encore-lite.png
-Description: 运行需要更高 iOS 版本的 App Store 应用，最高支持到 iOS 18。像平常一样从 App Store 获取应用，Encore Lite 会让 iPhone 能安装它，并在手机上适配好让它打开。每次安装或更新后需要等一会儿适配，提前打开应用会提示。不是所有应用都能用。原作者 px86。
-Filename: debs/dev.px86.encore-lite_0.5.6_iphoneos-arm64e.deb
-Size: 5909328
-MD5sum: 8c061129ee10321b5232d7142aa5ee7a
-SHA1: aa13c28c0ad34cb25810314dbdd5791f8307a441
-SHA256: 513f02aad2af82bdbd26a41d0e04b96b8aca35360692a4c947ec841b50bf7793
-
 Package: com.wlop.fadecraft
 Name: 熄屏幻术
 Version: 1.0.5
@@ -391,3 +371,23 @@ Size: 58740
 MD5sum: 415ea067de4ac214889270f6cd433412
 SHA1: 4a564c5b92e027ba14ded7aa3cf22f4410dd4129
 SHA256: 852309a45f713e7e51f70a5ded5809f03c2d3bc21c162c7d5d18cb0b4d406472
+
+Package: dev.px86.encore-lite
+Name: Encore Lite低系统装新应用
+Version: 0.5.7
+Architecture: iphoneos-arm64e
+Section: 系统增强
+Maintainer: wlop
+Author: px86
+Sponsor: wlop
+Depends: firmware (>= 16.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Installed-Size: 44034
+Icon: https://wlop00123.github.io/wlop-repo/icons/encore-lite.png
+Description: 运行需要更高 iOS 版本的 App Store 应用，最高支持到 iOS 18。像平常一样从 App Store 获取应用，Encore Lite 会让 iPhone 能安装它，并在手机上适配好让它打开。每次安装或更新后需要等一会儿适配，提前打开应用会提示。不是所有应用都能用。原作者 px86。
+Filename: debs/dev.px86.encore-lite_0.5.7_iphoneos-arm64e.deb
+Size: 6136964
+MD5sum: b8a215256a7e21c958f2911a51e2918d
+SHA1: 1ea66d6352f049ae2fea949dedc86343f41cb9e4
+SHA256: 32758b8e7bb8119d448ce663701de24e077d338dee50095f48ba4eb1aceff2b0
