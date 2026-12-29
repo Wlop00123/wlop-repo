@@ -301,3 +301,41 @@ Size: 60932
 MD5sum: 598f913dd8eac54d127f9c50a65e9c48
 SHA1: ff83bc6ed03749fcb9139ba28b85a7655a6edfef
 SHA256: cf3547c9dcd9749663b88a0310ca15171bcaf54c29df9b0bcd1e5d6a66bb937f
+
+Package: com.wlop.n95
+Name: N95专辑封面遮罩
+Version: 4.4
+Architecture: iphoneos-arm64
+Section: 系统增强
+Maintainer: wlop
+Author: Ethan Whited
+Sponsor: wlop
+Depends: mobilesubstrate
+Conflicts: com.axs.n95
+Installed-Size: 15096
+Icon: https://wlop00123.github.io/wlop-repo/icons/n95.png
+Description: 给音乐应用的专辑封面套用各种形状遮罩，多种样式可选。原作者 Ethan Whited。
+Filename: debs/com.wlop.n95_4.4_iphoneos-arm64.deb
+Size: 5778418
+MD5sum: edc2c66fcf866de7851203a897b44f28
+SHA1: 217ab146c3ea463ec98b2c99f18f5493cc72bacc
+SHA256: 3636f295272d02cf62a7c7ca5b5a2d8cf09df98c77a7829d28508c60aa7e4545
+
+Package: com.wlop.artworkspinner
+Name: 旋转专辑插图
+Version: 1.6
+Architecture: iphoneos-arm64
+Section: 系统增强
+Maintainer: wlop
+Author: Lessica
+Sponsor: wlop
+Depends: firmware (>= 14.0), mobilesubstrate
+Conflicts: com.82flex.artworkspinner
+Installed-Size: 424
+Icon: https://wlop00123.github.io/wlop-repo/icons/artworkspinner.png
+Description: 旋转专辑封面，支持灵动岛、控制中心、锁屏界面播放，可配合本源 N95 使用。原作者 Lessica。
+Filename: debs/com.wlop.artworkspinner_1.6_iphoneos-arm64.deb
+Size: 41850
+MD5sum: 6bd6064bf5796ee6fad283c15125fb3b
+SHA1: bb4f6645c5db25c1b12ff032fe95ddbd94216c10
+SHA256: 50d5827af20bdba75fef8d8679cc91c2643ab68ff33268a43b6bea32e51838a5
