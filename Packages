@@ -355,3 +355,22 @@ Size: 623084
 MD5sum: 48b4549c1c4d2202d309c9844122d493
 SHA1: 38cc7f1d14b754a37c94f54c0504853747f50d7c
 SHA256: 0fd6baf0521668b1b3182bb2bfa55adb31bcb19ce5175416958b96691b61a9c7
+
+Package: com.wlop.dynamicnotch
+Name: 动态刘海
+Version: 0.1.5
+Architecture: iphoneos-arm64e
+Section: 系统增强
+Maintainer: wlop
+Author: Banana
+Sponsor: wlop
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<< 27.0), iya.banana.audioservice (>= 1.0.4)
+Conflicts: iya.banana.dynamicnotch, com.dth.dynamicnotch, com.dth.dynamicnotch-rootless, com.dth.dynamicnotch-roothide
+Installed-Size: 1548
+Icon: https://wlop00123.github.io/wlop-repo/icons/dynamicnotch.png
+Description: 刘海活动、通知与可调玻璃效果，支持系统 15–26。原作者 Banana。
+Filename: debs/com.wlop.dynamicnotch_0.1.5_iphoneos-arm64e.deb
+Size: 263672
+MD5sum: 27baf37fca6ff3145cb112a0a81c500a
+SHA1: 6e3c23b274370cb3f9c81c64e3fe09f9598562bd
+SHA256: 96c077f7bf727bb98520fdd91644148a5bec9f2dcf9a0f607b6b4291f6c52134
