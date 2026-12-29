@@ -281,3 +281,23 @@ Size: 228944
 MD5sum: 9249325de8331ee9a2133f0330237f3c
 SHA1: 4a15f7df31089450e32e0080f1cd2e5116d68153
 SHA256: 543dc24a0b74cdb1a52d69e483a3fe478cdf4060e2e1e2ba82334bf4149d88cd
+
+Package: com.mrgcgamer.libgcuniversal
+Name: LibGcUniversal依赖
+Version: 1.7.0
+Architecture: iphoneos-arm64e
+Section: 系统依赖
+Maintainer: wlop
+Author: MrGcGamer
+Sponsor: wlop
+Depends: firmware (>= 14.0) | ws.hbang.alderis, firmware (>= 12.0)
+Provides: com.mrgcgamer.libgcimagepicker, com.mrgcgamer.libgccolorpicker
+Installed-Size: 380
+Icon: https://wlop00123.github.io/wlop-repo/icons/libgcuniversal.png
+Description: 设置美化等插件需要的通用依赖库，提供颜色选择、图片选择等功能。原作者 MrGcGamer。
+Tag: role::developer
+Filename: debs/com.mrgcgamer.libgcuniversal_1.7.0_iphoneos-arm64e.deb
+Size: 60932
+MD5sum: 598f913dd8eac54d127f9c50a65e9c48
+SHA1: ff83bc6ed03749fcb9139ba28b85a7655a6edfef
+SHA256: cf3547c9dcd9749663b88a0310ca15171bcaf54c29df9b0bcd1e5d6a66bb937f
