@@ -1,32 +1,32 @@
 Package: com.wlop.ikundance
+Name: ikun跳舞
 Version: 1.0.7
 Architecture: iphoneos-arm64e
+Description: 微信跳舞桌宠：绿幕抠像85帧循环、全屏拖动、捏合缩放、双击变小、长按隐藏。修复卡住不动。by Wlop，开源免费，付费就是被骗了。
 Maintainer: Wlop
+Author: Wlop
+Section: 自研插件
 Depends: mobilesubstrate (>= 0.9.5000)
 Filename: debs/com.wlop.ikundance_1.0.7_iphoneos-arm64e.deb
 Size: 449650
 MD5sum: 88bc20fe96a5cba9d1b172760461edff
 SHA1: a03e5c8ad5dfee96762d68f0efbf1700c4e2527f
 SHA256: a7f43edb1d383ff7bb5134f02e468c66e0712567e9a9e9775c69d4fd9216de29
-Section: 自研插件
-Description: 微信跳舞桌宠：绿幕抠像85帧循环、全屏拖动、捏合缩放、双击变小、长按隐藏。修复卡住不动。by Wlop，开源免费，付费就是被骗了。
-Author: Wlop
-Name: ikun跳舞
 
 Package: com.wlop.ikundance
+Name: ikun跳舞
 Version: 1.0.7
 Architecture: iphoneos-arm64
+Description: 微信跳舞桌宠：绿幕抠像85帧循环、全屏拖动、捏合缩放、双击变小、长按隐藏。修复卡住不动。by Wlop，开源免费，付费就是被骗了。
 Maintainer: Wlop
+Author: Wlop
+Section: 自研插件
 Depends: mobilesubstrate (>= 0.9.5000)
 Filename: debs/com.wlop.ikundance_1.0.7_iphoneos-arm64.deb
 Size: 449652
 MD5sum: e392dbefe86e48834f326fdffc0e5f43
 SHA1: 7d9196199bac816651189547166d2b3333a6cc0c
 SHA256: 31b03f877b682d36733c3edb9bd77f7a530430be8154fc853196d32d2f64d0cd
-Section: 自研插件
-Description: 微信跳舞桌宠：绿幕抠像85帧循环、全屏拖动、捏合缩放、双击变小、长按隐藏。修复卡住不动。by Wlop，开源免费，付费就是被骗了。
-Author: Wlop
-Name: ikun跳舞
 
 Package: com.wlop.milkyway2
 Version: 1.3
@@ -374,20 +374,20 @@ SHA256: 852309a45f713e7e51f70a5ded5809f03c2d3bc21c162c7d5d18cb0b4d406472
 
 Package: dev.px86.encore-lite
 Name: Encore Lite低系统装新应用
-Version: 0.5.7
+Version: 0.6.8
 Architecture: iphoneos-arm64e
 Section: 系统增强
 Maintainer: wlop
 Author: px86
-Sponsor: wlop
-Depends: firmware (>= 16.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
 Conflicts: dev.px86.encore-lite17
 Replaces: dev.px86.encore-lite17
-Installed-Size: 44034
+Description: 运行需要更高 iOS 版本的 App Store 应用，最高支持到 iOS 27。像平常一样从 App Store 获取应用，Encore Lite 会让 iPhone 能安装它，并在手机上适配好让它打开。每次安装或更新后需要等一会儿适配，提前打开应用会提示。不是所有应用都能用。原作者 px86。
+Sponsor: wlop
 Icon: https://wlop00123.github.io/wlop-repo/icons/encore-lite.png
-Description: 运行需要更高 iOS 版本的 App Store 应用，最高支持到 iOS 18。像平常一样从 App Store 获取应用，Encore Lite 会让 iPhone 能安装它，并在手机上适配好让它打开。每次安装或更新后需要等一会儿适配，提前打开应用会提示。不是所有应用都能用。原作者 px86。
-Filename: debs/dev.px86.encore-lite_0.5.7_iphoneos-arm64e.deb
-Size: 6136964
-MD5sum: b8a215256a7e21c958f2911a51e2918d
-SHA1: 1ea66d6352f049ae2fea949dedc86343f41cb9e4
-SHA256: 32758b8e7bb8119d448ce663701de24e077d338dee50095f48ba4eb1aceff2b0
+Installed-Size: 78877
+Filename: debs/dev.px86.encore-lite_0.6.8_iphoneos-arm64e.deb
+Size: 10180020
+MD5sum: 69e8705070f0f96a297c385fa18b0eb9
+SHA1: 79737af97945afb99a4645e1c41f1af05965ae60
+SHA256: e3003592dfc638eb5660e08d0be5603be329e8b2a5bc7603d78cca554798719b
