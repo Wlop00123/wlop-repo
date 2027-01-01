@@ -6490,5 +6490,229 @@
     "oof_n": 3449
    }
   }
+ },
+ "kalshi_consensus": {
+  "strategy": "kalshi_consensus",
+  "components": [
+   "momentum_60s",
+   "previous_horizon_result",
+   "trend_ma5_ma20"
+  ],
+  "rule": "model direction + at least 2/3 consensus agree + win_estimate>=50%",
+  "note": "Kalshi合约价35-57c甜区在HiBT固定80%支付率下无对应物, 未移植; 走步5折OOF+nested Platt, 不重叠样本, 支付率80%保本55.56%",
+  "horizons": {
+   "3": {
+    "baseline_model_ge50": {
+     "n": 34506,
+     "coverage": 1.0,
+     "win_rate": 0.5255,
+     "win_ci95": [
+      0.5203,
+      0.5308
+     ],
+     "ev_per_trade": -0.054,
+     "avg_win_estimate": 0.5256
+    },
+    "consensus_2of3_model_ge50": {
+     "n": 9813,
+     "coverage": 0.2844,
+     "win_rate": 0.4969,
+     "win_ci95": [
+      0.487,
+      0.5068
+     ],
+     "ev_per_trade": -0.1056,
+     "avg_win_estimate": 0.5159
+    },
+    "consensus_3of3_model_ge50": {
+     "n": 1459,
+     "coverage": 0.0423,
+     "win_rate": 0.4907,
+     "win_ci95": [
+      0.4652,
+      0.5164
+     ],
+     "ev_per_trade": -0.1167,
+     "avg_win_estimate": 0.5111
+    },
+    "consensus_2of3_model_ge5556": {
+     "n": 67,
+     "coverage": 0.0019,
+     "win_rate": 0.4478,
+     "win_ci95": [
+      0.3348,
+      0.5664
+     ],
+     "ev_per_trade": -0.194,
+     "avg_win_estimate": 0.5787
+    },
+    "consensus_majority_alone": {
+     "n": 34426,
+     "coverage": 0.9977,
+     "win_rate": 0.4724,
+     "ev_per_trade": -0.1496
+    },
+    "oof_n": 34506
+   },
+   "5": {
+    "baseline_model_ge50": {
+     "n": 20704,
+     "coverage": 1.0,
+     "win_rate": 0.5269,
+     "win_ci95": [
+      0.5201,
+      0.5337
+     ],
+     "ev_per_trade": -0.0516,
+     "avg_win_estimate": 0.5246
+    },
+    "consensus_2of3_model_ge50": {
+     "n": 5288,
+     "coverage": 0.2554,
+     "win_rate": 0.5061,
+     "win_ci95": [
+      0.4926,
+      0.5195
+     ],
+     "ev_per_trade": -0.0891,
+     "avg_win_estimate": 0.5143
+    },
+    "consensus_3of3_model_ge50": {
+     "n": 842,
+     "coverage": 0.0407,
+     "win_rate": 0.519,
+     "win_ci95": [
+      0.4852,
+      0.5526
+     ],
+     "ev_per_trade": -0.0658,
+     "avg_win_estimate": 0.5097
+    },
+    "consensus_2of3_model_ge5556": {
+     "n": 38,
+     "coverage": 0.0018,
+     "win_rate": 0.3947,
+     "win_ci95": [
+      0.256,
+      0.5528
+     ],
+     "ev_per_trade": -0.2895,
+     "avg_win_estimate": 0.5791
+    },
+    "consensus_majority_alone": {
+     "n": 20648,
+     "coverage": 0.9973,
+     "win_rate": 0.4762,
+     "ev_per_trade": -0.1428
+    },
+    "oof_n": 20704
+   },
+   "10": {
+    "baseline_model_ge50": {
+     "n": 10352,
+     "coverage": 1.0,
+     "win_rate": 0.5222,
+     "win_ci95": [
+      0.5126,
+      0.5318
+     ],
+     "ev_per_trade": -0.06,
+     "avg_win_estimate": 0.5262
+    },
+    "consensus_2of3_model_ge50": {
+     "n": 3031,
+     "coverage": 0.2928,
+     "win_rate": 0.5068,
+     "win_ci95": [
+      0.489,
+      0.5245
+     ],
+     "ev_per_trade": -0.0878,
+     "avg_win_estimate": 0.5207
+    },
+    "consensus_3of3_model_ge50": {
+     "n": 964,
+     "coverage": 0.0931,
+     "win_rate": 0.4917,
+     "win_ci95": [
+      0.4602,
+      0.5232
+     ],
+     "ev_per_trade": -0.1149,
+     "avg_win_estimate": 0.5227
+    },
+    "consensus_2of3_model_ge5556": {
+     "n": 7,
+     "coverage": 0.0007,
+     "win_rate": 0.7143,
+     "win_ci95": [
+      0.3589,
+      0.9178
+     ],
+     "ev_per_trade": 0.2857,
+     "avg_win_estimate": 0.5626
+    },
+    "consensus_majority_alone": {
+     "n": 10334,
+     "coverage": 0.9983,
+     "win_rate": 0.4816,
+     "ev_per_trade": -0.1331
+    },
+    "oof_n": 10352
+   },
+   "30": {
+    "baseline_model_ge50": {
+     "n": 3449,
+     "coverage": 1.0,
+     "win_rate": 0.5196,
+     "win_ci95": [
+      0.5029,
+      0.5362
+     ],
+     "ev_per_trade": -0.0648,
+     "avg_win_estimate": 0.5284
+    },
+    "consensus_2of3_model_ge50": {
+     "n": 1519,
+     "coverage": 0.4404,
+     "win_rate": 0.5221,
+     "win_ci95": [
+      0.4969,
+      0.5471
+     ],
+     "ev_per_trade": -0.0603,
+     "avg_win_estimate": 0.5295
+    },
+    "consensus_3of3_model_ge50": {
+     "n": 533,
+     "coverage": 0.1545,
+     "win_rate": 0.5122,
+     "win_ci95": [
+      0.4698,
+      0.5544
+     ],
+     "ev_per_trade": -0.078,
+     "avg_win_estimate": 0.5297
+    },
+    "consensus_2of3_model_ge5556": {
+     "n": 285,
+     "coverage": 0.0826,
+     "win_rate": 0.5333,
+     "win_ci95": [
+      0.4754,
+      0.5904
+     ],
+     "ev_per_trade": -0.04,
+     "avg_win_estimate": 0.5864
+    },
+    "consensus_majority_alone": {
+     "n": 3446,
+     "coverage": 0.9991,
+     "win_rate": 0.4997,
+     "ev_per_trade": -0.1005
+    },
+    "oof_n": 3449
+   }
+  }
  }
 }
