@@ -475,6 +475,47 @@ Size: 10982324
 MD5sum: 2d59ccbecf750e3a4a6f4c1fe63904a4
 SHA1: 2d38b4e3c8ba8331c82b8f937da520748a47f498
 SHA256: cf4ccb609972f560572541450e1f10c8673432225562c017370aa5f9f9cf577a
+
+Package: dev.px86.encore-lite
+Name: Encore Lite低系统装新应用
+Version: 0.6.13
+Architecture: iphoneos-arm64e
+Section: 系统增强
+Maintainer: wlop
+Author: px86
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Description: 运行需要更高 iOS 版本的 App Store 应用，最高支持到 iOS 27。像平常一样从 App Store 获取应用，Encore Lite 会让 iPhone 能安装它，并在手机上适配好让它打开。每次安装或更新后需要等一会儿适配，提前打开应用会提示。不是所有应用都能用。原作者 px86。
+Sponsor: wlop
+Icon: https://wlop00123.github.io/wlop-repo/icons/encore-lite.png
+Installed-Size: 86031
+Filename: debs/dev.px86.encore-lite_0.6.13_iphoneos-arm64e.deb
+Size: 10992224
+MD5sum: c350f9c369f0ab697a216d24aedf5a63
+SHA1: 140fdbd93b048a4648048d2dbd2c4a75be3b1da1
+SHA256: c1e90d4af4407e29c7a4d09a510fb46790a750c65c1962f393241483feaa8749
+
+Package: dev.px86.encore-lite
+Name: Encore Lite低系统装新应用
+Version: 0.6.14
+Architecture: iphoneos-arm64e
+Section: 系统增强
+Maintainer: wlop
+Author: px86
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Description: 运行需要更高 iOS 版本的 App Store 应用，最高支持到 iOS 27。像平常一样从 App Store 获取应用，Encore Lite 会让 iPhone 能安装它，并在手机上适配好让它打开。每次安装或更新后需要等一会儿适配，提前打开应用会提示。不是所有应用都能用。原作者 px86。
+Sponsor: wlop
+Icon: https://wlop00123.github.io/wlop-repo/icons/encore-lite.png
+Installed-Size: 86032
+Filename: debs/dev.px86.encore-lite_0.6.14_iphoneos-arm64e.deb
+Size: 10995760
+MD5sum: ecd5a352aab6925ebd8cd866b041f11f
+SHA1: cd12aa744db080820c8798c9b4afbca1fc48c8c8
+SHA256: 769f2bac67662371dbf8f2cd9eff8b792ef18df57c37938712868c773a14c3e7
+
 Package: com.wlop.mobileuse
 Name: Mobile Use智能体操控
 Version: 1.1
