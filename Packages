@@ -494,3 +494,110 @@ MD5sum: 271ccc5e0df3dae55367f701b3f27781
 SHA1: c6e72aea465015afd4ac3ff308860e23d246e0f8
 SHA256: cdcf45e1a62d047be78524080e166cbda62c7cf818265bb5b93031c45e8fb418
 
+Package: ldid
+Name: ldid签名依赖
+Version: 2.1.5-procursus7
+Architecture: iphoneos-arm64e
+Section: 系统依赖
+Maintainer: wlop
+Author: Jay Freeman (saurik)
+Sponsor: wlop
+Depends: roothide (>= 0.0.6), libiosexec1 (>= 1.3.1), libssl3, libplist3 (>= 2.2.0)
+Installed-Size: 220
+Description: 给 Mach-O 文件做伪代码签名的工具依赖，Mobile Use 等插件需要。原作者 Jay Freeman (saurik)，来源 roothide 官方 Procursus 源。
+Filename: debs/ldid_2.1.5-procursus7_iphoneos-arm64e.deb
+Size: 69280
+MD5sum: d8e11b18b46b58fe7fbf90aea2e3df9d
+SHA1: 1b159e794d450f69eb859970c2ba9bd30ddc8276
+SHA256: f0c6980f24883215c537465e916886e4e1a6711c4ea579ef8f2febdc1da04508
+
+Package: roothide
+Name: roothide核心依赖
+Version: 0.1.0
+Architecture: iphoneos-arm64e
+Section: 系统依赖
+Maintainer: wlop
+Author: roothide
+Sponsor: wlop
+Essential: yes
+Installed-Size: 936
+Description: roothide 越狱核心依赖包。原作者 roothide，来源 roothide 官方 Procursus 源。
+Filename: debs/roothide_0.1.0_iphoneos-arm64e.deb
+Size: 45958
+MD5sum: 0cb4b4c448255bc3e3df1cef4d4501ba
+SHA1: eb5974c63b405e323f6aad922599eb8a64d6259c
+SHA256: 10e87fe2873e1c38f77d2313efe18d98ad21710c32bda9ea933fd8730b1e16e2
+
+Package: libiosexec1
+Name: libiosexec依赖
+Version: 1.3.1-2
+Architecture: iphoneos-arm64e
+Section: 系统依赖
+Maintainer: wlop
+Author: RootHide
+Sponsor: wlop
+Essential: yes
+Depends: roothide (>= 0.1.0)
+Installed-Size: 76
+Description: 支持 shell 脚本执行的 execve 兼容层依赖。来源 roothide 官方 Procursus 源。
+Filename: debs/libiosexec1_1.3.1-2_iphoneos-arm64e.deb
+Size: 9340
+MD5sum: 3bab201e1c828c2e82195be429e84d51
+SHA1: 68c8e77f75913adcabb0d55d631cf65fef6cea90
+SHA256: dd918965e61e0e64c7c7cf760ccf71b85952f119138a3c7a390551aa8aad072b
+
+Package: libssl3
+Name: libssl3加密库依赖
+Version: 3.0.8
+Architecture: iphoneos-arm64e
+Section: 系统依赖
+Maintainer: wlop
+Author: RootHide
+Sponsor: wlop
+Depends: roothide (>= 0.0.6), libiosexec1 (>= 1.3.1), ca-certificates
+Installed-Size: 4016
+Description: OpenSSL 共享库依赖，提供 SSL/TLS 加密功能。来源 roothide 官方 Procursus 源。
+Filename: debs/libssl3_3.0.8_iphoneos-arm64e.deb
+Size: 1482902
+MD5sum: c46de2d1f49b78be95cae406f0eaaa54
+SHA1: d177e28fc45ec2d115c912be805de3713284a2b7
+SHA256: 97ea1b91ca8a57eff73ce8789df6996a2e5c0d053c17e49bd04a247e73dec3e7
+
+Package: libplist3
+Name: libplist3依赖
+Version: 2.2.0+git20230130.4b50a5a
+Architecture: iphoneos-arm64e
+Section: 系统依赖
+Maintainer: wlop
+Author: RootHide
+Sponsor: wlop
+Depends: roothide (>= 0.0.6), libiosexec1 (>= 1.3.1)
+Provides: libplist (= 99)
+Replaces: libplist
+Conflicts: libplist
+Installed-Size: 132
+Description: 处理 Apple 二进制与 XML 属性列表的库依赖。来源 roothide 官方 Procursus 源。
+Filename: debs/libplist3_2.2.0+git20230130.4b50a5a_iphoneos-arm64e.deb
+Size: 39050
+MD5sum: b3036d22dc79216547e6dd94711de2fd
+SHA1: 9178f3e8ef85dfe6dc2f3ada3fcd71777581bf80
+SHA256: 842959734f4664928cf9178aa8be55bcbca959e8c0fc4d00964e576a83841107
+
+Package: ca-certificates
+Name: ca-certificates证书依赖
+Version: 20231210
+Architecture: all
+Section: 系统依赖
+Maintainer: wlop
+Author: RootHide
+Sponsor: wlop
+Multi-Arch: foreign
+Depends: roothide (>= 0.0.6)
+Installed-Size: 220
+Description: Mozilla 常用 CA 根证书依赖，供 SSL 应用校验证书。来源 roothide 官方 Procursus 源。
+Filename: debs/ca-certificates_20231210_all.deb
+Size: 120750
+MD5sum: b51855943584a12379e12bad1acdb029
+SHA1: 66625cd49b8fb7101fe0fe84dea7bee6405baa62
+SHA256: d9750d7202c7aedb3a46af462dfb824101c101ea857260d5b17a3a9585f25669
+
