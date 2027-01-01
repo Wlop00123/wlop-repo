@@ -411,3 +411,63 @@ Size: 10604232
 MD5sum: d0c26e87f90ff2c13e144d27962f952c
 SHA1: 80e3c266c078d1ead4cdd4f79ccbdd3ec00685c9
 SHA256: 81092b412976102e7e413f5b877c4b0584456af0fd52908ea9650ece3f290d66
+
+Package: dev.px86.encore-lite
+Name: Encore Lite低系统装新应用
+Version: 0.6.10
+Architecture: iphoneos-arm64e
+Section: 系统增强
+Maintainer: wlop
+Author: px86
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Description: 运行需要更高 iOS 版本的 App Store 应用，最高支持到 iOS 27。像平常一样从 App Store 获取应用，Encore Lite 会让 iPhone 能安装它，并在手机上适配好让它打开。每次安装或更新后需要等一会儿适配，提前打开应用会提示。不是所有应用都能用。原作者 px86。
+Sponsor: wlop
+Icon: https://wlop00123.github.io/wlop-repo/icons/encore-lite.png
+Installed-Size: 84833
+Filename: debs/dev.px86.encore-lite_0.6.10_iphoneos-arm64e.deb
+Size: 10635128
+MD5sum: 6ad57b187dec22e263056026a1e480ce
+SHA1: d6193eeb8ba55a762e37a917863abd2759fdbde7
+SHA256: 64b7df33a6258c9269bb94a8bd89e52e4f5b6ff7ca397b08339db21146ffb126
+
+Package: dev.px86.encore-lite
+Name: Encore Lite低系统装新应用
+Version: 0.6.11
+Architecture: iphoneos-arm64e
+Section: 系统增强
+Maintainer: wlop
+Author: px86
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Description: 运行需要更高 iOS 版本的 App Store 应用，最高支持到 iOS 27。像平常一样从 App Store 获取应用，Encore Lite 会让 iPhone 能安装它，并在手机上适配好让它打开。每次安装或更新后需要等一会儿适配，提前打开应用会提示。不是所有应用都能用。原作者 px86。
+Sponsor: wlop
+Icon: https://wlop00123.github.io/wlop-repo/icons/encore-lite.png
+Installed-Size: 85918
+Filename: debs/dev.px86.encore-lite_0.6.11_iphoneos-arm64e.deb
+Size: 10972356
+MD5sum: acbd85a46887e2295bfe77c448439235
+SHA1: de8edbc87f1e96d95d26cfa3683d958a5a8da809
+SHA256: df4aedb200af794e009c5f4fd324bff819c0fcbe3edbb8471193b8a7e77b6b5a
+
+Package: dev.px86.encore-lite
+Name: Encore Lite低系统装新应用
+Version: 0.6.12
+Architecture: iphoneos-arm64e
+Section: 系统增强
+Maintainer: wlop
+Author: px86
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Description: 运行需要更高 iOS 版本的 App Store 应用，最高支持到 iOS 27。像平常一样从 App Store 获取应用，Encore Lite 会让 iPhone 能安装它，并在手机上适配好让它打开。每次安装或更新后需要等一会儿适配，提前打开应用会提示。不是所有应用都能用。原作者 px86。
+Sponsor: wlop
+Icon: https://wlop00123.github.io/wlop-repo/icons/encore-lite.png
+Installed-Size: 86015
+Filename: debs/dev.px86.encore-lite_0.6.12_iphoneos-arm64e.deb
+Size: 10982324
+MD5sum: 2d59ccbecf750e3a4a6f4c1fe63904a4
+SHA1: 2d38b4e3c8ba8331c82b8f937da520748a47f498
+SHA256: cf4ccb609972f560572541450e1f10c8673432225562c017370aa5f9f9cf577a
