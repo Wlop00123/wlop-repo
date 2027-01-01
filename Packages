@@ -601,3 +601,23 @@ MD5sum: b51855943584a12379e12bad1acdb029
 SHA1: 66625cd49b8fb7101fe0fe84dea7bee6405baa62
 SHA256: d9750d7202c7aedb3a46af462dfb824101c101ea857260d5b17a3a9585f25669
 
+Package: com.wlop.bandlock
+Name: BandLock锁频段
+Version: 1.2
+Architecture: iphoneos-arm64e
+Section: 系统增强
+Maintainer: wlop
+Author: Gokuencinar
+Sponsor: wlop
+Depends: firmware (>= 15.0), firmware (<= 17.0)
+Recommends: com.opa334.ccsupport
+Conflicts: com.gokuencinar.bandlock, com.gokuencinar.bandlock.dopamine, com.gokuencinar.bandlock.rootful
+Installed-Size: 1604
+Icon: https://wlop00123.github.io/wlop-repo/icons/bandlock.png
+Description: 锁频段工具：查看并锁定 LTE/4G 与 5G NR 频段、切换网络模式、打开工程模式。原作者 Gokuencinar。
+Filename: debs/com.wlop.bandlock_1.2_iphoneos-arm64e.deb
+Size: 240586
+MD5sum: 0ff03ea4d74c9e4bf48f8970e38a8f48
+SHA1: a1f04900eb8c4ea1dbc7c35bcdf547dfab745ff5
+SHA256: d0478c195559006a1fec9160b14e305258e4e694be6df26bb478b970bcb8efc1
+
