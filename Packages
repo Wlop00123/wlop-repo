@@ -1,32 +1,36 @@
 Package: com.wlop.ikundance
 Name: ikun跳舞
-Version: 1.0.7
-Architecture: iphoneos-arm64e
-Description: 微信跳舞桌宠：绿幕抠像85帧循环、全屏拖动、捏合缩放、双击变小、长按隐藏。修复卡住不动。by Wlop，开源免费，付费就是被骗了。
-Maintainer: Wlop
+Version: 1.0.10
+Architecture: iphoneos-arm64
+Description: 微信跳舞桌宠：85帧循环、全屏拖动、捏合缩放、双击变小、长按隐藏。默认关闭，开关状态持久保存，插件列表即时出现。by Wlop，开源免费，付费就是被骗了。
+Maintainer: wlop
 Author: Wlop
+Sponsor: wlop
+Icon: https://wlop00123.github.io/wlop-repo/icons/ikundance.png
 Section: 自研插件
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/com.wlop.ikundance_1.0.7_iphoneos-arm64e.deb
-Size: 449650
-MD5sum: 88bc20fe96a5cba9d1b172760461edff
-SHA1: a03e5c8ad5dfee96762d68f0efbf1700c4e2527f
-SHA256: a7f43edb1d383ff7bb5134f02e468c66e0712567e9a9e9775c69d4fd9216de29
+Filename: debs/com.wlop.ikundance_1.0.10_iphoneos-arm64.deb
+Size: 441040
+MD5sum: a6af7a5fbe38ab39a09fd2c5a0be62c8
+SHA1: 99f39beb9522e61e4dbd67fd3d25edd6d3945909
+SHA256: 08e8bf2dd0dedd2027e65b18308b1d2d75f457160afa400f35fb586d923b36e3
 
 Package: com.wlop.ikundance
 Name: ikun跳舞
-Version: 1.0.7
-Architecture: iphoneos-arm64
-Description: 微信跳舞桌宠：绿幕抠像85帧循环、全屏拖动、捏合缩放、双击变小、长按隐藏。修复卡住不动。by Wlop，开源免费，付费就是被骗了。
-Maintainer: Wlop
+Version: 1.0.10
+Architecture: iphoneos-arm64e
+Description: 微信跳舞桌宠：85帧循环、全屏拖动、捏合缩放、双击变小、长按隐藏。默认关闭，开关状态持久保存，插件列表即时出现。by Wlop，开源免费，付费就是被骗了。
+Maintainer: wlop
 Author: Wlop
+Sponsor: wlop
+Icon: https://wlop00123.github.io/wlop-repo/icons/ikundance.png
 Section: 自研插件
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/com.wlop.ikundance_1.0.7_iphoneos-arm64.deb
-Size: 449652
-MD5sum: e392dbefe86e48834f326fdffc0e5f43
-SHA1: 7d9196199bac816651189547166d2b3333a6cc0c
-SHA256: 31b03f877b682d36733c3edb9bd77f7a530430be8154fc853196d32d2f64d0cd
+Filename: debs/com.wlop.ikundance_1.0.10_iphoneos-arm64e.deb
+Size: 441042
+MD5sum: f10cd46af898cff3a9e439527b01bff2
+SHA1: 3edd475b7173913441342e936f2a0c94632e50d7
+SHA256: 409f2032356024765802c7e2866a585fcefcc7f009491a1946c0402c186f104a
 
 Package: com.wlop.milkyway2
 Version: 1.3
