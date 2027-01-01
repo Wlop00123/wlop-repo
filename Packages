@@ -475,3 +475,22 @@ Size: 10982324
 MD5sum: 2d59ccbecf750e3a4a6f4c1fe63904a4
 SHA1: 2d38b4e3c8ba8331c82b8f937da520748a47f498
 SHA256: cf4ccb609972f560572541450e1f10c8673432225562c017370aa5f9f9cf577a
+Package: com.wlop.mobileuse
+Name: Mobile Use智能体操控
+Version: 1.1
+Architecture: iphoneos-arm64e
+Section: 系统增强
+Maintainer: wlop
+Author: mlgm
+Sponsor: wlop
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader (>= 2.2.3), ldid
+Conflicts: com.mlgm.mobileuse
+Installed-Size: 4568
+Icon: https://wlop00123.github.io/wlop-repo/icons/mobileuse.png
+Description: AI 智能体操控设备：查看界面、点击控件、输入文字、自动化调试。原作者 mlgm。
+Filename: debs/com.wlop.mobileuse_1.1_iphoneos-arm64e.deb
+Size: 863900
+MD5sum: 271ccc5e0df3dae55367f701b3f27781
+SHA1: c6e72aea465015afd4ac3ff308860e23d246e0f8
+SHA256: cdcf45e1a62d047be78524080e166cbda62c7cf818265bb5b93031c45e8fb418
+
