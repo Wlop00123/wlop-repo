@@ -1,0 +1,5230 @@
+{
+ "generated_at": "2027-01-01T06:51:29.078101+00:00",
+ "days": 60,
+ "payout_rate": 0.8,
+ "breakeven_win_rate": 0.5556,
+ "signal_threshold": 0.6,
+ "note": "估值胜率>=60%才给信号; 支付率80%保本55.56%; 目标60%胜率EV=+8%",
+ "horizons": {
+  "3": {
+   "samples": 57550,
+   "up_rate": 0.4907,
+   "rules": {
+    "动量5m": {
+     "test_period": {
+      "n": 11501,
+      "coverage": 0.9992,
+      "win_rate": 0.4827,
+      "win_ci95": [
+       0.4736,
+       0.4919
+      ],
+      "ev_per_trade": -0.1311,
+      "total_pnl_per_1u": -1507.4
+     }
+    },
+    "动量15m": {
+     "test_period": {
+      "n": 11501,
+      "coverage": 0.9992,
+      "win_rate": 0.474,
+      "win_ci95": [
+       0.4648,
+       0.4831
+      ],
+      "ev_per_trade": -0.1469,
+      "total_pnl_per_1u": -1689.2
+     }
+    },
+    "动量60m": {
+     "test_period": {
+      "n": 11506,
+      "coverage": 0.9997,
+      "win_rate": 0.4816,
+      "win_ci95": [
+       0.4725,
+       0.4907
+      ],
+      "ev_per_trade": -0.1332,
+      "total_pnl_per_1u": -1532.2
+     }
+    },
+    "均线5/20趋势": {
+     "test_period": {
+      "n": 11510,
+      "coverage": 1.0,
+      "win_rate": 0.4773,
+      "win_ci95": [
+       0.4682,
+       0.4865
+      ],
+      "ev_per_trade": -0.1408,
+      "total_pnl_per_1u": -1620.8
+     }
+    },
+    "RSI反转(>60跌<40涨)": {
+     "test_period": {
+      "n": 6195,
+      "coverage": 0.5382,
+      "win_rate": 0.5328,
+      "win_ci95": [
+       0.5204,
+       0.5452
+      ],
+      "ev_per_trade": -0.0409,
+      "total_pnl_per_1u": -253.2
+     }
+    },
+    "RSI趋势(>55涨<45跌)": {
+     "test_period": {
+      "n": 8739,
+      "coverage": 0.7593,
+      "win_rate": 0.4672,
+      "win_ci95": [
+       0.4568,
+       0.4777
+      ],
+      "ev_per_trade": -0.159,
+      "total_pnl_per_1u": -1389.6
+     }
+    },
+    "布林z反转(|z|>1)": {
+     "test_period": {
+      "n": 5855,
+      "coverage": 0.5087,
+      "win_rate": 0.5431,
+      "win_ci95": [
+       0.5303,
+       0.5559
+      ],
+      "ev_per_trade": -0.0224,
+      "total_pnl_per_1u": -131.0
+     }
+    },
+    "布林z趋势(|z|>1)": {
+     "test_period": {
+      "n": 5855,
+      "coverage": 0.5087,
+      "win_rate": 0.4569,
+      "win_ci95": [
+       0.4441,
+       0.4697
+      ],
+      "ev_per_trade": -0.1776,
+      "total_pnl_per_1u": -1040.0
+     }
+    },
+    "动量+均线共振": {
+     "test_period": {
+      "n": 6898,
+      "coverage": 0.5993,
+      "win_rate": 0.4661,
+      "win_ci95": [
+       0.4543,
+       0.4779
+      ],
+      "ev_per_trade": -0.1611,
+      "total_pnl_per_1u": -1111.0
+     }
+    },
+    "强动量5m(|score|>1.5)": {
+     "test_period": {
+      "n": 1572,
+      "coverage": 0.1366,
+      "win_rate": 0.4504,
+      "win_ci95": [
+       0.4259,
+       0.4751
+      ],
+      "ev_per_trade": -0.1893,
+      "total_pnl_per_1u": -297.6
+     }
+    },
+    "强动量反转(|score|>1.5)": {
+     "test_period": {
+      "n": 1572,
+      "coverage": 0.1366,
+      "win_rate": 0.5496,
+      "win_ci95": [
+       0.5249,
+       0.5741
+      ],
+      "ev_per_trade": -0.0107,
+      "total_pnl_per_1u": -16.8
+     }
+    }
+   },
+   "models": {
+    "logistic": {
+     "test": {
+      "at_60pct_signal": {
+       "n": 12,
+       "coverage": 0.001,
+       "win_rate": 0.8333,
+       "win_ci95": [
+        0.552,
+        0.953
+       ],
+       "ev_per_trade": 0.5,
+       "total_pnl_per_1u": 6.0,
+       "threshold": 0.6,
+       "brier": 0.249,
+       "always_trade": {
+        "n": 11510,
+        "coverage": 1.0,
+        "win_rate": 0.5222,
+        "win_ci95": [
+         0.5131,
+         0.5314
+        ],
+        "ev_per_trade": -0.06,
+        "total_pnl_per_1u": -690.2
+       }
+      },
+      "at_breakeven_ref": {
+       "n": 756,
+       "coverage": 0.0657,
+       "win_rate": 0.5635,
+       "win_ci95": [
+        0.5279,
+        0.5984
+       ],
+       "ev_per_trade": 0.0143,
+       "total_pnl_per_1u": 10.8,
+       "threshold": 0.5555555555555556,
+       "brier": 0.249,
+       "always_trade": {
+        "n": 11510,
+        "coverage": 1.0,
+        "win_rate": 0.5222,
+        "win_ci95": [
+         0.5131,
+         0.5314
+        ],
+        "ev_per_trade": -0.06,
+        "total_pnl_per_1u": -690.2
+       }
+      },
+      "calibration": {
+       "brier": 0.24899,
+       "logloss": 0.69111,
+       "ece": 0.0144,
+       "bins": [
+        {
+         "bin": [
+          0.4,
+          0.5
+         ],
+         "n": 8192,
+         "pred": 0.4714,
+         "actual": 0.484
+        },
+        {
+         "bin": [
+          0.5,
+          0.6
+         ],
+         "n": 3306,
+         "pred": 0.5176,
+         "actual": 0.5366
+        }
+       ]
+      }
+     },
+     "test_platt_calibrated": {
+      "at_60pct_signal": {
+       "n": 35,
+       "coverage": 0.003,
+       "win_rate": 0.6857,
+       "win_ci95": [
+        0.5202,
+        0.8145
+       ],
+       "ev_per_trade": 0.2343,
+       "total_pnl_per_1u": 8.2,
+       "threshold": 0.6,
+       "brier": 0.2487,
+       "always_trade": {
+        "n": 11510,
+        "coverage": 1.0,
+        "win_rate": 0.5301,
+        "win_ci95": [
+         0.521,
+         0.5393
+        ],
+        "ev_per_trade": -0.0457,
+        "total_pnl_per_1u": -526.4
+       }
+      },
+      "at_breakeven_ref": {
+       "n": 1298,
+       "coverage": 0.1128,
+       "win_rate": 0.5609,
+       "win_ci95": [
+        0.5337,
+        0.5876
+       ],
+       "ev_per_trade": 0.0096,
+       "total_pnl_per_1u": 12.4,
+       "threshold": 0.5555555555555556,
+       "brier": 0.2487,
+       "always_trade": {
+        "n": 11510,
+        "coverage": 1.0,
+        "win_rate": 0.5301,
+        "win_ci95": [
+         0.521,
+         0.5393
+        ],
+        "ev_per_trade": -0.0457,
+        "total_pnl_per_1u": -526.4
+       }
+      },
+      "calibration": {
+       "brier": 0.24871,
+       "logloss": 0.69056,
+       "ece": 0.00208,
+       "bins": [
+        {
+         "bin": [
+          0.4,
+          0.5
+         ],
+         "n": 6293,
+         "pred": 0.471,
+         "actual": 0.4718
+        },
+        {
+         "bin": [
+          0.5,
+          0.6
+         ],
+         "n": 5182,
+         "pred": 0.5278,
+         "actual": 0.5315
+        }
+       ]
+      }
+     },
+     "test_BTC_60": {
+      "n": 5,
+      "coverage": 0.0009,
+      "win_rate": 0.6,
+      "win_ci95": [
+       0.2307,
+       0.8824
+      ],
+      "ev_per_trade": 0.08,
+      "total_pnl_per_1u": 0.4,
+      "threshold": 0.6,
+      "brier": 0.2489,
+      "always_trade": {
+       "n": 5755,
+       "coverage": 1.0,
+       "win_rate": 0.523,
+       "win_ci95": [
+        0.5101,
+        0.5359
+       ],
+       "ev_per_trade": -0.0586,
+       "total_pnl_per_1u": -337.0
+      }
+     },
+     "test_ETH_60": {
+      "n": 7,
+      "coverage": 0.0012,
+      "win_rate": 1.0,
+      "win_ci95": [
+       0.6457,
+       1
+      ],
+      "ev_per_trade": 0.8,
+      "total_pnl_per_1u": 5.6,
+      "threshold": 0.6,
+      "brier": 0.2491,
+      "always_trade": {
+       "n": 5755,
+       "coverage": 1.0,
+       "win_rate": 0.5215,
+       "win_ci95": [
+        0.5085,
+        0.5343
+       ],
+       "ev_per_trade": -0.0614,
+       "total_pnl_per_1u": -353.2
+      }
+     },
+     "walk_forward": {
+      "at_60pct_signal": {
+       "n": 240,
+       "coverage": 0.007,
+       "win_rate": 0.6208,
+       "win_ci95": [
+        0.558,
+        0.6799
+       ],
+       "ev_per_trade": 0.1175,
+       "total_pnl_per_1u": 28.2,
+       "threshold": 0.6,
+       "brier": 0.249,
+       "always_trade": {
+        "n": 34530,
+        "coverage": 1.0,
+        "win_rate": 0.5249,
+        "win_ci95": [
+         0.5196,
+         0.5301
+        ],
+        "ev_per_trade": -0.0552,
+        "total_pnl_per_1u": -1906.8
+       }
+      },
+      "at_breakeven_ref": {
+       "n": 3080,
+       "coverage": 0.0892,
+       "win_rate": 0.5581,
+       "win_ci95": [
+        0.5405,
+        0.5756
+       ],
+       "ev_per_trade": 0.0046,
+       "total_pnl_per_1u": 14.2,
+       "threshold": 0.5555555555555556,
+       "brier": 0.249,
+       "always_trade": {
+        "n": 34530,
+        "coverage": 1.0,
+        "win_rate": 0.5249,
+        "win_ci95": [
+         0.5196,
+         0.5301
+        ],
+        "ev_per_trade": -0.0552,
+        "total_pnl_per_1u": -1906.8
+       }
+      },
+      "calibration": {
+       "brier": 0.24904,
+       "logloss": 0.69123,
+       "ece": 0.00842,
+       "bins": [
+        {
+         "bin": [
+          0.3,
+          0.4
+         ],
+         "n": 204,
+         "pred": 0.3774,
+         "actual": 0.3873
+        },
+        {
+         "bin": [
+          0.4,
+          0.5
+         ],
+         "n": 23088,
+         "pred": 0.4702,
+         "actual": 0.478
+        },
+        {
+         "bin": [
+          0.5,
+          0.6
+         ],
+         "n": 11202,
+         "pred": 0.5193,
+         "actual": 0.5288
+        }
+       ]
+      }
+     }
+    },
+    "bayes_logistic": {
+     "test": {
+      "at_60pct_signal": {
+       "n": 11,
+       "coverage": 0.001,
+       "win_rate": 0.8182,
+       "win_ci95": [
+        0.523,
+        0.9486
+       ],
+       "ev_per_trade": 0.4727,
+       "total_pnl_per_1u": 5.2,
+       "threshold": 0.6,
+       "brier": 0.249,
+       "always_trade": {
+        "n": 11510,
+        "coverage": 1.0,
+        "win_rate": 0.5236,
+        "win_ci95": [
+         0.5145,
+         0.5327
+        ],
+        "ev_per_trade": -0.0575,
+        "total_pnl_per_1u": -661.4
+       }
+      },
+      "at_breakeven_ref": {
+       "n": 747,
+       "coverage": 0.0649,
+       "win_rate": 0.5596,
+       "win_ci95": [
+        0.5238,
+        0.5948
+       ],
+       "ev_per_trade": 0.0072,
+       "total_pnl_per_1u": 5.4,
+       "threshold": 0.5555555555555556,
+       "brier": 0.249,
+       "always_trade": {
+        "n": 11510,
+        "coverage": 1.0,
+        "win_rate": 0.5236,
+        "win_ci95": [
+         0.5145,
+         0.5327
+        ],
+        "ev_per_trade": -0.0575,
+        "total_pnl_per_1u": -661.4
+       }
+      },
+      "calibration": {
+       "brier": 0.24898,
+       "logloss": 0.69109,
+       "ece": 0.01438,
+       "bins": [
+        {
+         "bin": [
+          0.4,
+          0.5
+         ],
+         "n": 8201,
+         "pred": 0.4714,
+         "actual": 0.483
+        },
+        {
+         "bin": [
+          0.5,
+          0.6
+         ],
+         "n": 3298,
+         "pred": 0.5176,
+         "actual": 0.5391
+        }
+       ]
+      }
+     },
+     "test_platt_calibrated": {
+      "at_60pct_signal": {
+       "n": 38,
+       "coverage": 0.0033,
+       "win_rate": 0.6579,
+       "win_ci95": [
+        0.4989,
+        0.7879
+       ],
+       "ev_per_trade": 0.1842,
+       "total_pnl_per_1u": 7.0,
+       "threshold": 0.6,
+       "brier": 0.2487,
+       "always_trade": {
+        "n": 11510,
+        "coverage": 1.0,
+        "win_rate": 0.5307,
+        "win_ci95": [
+         0.5215,
+         0.5398
+        ],
+        "ev_per_trade": -0.0448,
+        "total_pnl_per_1u": -515.6
+       }
+      },
+      "at_breakeven_ref": {
+       "n": 1282,
+       "coverage": 0.1114,
+       "win_rate": 0.5601,
+       "win_ci95": [
+        0.5328,
+        0.587
+       ],
+       "ev_per_trade": 0.0081,
+       "total_pnl_per_1u": 10.4,
+       "threshold": 0.5555555555555556,
+       "brier": 0.2487,
+       "always_trade": {
+        "n": 11510,
+        "coverage": 1.0,
+        "win_rate": 0.5307,
+        "win_ci95": [
+         0.5215,
+         0.5398
+        ],
+        "ev_per_trade": -0.0448,
+        "total_pnl_per_1u": -515.6
+       }
+      },
+      "calibration": {
+       "brier": 0.2487,
+       "logloss": 0.69053,
+       "ece": 0.00198,
+       "bins": [
+        {
+         "bin": [
+          0.4,
+          0.5
+         ],
+         "n": 6293,
+         "pred": 0.4712,
+         "actual": 0.4712
+        },
+        {
+         "bin": [
+          0.5,
+          0.6
+         ],
+         "n": 5179,
+         "pred": 0.5276,
+         "actual": 0.532
+        }
+       ]
+      }
+     },
+     "test_BTC_60": {
+      "n": 5,
+      "coverage": 0.0009,
+      "win_rate": 0.6,
+      "win_ci95": [
+       0.2307,
+       0.8824
+      ],
+      "ev_per_trade": 0.08,
+      "total_pnl_per_1u": 0.4,
+      "threshold": 0.6,
+      "brier": 0.2489,
+      "always_trade": {
+       "n": 5755,
+       "coverage": 1.0,
+       "win_rate": 0.5244,
+       "win_ci95": [
+        0.5115,
+        0.5373
+       ],
+       "ev_per_trade": -0.0561,
+       "total_pnl_per_1u": -322.6
+      }
+     },
+     "test_ETH_60": {
+      "n": 6,
+      "coverage": 0.001,
+      "win_rate": 1.0,
+      "win_ci95": [
+       0.6097,
+       1.0
+      ],
+      "ev_per_trade": 0.8,
+      "total_pnl_per_1u": 4.8,
+      "threshold": 0.6,
+      "brier": 0.2491,
+      "always_trade": {
+       "n": 5755,
+       "coverage": 1.0,
+       "win_rate": 0.5228,
+       "win_ci95": [
+        0.5099,
+        0.5357
+       ],
+       "ev_per_trade": -0.0589,
+       "total_pnl_per_1u": -338.8
+      }
+     },
+     "walk_forward": {
+      "at_60pct_signal": {
+       "n": 250,
+       "coverage": 0.0072,
+       "win_rate": 0.6,
+       "win_ci95": [
+        0.5382,
+        0.6588
+       ],
+       "ev_per_trade": 0.08,
+       "total_pnl_per_1u": 20.0,
+       "threshold": 0.6,
+       "brier": 0.2491,
+       "always_trade": {
+        "n": 34530,
+        "coverage": 1.0,
+        "win_rate": 0.5246,
+        "win_ci95": [
+         0.5193,
+         0.5299
+        ],
+        "ev_per_trade": -0.0557,
+        "total_pnl_per_1u": -1923.0
+       }
+      },
+      "at_breakeven_ref": {
+       "n": 3095,
+       "coverage": 0.0896,
+       "win_rate": 0.5557,
+       "win_ci95": [
+        0.5382,
+        0.5732
+       ],
+       "ev_per_trade": 0.0003,
+       "total_pnl_per_1u": 1.0,
+       "threshold": 0.5555555555555556,
+       "brier": 0.2491,
+       "always_trade": {
+        "n": 34530,
+        "coverage": 1.0,
+        "win_rate": 0.5246,
+        "win_ci95": [
+         0.5193,
+         0.5299
+        ],
+        "ev_per_trade": -0.0557,
+        "total_pnl_per_1u": -1923.0
+       }
+      },
+      "calibration": {
+       "brier": 0.24907,
+       "logloss": 0.69129,
+       "ece": 0.00854,
+       "bins": [
+        {
+         "bin": [
+          0.3,
+          0.4
+         ],
+         "n": 214,
+         "pred": 0.3766,
+         "actual": 0.4159
+        },
+        {
+         "bin": [
+          0.4,
+          0.5
+         ],
+         "n": 23092,
+         "pred": 0.4701,
+         "actual": 0.4781
+        },
+        {
+         "bin": [
+          0.5,
+          0.6
+         ],
+         "n": 11188,
+         "pred": 0.5193,
+         "actual": 0.5285
+        }
+       ]
+      }
+     }
+    },
+    "gaussian_nb": {
+     "test": {
+      "at_60pct_signal": {
+       "n": 5604,
+       "coverage": 0.4869,
+       "win_rate": 0.5396,
+       "win_ci95": [
+        0.5265,
+        0.5526
+       ],
+       "ev_per_trade": -0.0287,
+       "total_pnl_per_1u": -160.8,
+       "threshold": 0.6,
+       "brier": 0.2595,
+       "always_trade": {
+        "n": 11510,
+        "coverage": 1.0,
+        "win_rate": 0.522,
+        "win_ci95": [
+         0.5128,
+         0.5311
+        ],
+        "ev_per_trade": -0.0604,
+        "total_pnl_per_1u": -695.6
+       }
+      },
+      "at_breakeven_ref": {
+       "n": 8115,
+       "coverage": 0.705,
+       "win_rate": 0.53,
+       "win_ci95": [
+        0.5191,
+        0.5408
+       ],
+       "ev_per_trade": -0.046,
+       "total_pnl_per_1u": -373.2,
+       "threshold": 0.5555555555555556,
+       "brier": 0.2595,
+       "always_trade": {
+        "n": 11510,
+        "coverage": 1.0,
+        "win_rate": 0.522,
+        "win_ci95": [
+         0.5128,
+         0.5311
+        ],
+        "ev_per_trade": -0.0604,
+        "total_pnl_per_1u": -695.6
+       }
+      },
+      "calibration": {
+       "brier": 0.25953,
+       "logloss": 0.71746,
+       "ece": 0.08365,
+       "bins": [
+        {
+         "bin": [
+          0.2,
+          0.3
+         ],
+         "n": 727,
+         "pred": 0.2803,
+         "actual": 0.4525
+        },
+        {
+         "bin": [
+          0.3,
+          0.4
+         ],
+         "n": 3693,
+         "pred": 0.3534,
+         "actual": 0.4628
+        },
+        {
+         "bin": [
+          0.4,
+          0.5
+         ],
+         "n": 3693,
+         "pred": 0.4472,
+         "actual": 0.5104
+        },
+        {
+         "bin": [
+          0.5,
+          0.6
+         ],
+         "n": 2213,
+         "pred": 0.5413,
+         "actual": 0.5314
+        },
+        {
+         "bin": [
+          0.6,
+          0.7
+         ],
+         "n": 777,
+         "pred": 0.6414,
+         "actual": 0.529
+        },
+        {
+         "bin": [
+          0.7,
+          0.8
+         ],
+         "n": 226,
+         "pred": 0.7391,
+         "actual": 0.5619
+        },
+        {
+         "bin": [
+          0.8,
+          0.9
+         ],
+         "n": 105,
+         "pred": 0.8392,
+         "actual": 0.5714
+        },
+        {
+         "bin": [
+          0.9,
+          1.0
+         ],
+         "n": 66,
+         "pred": 0.9565,
+         "actual": 0.6061
+        }
+       ]
+      }
+     },
+     "test_platt_calibrated": {
+      "at_60pct_signal": {
+       "n": 18,
+       "coverage": 0.0016,
+       "win_rate": 0.6111,
+       "win_ci95": [
+        0.3862,
+        0.797
+       ],
+       "ev_per_trade": 0.1,
+       "total_pnl_per_1u": 1.8,
+       "threshold": 0.6,
+       "brier": 0.2494,
+       "always_trade": {
+        "n": 11510,
+        "coverage": 1.0,
+        "win_rate": 0.5242,
+        "win_ci95": [
+         0.5151,
+         0.5334
+        ],
+        "ev_per_trade": -0.0564,
+        "total_pnl_per_1u": -648.8
+       }
+      },
+      "at_breakeven_ref": {
+       "n": 59,
+       "coverage": 0.0051,
+       "win_rate": 0.5932,
+       "win_ci95": [
+        0.4659,
+        0.7091
+       ],
+       "ev_per_trade": 0.0678,
+       "total_pnl_per_1u": 4.0,
+       "threshold": 0.5555555555555556,
+       "brier": 0.2494,
+       "always_trade": {
+        "n": 11510,
+        "coverage": 1.0,
+        "win_rate": 0.5242,
+        "win_ci95": [
+         0.5151,
+         0.5334
+        ],
+        "ev_per_trade": -0.0564,
+        "total_pnl_per_1u": -648.8
+       }
+      },
+      "calibration": {
+       "brier": 0.24942,
+       "logloss": 0.69197,
+       "ece": 0.01392,
+       "bins": [
+        {
+         "bin": [
+          0.4,
+          0.5
+         ],
+         "n": 7963,
+         "pred": 0.4896,
+         "actual": 0.4817
+        },
+        {
+         "bin": [
+          0.5,
+          0.6
+         ],
+         "n": 3529,
+         "pred": 0.5095,
+         "actual": 0.5373
+        }
+       ]
+      }
+     },
+     "test_BTC_60": {
+      "n": 2778,
+      "coverage": 0.4827,
+      "win_rate": 0.5367,
+      "win_ci95": [
+       0.5181,
+       0.5552
+      ],
+      "ev_per_trade": -0.0339,
+      "total_pnl_per_1u": -94.2,
+      "threshold": 0.6,
+      "brier": 0.2591,
+      "always_trade": {
+       "n": 5755,
+       "coverage": 1.0,
+       "win_rate": 0.5225,
+       "win_ci95": [
+        0.5096,
+        0.5354
+       ],
+       "ev_per_trade": -0.0595,
+       "total_pnl_per_1u": -342.4
+      }
+     },
+     "test_ETH_60": {
+      "n": 2826,
+      "coverage": 0.4911,
+      "win_rate": 0.5425,
+      "win_ci95": [
+       0.524,
+       0.5608
+      ],
+      "ev_per_trade": -0.0236,
+      "total_pnl_per_1u": -66.6,
+      "threshold": 0.6,
+      "brier": 0.26,
+      "always_trade": {
+       "n": 5755,
+       "coverage": 1.0,
+       "win_rate": 0.5215,
+       "win_ci95": [
+        0.5085,
+        0.5343
+       ],
+       "ev_per_trade": -0.0614,
+       "total_pnl_per_1u": -353.2
+      }
+     },
+     "walk_forward": {
+      "at_60pct_signal": {
+       "n": 17155,
+       "coverage": 0.4968,
+       "win_rate": 0.5338,
+       "win_ci95": [
+        0.5263,
+        0.5412
+       ],
+       "ev_per_trade": -0.0392,
+       "total_pnl_per_1u": -672.4,
+       "threshold": 0.6,
+       "brier": 0.2636,
+       "always_trade": {
+        "n": 34530,
+        "coverage": 1.0,
+        "win_rate": 0.5243,
+        "win_ci95": [
+         0.5191,
+         0.5296
+        ],
+        "ev_per_trade": -0.0562,
+        "total_pnl_per_1u": -1941.0
+       }
+      },
+      "at_breakeven_ref": {
+       "n": 24413,
+       "coverage": 0.707,
+       "win_rate": 0.5305,
+       "win_ci95": [
+        0.5242,
+        0.5367
+       ],
+       "ev_per_trade": -0.0452,
+       "total_pnl_per_1u": -1103.0,
+       "threshold": 0.5555555555555556,
+       "brier": 0.2636,
+       "always_trade": {
+        "n": 34530,
+        "coverage": 1.0,
+        "win_rate": 0.5243,
+        "win_ci95": [
+         0.5191,
+         0.5296
+        ],
+        "ev_per_trade": -0.0562,
+        "total_pnl_per_1u": -1941.0
+       }
+      },
+      "calibration": {
+       "brier": 0.26357,
+       "logloss": 0.74667,
+       "ece": 0.09039,
+       "bins": [
+        {
+         "bin": [
+          0.0,
+          0.1
+         ],
+         "n": 36,
+         "pred": 0.0463,
+         "actual": 0.4444
+        },
+        {
+         "bin": [
+          0.1,
+          0.2
+         ],
+         "n": 123,
+         "pred": 0.1658,
+         "actual": 0.4959
+        },
+        {
+         "bin": [
+          0.2,
+          0.3
+         ],
+         "n": 2334,
+         "pred": 0.2711,
+         "actual": 0.4443
+        },
+        {
+         "bin": [
+          0.3,
+          0.4
+         ],
+         "n": 9047,
+         "pred": 0.3535,
+         "actual": 0.4683
+        },
+        {
+         "bin": [
+          0.4,
+          0.5
+         ],
+         "n": 10049,
+         "pred": 0.4489,
+         "actual": 0.4899
+        },
+        {
+         "bin": [
+          0.5,
+          0.6
+         ],
+         "n": 7326,
+         "pred": 0.5449,
+         "actual": 0.5217
+        },
+        {
+         "bin": [
+          0.6,
+          0.7
+         ],
+         "n": 3317,
+         "pred": 0.6418,
+         "actual": 0.5249
+        },
+        {
+         "bin": [
+          0.7,
+          0.8
+         ],
+         "n": 1238,
+         "pred": 0.7415,
+         "actual": 0.5275
+        },
+        {
+         "bin": [
+          0.8,
+          0.9
+         ],
+         "n": 502,
+         "pred": 0.8445,
+         "actual": 0.5657
+        },
+        {
+         "bin": [
+          0.9,
+          1.0
+         ],
+         "n": 558,
+         "pred": 0.963,
+         "actual": 0.5197
+        }
+       ]
+      }
+     }
+    },
+    "gbm": {
+     "test": {
+      "at_60pct_signal": {
+       "n": 0,
+       "coverage": 0.0,
+       "win_rate": null,
+       "ev_per_trade": null,
+       "threshold": 0.6,
+       "brier": 0.2491,
+       "always_trade": {
+        "n": 11510,
+        "coverage": 1.0,
+        "win_rate": 0.5209,
+        "win_ci95": [
+         0.5117,
+         0.53
+        ],
+        "ev_per_trade": -0.0625,
+        "total_pnl_per_1u": -719.0
+       }
+      },
+      "at_breakeven_ref": {
+       "n": 1189,
+       "coverage": 0.1033,
+       "win_rate": 0.5492,
+       "win_ci95": [
+        0.5208,
+        0.5773
+       ],
+       "ev_per_trade": -0.0114,
+       "total_pnl_per_1u": -13.6,
+       "threshold": 0.5555555555555556,
+       "brier": 0.2491,
+       "always_trade": {
+        "n": 11510,
+        "coverage": 1.0,
+        "win_rate": 0.5209,
+        "win_ci95": [
+         0.5117,
+         0.53
+        ],
+        "ev_per_trade": -0.0625,
+        "total_pnl_per_1u": -719.0
+       }
+      },
+      "calibration": {
+       "brier": 0.24915,
+       "logloss": 0.69144,
+       "ece": 0.01393,
+       "bins": [
+        {
+         "bin": [
+          0.4,
+          0.5
+         ],
+         "n": 8030,
+         "pred": 0.4694,
+         "actual": 0.4843
+        },
+        {
+         "bin": [
+          0.5,
+          0.6
+         ],
+         "n": 3480,
+         "pred": 0.5211,
+         "actual": 0.5328
+        }
+       ]
+      }
+     },
+     "test_platt_calibrated": {
+      "at_60pct_signal": {
+       "n": 76,
+       "coverage": 0.0066,
+       "win_rate": 0.6447,
+       "win_ci95": [
+        0.5326,
+        0.743
+       ],
+       "ev_per_trade": 0.1605,
+       "total_pnl_per_1u": 12.2,
+       "threshold": 0.6,
+       "brier": 0.249,
+       "always_trade": {
+        "n": 11510,
+        "coverage": 1.0,
+        "win_rate": 0.5288,
+        "win_ci95": [
+         0.5197,
+         0.538
+        ],
+        "ev_per_trade": -0.0481,
+        "total_pnl_per_1u": -553.4
+       }
+      },
+      "at_breakeven_ref": {
+       "n": 1362,
+       "coverage": 0.1183,
+       "win_rate": 0.5499,
+       "win_ci95": [
+        0.5234,
+        0.5762
+       ],
+       "ev_per_trade": -0.0101,
+       "total_pnl_per_1u": -13.8,
+       "threshold": 0.5555555555555556,
+       "brier": 0.249,
+       "always_trade": {
+        "n": 11510,
+        "coverage": 1.0,
+        "win_rate": 0.5288,
+        "win_ci95": [
+         0.5197,
+         0.538
+        ],
+        "ev_per_trade": -0.0481,
+        "total_pnl_per_1u": -553.4
+       }
+      },
+      "calibration": {
+       "brier": 0.24897,
+       "logloss": 0.69108,
+       "ece": 0.0019,
+       "bins": [
+        {
+         "bin": [
+          0.4,
+          0.5
+         ],
+         "n": 6103,
+         "pred": 0.4696,
+         "actual": 0.4717
+        },
+        {
+         "bin": [
+          0.5,
+          0.6
+         ],
+         "n": 5331,
+         "pred": 0.5269,
+         "actual": 0.5279
+        },
+        {
+         "bin": [
+          0.6,
+          0.7
+         ],
+         "n": 75,
+         "pred": 0.6092,
+         "actual": 0.6533
+        }
+       ]
+      }
+     },
+     "test_BTC_60": {
+      "n": 0,
+      "coverage": 0.0,
+      "win_rate": null,
+      "ev_per_trade": null,
+      "threshold": 0.6,
+      "brier": 0.2491,
+      "always_trade": {
+       "n": 5755,
+       "coverage": 1.0,
+       "win_rate": 0.523,
+       "win_ci95": [
+        0.5101,
+        0.5359
+       ],
+       "ev_per_trade": -0.0586,
+       "total_pnl_per_1u": -337.0
+      }
+     },
+     "test_ETH_60": {
+      "n": 0,
+      "coverage": 0.0,
+      "win_rate": null,
+      "ev_per_trade": null,
+      "threshold": 0.6,
+      "brier": 0.2492,
+      "always_trade": {
+       "n": 5755,
+       "coverage": 1.0,
+       "win_rate": 0.5187,
+       "win_ci95": [
+        0.5058,
+        0.5316
+       ],
+       "ev_per_trade": -0.0664,
+       "total_pnl_per_1u": -382.0
+      }
+     }
+    }
+   },
+   "hyper": {
+    "logistic_l2": 0.1,
+    "bayes_sigma_prior": 0.25,
+    "gbm_trees": 67
+   },
+   "chosen_for_app": "logistic"
+  },
+  "5": {
+   "samples": 34530,
+   "up_rate": 0.4906,
+   "rules": {
+    "动量5m": {
+     "test_period": {
+      "n": 6894,
+      "coverage": 0.9983,
+      "win_rate": 0.4845,
+      "win_ci95": [
+       0.4727,
+       0.4963
+      ],
+      "ev_per_trade": -0.1279,
+      "total_pnl_per_1u": -882.0
+     }
+    },
+    "动量15m": {
+     "test_period": {
+      "n": 6899,
+      "coverage": 0.999,
+      "win_rate": 0.4759,
+      "win_ci95": [
+       0.4641,
+       0.4877
+      ],
+      "ev_per_trade": -0.1434,
+      "total_pnl_per_1u": -989.6
+     }
+    },
+    "动量60m": {
+     "test_period": {
+      "n": 6906,
+      "coverage": 1.0,
+      "win_rate": 0.4825,
+      "win_ci95": [
+       0.4707,
+       0.4943
+      ],
+      "ev_per_trade": -0.1315,
+      "total_pnl_per_1u": -908.4
+     }
+    },
+    "均线5/20趋势": {
+     "test_period": {
+      "n": 6906,
+      "coverage": 1.0,
+      "win_rate": 0.4748,
+      "win_ci95": [
+       0.463,
+       0.4866
+      ],
+      "ev_per_trade": -0.1454,
+      "total_pnl_per_1u": -1003.8
+     }
+    },
+    "RSI反转(>60跌<40涨)": {
+     "test_period": {
+      "n": 3700,
+      "coverage": 0.5358,
+      "win_rate": 0.5278,
+      "win_ci95": [
+       0.5117,
+       0.5439
+      ],
+      "ev_per_trade": -0.0499,
+      "total_pnl_per_1u": -184.6
+     }
+    },
+    "RSI趋势(>55涨<45跌)": {
+     "test_period": {
+      "n": 5249,
+      "coverage": 0.7601,
+      "win_rate": 0.4721,
+      "win_ci95": [
+       0.4586,
+       0.4856
+      ],
+      "ev_per_trade": -0.1502,
+      "total_pnl_per_1u": -788.6
+     }
+    },
+    "布林z反转(|z|>1)": {
+     "test_period": {
+      "n": 3490,
+      "coverage": 0.5054,
+      "win_rate": 0.5335,
+      "win_ci95": [
+       0.5169,
+       0.55
+      ],
+      "ev_per_trade": -0.0397,
+      "total_pnl_per_1u": -138.4
+     }
+    },
+    "布林z趋势(|z|>1)": {
+     "test_period": {
+      "n": 3490,
+      "coverage": 0.5054,
+      "win_rate": 0.4665,
+      "win_ci95": [
+       0.45,
+       0.4831
+      ],
+      "ev_per_trade": -0.1603,
+      "total_pnl_per_1u": -559.6
+     }
+    },
+    "动量+均线共振": {
+     "test_period": {
+      "n": 4151,
+      "coverage": 0.6011,
+      "win_rate": 0.4683,
+      "win_ci95": [
+       0.4532,
+       0.4835
+      ],
+      "ev_per_trade": -0.157,
+      "total_pnl_per_1u": -651.8
+     }
+    },
+    "强动量5m(|score|>1.5)": {
+     "test_period": {
+      "n": 965,
+      "coverage": 0.1397,
+      "win_rate": 0.4497,
+      "win_ci95": [
+       0.4186,
+       0.4813
+      ],
+      "ev_per_trade": -0.1905,
+      "total_pnl_per_1u": -183.8
+     }
+    },
+    "强动量反转(|score|>1.5)": {
+     "test_period": {
+      "n": 965,
+      "coverage": 0.1397,
+      "win_rate": 0.5503,
+      "win_ci95": [
+       0.5187,
+       0.5814
+      ],
+      "ev_per_trade": -0.0095,
+      "total_pnl_per_1u": -9.2
+     }
+    }
+   },
+   "models": {
+    "logistic": {
+     "test": {
+      "at_60pct_signal": {
+       "n": 27,
+       "coverage": 0.0039,
+       "win_rate": 0.4074,
+       "win_ci95": [
+        0.2451,
+        0.5927
+       ],
+       "ev_per_trade": -0.2667,
+       "total_pnl_per_1u": -7.2,
+       "threshold": 0.6,
+       "brier": 0.249,
+       "always_trade": {
+        "n": 6906,
+        "coverage": 1.0,
+        "win_rate": 0.5261,
+        "win_ci95": [
+         0.5143,
+         0.5378
+        ],
+        "ev_per_trade": -0.0531,
+        "total_pnl_per_1u": -366.6
+       }
+      },
+      "at_breakeven_ref": {
+       "n": 916,
+       "coverage": 0.1326,
+       "win_rate": 0.5699,
+       "win_ci95": [
+        0.5376,
+        0.6016
+       ],
+       "ev_per_trade": 0.0258,
+       "total_pnl_per_1u": 23.6,
+       "threshold": 0.5555555555555556,
+       "brier": 0.249,
+       "always_trade": {
+        "n": 6906,
+        "coverage": 1.0,
+        "win_rate": 0.5261,
+        "win_ci95": [
+         0.5143,
+         0.5378
+        ],
+        "ev_per_trade": -0.0531,
+        "total_pnl_per_1u": -366.6
+       }
+      },
+      "calibration": {
+       "brier": 0.24902,
+       "logloss": 0.69119,
+       "ece": 0.01173,
+       "bins": [
+        {
+         "bin": [
+          0.4,
+          0.5
+         ],
+         "n": 4443,
+         "pred": 0.4662,
+         "actual": 0.4776
+        },
+        {
+         "bin": [
+          0.5,
+          0.6
+         ],
+         "n": 2436,
+         "pred": 0.5217,
+         "actual": 0.5341
+        }
+       ]
+      }
+     },
+     "test_platt_calibrated": {
+      "at_60pct_signal": {
+       "n": 25,
+       "coverage": 0.0036,
+       "win_rate": 0.44,
+       "win_ci95": [
+        0.2667,
+        0.6293
+       ],
+       "ev_per_trade": -0.208,
+       "total_pnl_per_1u": -5.2,
+       "threshold": 0.6,
+       "brier": 0.2489,
+       "always_trade": {
+        "n": 6906,
+        "coverage": 1.0,
+        "win_rate": 0.5242,
+        "win_ci95": [
+         0.5124,
+         0.5359
+        ],
+        "ev_per_trade": -0.0565,
+        "total_pnl_per_1u": -390.0
+       }
+      },
+      "at_breakeven_ref": {
+       "n": 1015,
+       "coverage": 0.147,
+       "win_rate": 0.5616,
+       "win_ci95": [
+        0.5309,
+        0.5918
+       ],
+       "ev_per_trade": 0.0108,
+       "total_pnl_per_1u": 11.0,
+       "threshold": 0.5555555555555556,
+       "brier": 0.2489,
+       "always_trade": {
+        "n": 6906,
+        "coverage": 1.0,
+        "win_rate": 0.5242,
+        "win_ci95": [
+         0.5124,
+         0.5359
+        ],
+        "ev_per_trade": -0.0565,
+        "total_pnl_per_1u": -390.0
+       }
+      },
+      "calibration": {
+       "brier": 0.24888,
+       "logloss": 0.69091,
+       "ece": 0.00617,
+       "bins": [
+        {
+         "bin": [
+          0.4,
+          0.5
+         ],
+         "n": 3640,
+         "pred": 0.4676,
+         "actual": 0.4747
+        },
+        {
+         "bin": [
+          0.5,
+          0.6
+         ],
+         "n": 3241,
+         "pred": 0.5287,
+         "actual": 0.5236
+        }
+       ]
+      }
+     },
+     "test_BTC_60": {
+      "n": 19,
+      "coverage": 0.0055,
+      "win_rate": 0.2632,
+      "win_ci95": [
+       0.1181,
+       0.4879
+      ],
+      "ev_per_trade": -0.5263,
+      "total_pnl_per_1u": -10.0,
+      "threshold": 0.6,
+      "brier": 0.2487,
+      "always_trade": {
+       "n": 3453,
+       "coverage": 1.0,
+       "win_rate": 0.5323,
+       "win_ci95": [
+        0.5156,
+        0.5489
+       ],
+       "ev_per_trade": -0.0419,
+       "total_pnl_per_1u": -144.6
+      }
+     },
+     "test_ETH_60": {
+      "n": 8,
+      "coverage": 0.0023,
+      "win_rate": 0.75,
+      "win_ci95": [
+       0.4093,
+       0.9285
+      ],
+      "ev_per_trade": 0.35,
+      "total_pnl_per_1u": 2.8,
+      "threshold": 0.6,
+      "brier": 0.2493,
+      "always_trade": {
+       "n": 3453,
+       "coverage": 1.0,
+       "win_rate": 0.5198,
+       "win_ci95": [
+        0.5032,
+        0.5365
+       ],
+       "ev_per_trade": -0.0643,
+       "total_pnl_per_1u": -222.0
+      }
+     },
+     "walk_forward": {
+      "at_60pct_signal": {
+       "n": 245,
+       "coverage": 0.0118,
+       "win_rate": 0.5673,
+       "win_ci95": [
+        0.5047,
+        0.6279
+       ],
+       "ev_per_trade": 0.0212,
+       "total_pnl_per_1u": 5.2,
+       "threshold": 0.6,
+       "brier": 0.249,
+       "always_trade": {
+        "n": 20718,
+        "coverage": 1.0,
+        "win_rate": 0.5271,
+        "win_ci95": [
+         0.5203,
+         0.5339
+        ],
+        "ev_per_trade": -0.0513,
+        "total_pnl_per_1u": -1062.0
+       }
+      },
+      "at_breakeven_ref": {
+       "n": 3132,
+       "coverage": 0.1512,
+       "win_rate": 0.5635,
+       "win_ci95": [
+        0.5461,
+        0.5808
+       ],
+       "ev_per_trade": 0.0144,
+       "total_pnl_per_1u": 45.0,
+       "threshold": 0.5555555555555556,
+       "brier": 0.249,
+       "always_trade": {
+        "n": 20718,
+        "coverage": 1.0,
+        "win_rate": 0.5271,
+        "win_ci95": [
+         0.5203,
+         0.5339
+        ],
+        "ev_per_trade": -0.0513,
+        "total_pnl_per_1u": -1062.0
+       }
+      },
+      "calibration": {
+       "brier": 0.249,
+       "logloss": 0.69114,
+       "ece": 0.00866,
+       "bins": [
+        {
+         "bin": [
+          0.3,
+          0.4
+         ],
+         "n": 234,
+         "pred": 0.3773,
+         "actual": 0.4316
+        },
+        {
+         "bin": [
+          0.4,
+          0.5
+         ],
+         "n": 13066,
+         "pred": 0.4657,
+         "actual": 0.4751
+        },
+        {
+         "bin": [
+          0.5,
+          0.6
+         ],
+         "n": 7407,
+         "pred": 0.5238,
+         "actual": 0.5296
+        }
+       ]
+      }
+     }
+    },
+    "bayes_logistic": {
+     "test": {
+      "at_60pct_signal": {
+       "n": 31,
+       "coverage": 0.0045,
+       "win_rate": 0.3871,
+       "win_ci95": [
+        0.2373,
+        0.5618
+       ],
+       "ev_per_trade": -0.3032,
+       "total_pnl_per_1u": -9.4,
+       "threshold": 0.6,
+       "brier": 0.249,
+       "always_trade": {
+        "n": 6906,
+        "coverage": 1.0,
+        "win_rate": 0.5248,
+        "win_ci95": [
+         0.513,
+         0.5365
+        ],
+        "ev_per_trade": -0.0554,
+        "total_pnl_per_1u": -382.8
+       }
+      },
+      "at_breakeven_ref": {
+       "n": 943,
+       "coverage": 0.1365,
+       "win_rate": 0.5695,
+       "win_ci95": [
+        0.5376,
+        0.6007
+       ],
+       "ev_per_trade": 0.025,
+       "total_pnl_per_1u": 23.6,
+       "threshold": 0.5555555555555556,
+       "brier": 0.249,
+       "always_trade": {
+        "n": 6906,
+        "coverage": 1.0,
+        "win_rate": 0.5248,
+        "win_ci95": [
+         0.513,
+         0.5365
+        ],
+        "ev_per_trade": -0.0554,
+        "total_pnl_per_1u": -382.8
+       }
+      },
+      "calibration": {
+       "brier": 0.249,
+       "logloss": 0.69115,
+       "ece": 0.01244,
+       "bins": [
+        {
+         "bin": [
+          0.3,
+          0.4
+         ],
+         "n": 31,
+         "pred": 0.3858,
+         "actual": 0.6129
+        },
+        {
+         "bin": [
+          0.4,
+          0.5
+         ],
+         "n": 4442,
+         "pred": 0.4662,
+         "actual": 0.4784
+        },
+        {
+         "bin": [
+          0.5,
+          0.6
+         ],
+         "n": 2433,
+         "pred": 0.5221,
+         "actual": 0.5323
+        }
+       ]
+      }
+     },
+     "test_platt_calibrated": {
+      "at_60pct_signal": {
+       "n": 29,
+       "coverage": 0.0042,
+       "win_rate": 0.3793,
+       "win_ci95": [
+        0.2269,
+        0.56
+       ],
+       "ev_per_trade": -0.3172,
+       "total_pnl_per_1u": -9.2,
+       "threshold": 0.6,
+       "brier": 0.2489,
+       "always_trade": {
+        "n": 6906,
+        "coverage": 1.0,
+        "win_rate": 0.5259,
+        "win_ci95": [
+         0.5141,
+         0.5377
+        ],
+        "ev_per_trade": -0.0533,
+        "total_pnl_per_1u": -368.4
+       }
+      },
+      "at_breakeven_ref": {
+       "n": 1003,
+       "coverage": 0.1452,
+       "win_rate": 0.5713,
+       "win_ci95": [
+        0.5404,
+        0.6016
+       ],
+       "ev_per_trade": 0.0283,
+       "total_pnl_per_1u": 28.4,
+       "threshold": 0.5555555555555556,
+       "brier": 0.2489,
+       "always_trade": {
+        "n": 6906,
+        "coverage": 1.0,
+        "win_rate": 0.5259,
+        "win_ci95": [
+         0.5141,
+         0.5377
+        ],
+        "ev_per_trade": -0.0533,
+        "total_pnl_per_1u": -368.4
+       }
+      },
+      "calibration": {
+       "brier": 0.24886,
+       "logloss": 0.69087,
+       "ece": 0.00387,
+       "bins": [
+        {
+         "bin": [
+          0.4,
+          0.5
+         ],
+         "n": 3628,
+         "pred": 0.4678,
+         "actual": 0.4724
+        },
+        {
+         "bin": [
+          0.5,
+          0.6
+         ],
+         "n": 3249,
+         "pred": 0.5285,
+         "actual": 0.5254
+        }
+       ]
+      }
+     },
+     "test_BTC_60": {
+      "n": 20,
+      "coverage": 0.0058,
+      "win_rate": 0.3,
+      "win_ci95": [
+       0.1455,
+       0.519
+      ],
+      "ev_per_trade": -0.46,
+      "total_pnl_per_1u": -9.2,
+      "threshold": 0.6,
+      "brier": 0.2487,
+      "always_trade": {
+       "n": 3453,
+       "coverage": 1.0,
+       "win_rate": 0.5297,
+       "win_ci95": [
+        0.513,
+        0.5463
+       ],
+       "ev_per_trade": -0.0466,
+       "total_pnl_per_1u": -160.8
+      }
+     },
+     "test_ETH_60": {
+      "n": 11,
+      "coverage": 0.0032,
+      "win_rate": 0.5455,
+      "win_ci95": [
+       0.2801,
+       0.7873
+      ],
+      "ev_per_trade": -0.0182,
+      "total_pnl_per_1u": -0.2,
+      "threshold": 0.6,
+      "brier": 0.2493,
+      "always_trade": {
+       "n": 3453,
+       "coverage": 1.0,
+       "win_rate": 0.5198,
+       "win_ci95": [
+        0.5032,
+        0.5365
+       ],
+       "ev_per_trade": -0.0643,
+       "total_pnl_per_1u": -222.0
+      }
+     },
+     "walk_forward": {
+      "at_60pct_signal": {
+       "n": 257,
+       "coverage": 0.0124,
+       "win_rate": 0.5525,
+       "win_ci95": [
+        0.4914,
+        0.6121
+       ],
+       "ev_per_trade": -0.0054,
+       "total_pnl_per_1u": -1.4,
+       "threshold": 0.6,
+       "brier": 0.249,
+       "always_trade": {
+        "n": 20718,
+        "coverage": 1.0,
+        "win_rate": 0.5269,
+        "win_ci95": [
+         0.5201,
+         0.5337
+        ],
+        "ev_per_trade": -0.0516,
+        "total_pnl_per_1u": -1069.2
+       }
+      },
+      "at_breakeven_ref": {
+       "n": 3229,
+       "coverage": 0.1559,
+       "win_rate": 0.563,
+       "win_ci95": [
+        0.5458,
+        0.58
+       ],
+       "ev_per_trade": 0.0134,
+       "total_pnl_per_1u": 43.4,
+       "threshold": 0.5555555555555556,
+       "brier": 0.249,
+       "always_trade": {
+        "n": 20718,
+        "coverage": 1.0,
+        "win_rate": 0.5269,
+        "win_ci95": [
+         0.5201,
+         0.5337
+        ],
+        "ev_per_trade": -0.0516,
+        "total_pnl_per_1u": -1069.2
+       }
+      },
+      "calibration": {
+       "brier": 0.24901,
+       "logloss": 0.69117,
+       "ece": 0.00867,
+       "bins": [
+        {
+         "bin": [
+          0.3,
+          0.4
+         ],
+         "n": 243,
+         "pred": 0.3785,
+         "actual": 0.4486
+        },
+        {
+         "bin": [
+          0.4,
+          0.5
+         ],
+         "n": 12993,
+         "pred": 0.4654,
+         "actual": 0.4749
+        },
+        {
+         "bin": [
+          0.5,
+          0.6
+         ],
+         "n": 7468,
+         "pred": 0.524,
+         "actual": 0.5292
+        }
+       ]
+      }
+     }
+    },
+    "gaussian_nb": {
+     "test": {
+      "at_60pct_signal": {
+       "n": 3620,
+       "coverage": 0.5242,
+       "win_rate": 0.5395,
+       "win_ci95": [
+        0.5232,
+        0.5557
+       ],
+       "ev_per_trade": -0.0289,
+       "total_pnl_per_1u": -104.6,
+       "threshold": 0.6,
+       "brier": 0.2632,
+       "always_trade": {
+        "n": 6906,
+        "coverage": 1.0,
+        "win_rate": 0.5298,
+        "win_ci95": [
+         0.518,
+         0.5416
+        ],
+        "ev_per_trade": -0.0463,
+        "total_pnl_per_1u": -319.8
+       }
+      },
+      "at_breakeven_ref": {
+       "n": 5026,
+       "coverage": 0.7278,
+       "win_rate": 0.5328,
+       "win_ci95": [
+        0.519,
+        0.5466
+       ],
+       "ev_per_trade": -0.0409,
+       "total_pnl_per_1u": -205.6,
+       "threshold": 0.5555555555555556,
+       "brier": 0.2632,
+       "always_trade": {
+        "n": 6906,
+        "coverage": 1.0,
+        "win_rate": 0.5298,
+        "win_ci95": [
+         0.518,
+         0.5416
+        ],
+        "ev_per_trade": -0.0463,
+        "total_pnl_per_1u": -319.8
+       }
+      },
+      "calibration": {
+       "brier": 0.26322,
+       "logloss": 0.72948,
+       "ece": 0.0888,
+       "bins": [
+        {
+         "bin": [
+          0.0,
+          0.1
+         ],
+         "n": 72,
+         "pred": 0.0485,
+         "actual": 0.5417
+        },
+        {
+         "bin": [
+          0.1,
+          0.2
+         ],
+         "n": 123,
+         "pred": 0.1561,
+         "actual": 0.439
+        },
+        {
+         "bin": [
+          0.2,
+          0.3
+         ],
+         "n": 319,
+         "pred": 0.261,
+         "actual": 0.442
+        },
+        {
+         "bin": [
+          0.3,
+          0.4
+         ],
+         "n": 895,
+         "pred": 0.3575,
+         "actual": 0.4603
+        },
+        {
+         "bin": [
+          0.4,
+          0.5
+         ],
+         "n": 1511,
+         "pred": 0.4528,
+         "actual": 0.4659
+        },
+        {
+         "bin": [
+          0.5,
+          0.6
+         ],
+         "n": 1775,
+         "pred": 0.5509,
+         "actual": 0.5065
+        },
+        {
+         "bin": [
+          0.6,
+          0.7
+         ],
+         "n": 1591,
+         "pred": 0.6462,
+         "actual": 0.5355
+        },
+        {
+         "bin": [
+          0.7,
+          0.8
+         ],
+         "n": 611,
+         "pred": 0.7355,
+         "actual": 0.5417
+        }
+       ]
+      }
+     },
+     "test_platt_calibrated": {
+      "at_60pct_signal": {
+       "n": 44,
+       "coverage": 0.0064,
+       "win_rate": 0.5,
+       "win_ci95": [
+        0.3583,
+        0.6417
+       ],
+       "ev_per_trade": -0.1,
+       "total_pnl_per_1u": -4.4,
+       "threshold": 0.6,
+       "brier": 0.2493,
+       "always_trade": {
+        "n": 6906,
+        "coverage": 1.0,
+        "win_rate": 0.524,
+        "win_ci95": [
+         0.5122,
+         0.5358
+        ],
+        "ev_per_trade": -0.0567,
+        "total_pnl_per_1u": -391.8
+       }
+      },
+      "at_breakeven_ref": {
+       "n": 174,
+       "coverage": 0.0252,
+       "win_rate": 0.5172,
+       "win_ci95": [
+        0.4434,
+        0.5903
+       ],
+       "ev_per_trade": -0.069,
+       "total_pnl_per_1u": -12.0,
+       "threshold": 0.5555555555555556,
+       "brier": 0.2493,
+       "always_trade": {
+        "n": 6906,
+        "coverage": 1.0,
+        "win_rate": 0.524,
+        "win_ci95": [
+         0.5122,
+         0.5358
+        ],
+        "ev_per_trade": -0.0567,
+        "total_pnl_per_1u": -391.8
+       }
+      },
+      "calibration": {
+       "brier": 0.24932,
+       "logloss": 0.69177,
+       "ece": 0.00831,
+       "bins": [
+        {
+         "bin": [
+          0.3,
+          0.4
+         ],
+         "n": 37,
+         "pred": 0.3757,
+         "actual": 0.5405
+        },
+        {
+         "bin": [
+          0.4,
+          0.5
+         ],
+         "n": 3476,
+         "pred": 0.4814,
+         "actual": 0.4741
+        },
+        {
+         "bin": [
+          0.5,
+          0.6
+         ],
+         "n": 3386,
+         "pred": 0.5148,
+         "actual": 0.5224
+        }
+       ]
+      }
+     },
+     "test_BTC_60": {
+      "n": 1799,
+      "coverage": 0.521,
+      "win_rate": 0.5442,
+      "win_ci95": [
+       0.5211,
+       0.5671
+      ],
+      "ev_per_trade": -0.0205,
+      "total_pnl_per_1u": -36.8,
+      "threshold": 0.6,
+      "brier": 0.263,
+      "always_trade": {
+       "n": 3453,
+       "coverage": 1.0,
+       "win_rate": 0.5352,
+       "win_ci95": [
+        0.5185,
+        0.5518
+       ],
+       "ev_per_trade": -0.0367,
+       "total_pnl_per_1u": -126.6
+      }
+     },
+     "test_ETH_60": {
+      "n": 1821,
+      "coverage": 0.5274,
+      "win_rate": 0.5349,
+      "win_ci95": [
+       0.5119,
+       0.5577
+      ],
+      "ev_per_trade": -0.0372,
+      "total_pnl_per_1u": -67.8,
+      "threshold": 0.6,
+      "brier": 0.2635,
+      "always_trade": {
+       "n": 3453,
+       "coverage": 1.0,
+       "win_rate": 0.5245,
+       "win_ci95": [
+        0.5078,
+        0.5411
+       ],
+       "ev_per_trade": -0.056,
+       "total_pnl_per_1u": -193.2
+      }
+     },
+     "walk_forward": {
+      "at_60pct_signal": {
+       "n": 11728,
+       "coverage": 0.5661,
+       "win_rate": 0.5376,
+       "win_ci95": [
+        0.5286,
+        0.5466
+       ],
+       "ev_per_trade": -0.0323,
+       "total_pnl_per_1u": -379.0,
+       "threshold": 0.6,
+       "brier": 0.2698,
+       "always_trade": {
+        "n": 20718,
+        "coverage": 1.0,
+        "win_rate": 0.5281,
+        "win_ci95": [
+         0.5213,
+         0.5349
+        ],
+        "ev_per_trade": -0.0494,
+        "total_pnl_per_1u": -1024.2
+       }
+      },
+      "at_breakeven_ref": {
+       "n": 15595,
+       "coverage": 0.7527,
+       "win_rate": 0.5336,
+       "win_ci95": [
+        0.5258,
+        0.5415
+       ],
+       "ev_per_trade": -0.0395,
+       "total_pnl_per_1u": -615.4,
+       "threshold": 0.5555555555555556,
+       "brier": 0.2698,
+       "always_trade": {
+        "n": 20718,
+        "coverage": 1.0,
+        "win_rate": 0.5281,
+        "win_ci95": [
+         0.5213,
+         0.5349
+        ],
+        "ev_per_trade": -0.0494,
+        "total_pnl_per_1u": -1024.2
+       }
+      },
+      "calibration": {
+       "brier": 0.26976,
+       "logloss": 0.78796,
+       "ece": 0.10936,
+       "bins": [
+        {
+         "bin": [
+          0.0,
+          0.1
+         ],
+         "n": 749,
+         "pred": 0.0361,
+         "actual": 0.4326
+        },
+        {
+         "bin": [
+          0.1,
+          0.2
+         ],
+         "n": 652,
+         "pred": 0.1548,
+         "actual": 0.4479
+        },
+        {
+         "bin": [
+          0.2,
+          0.3
+         ],
+         "n": 1325,
+         "pred": 0.2561,
+         "actual": 0.4521
+        },
+        {
+         "bin": [
+          0.3,
+          0.4
+         ],
+         "n": 2896,
+         "pred": 0.3548,
+         "actual": 0.4648
+        },
+        {
+         "bin": [
+          0.4,
+          0.5
+         ],
+         "n": 4306,
+         "pred": 0.4524,
+         "actual": 0.4763
+        },
+        {
+         "bin": [
+          0.5,
+          0.6
+         ],
+         "n": 4684,
+         "pred": 0.5502,
+         "actual": 0.5083
+        },
+        {
+         "bin": [
+          0.6,
+          0.7
+         ],
+         "n": 4043,
+         "pred": 0.6462,
+         "actual": 0.5261
+        },
+        {
+         "bin": [
+          0.7,
+          0.8
+         ],
+         "n": 1896,
+         "pred": 0.7394,
+         "actual": 0.539
+        },
+        {
+         "bin": [
+          0.8,
+          0.9
+         ],
+         "n": 154,
+         "pred": 0.8238,
+         "actual": 0.5974
+        }
+       ]
+      }
+     }
+    },
+    "gbm": {
+     "test": {
+      "at_60pct_signal": {
+       "n": 1,
+       "coverage": 0.0001,
+       "win_rate": 0.0,
+       "win_ci95": [
+        0,
+        0.7935
+       ],
+       "ev_per_trade": -1.0,
+       "total_pnl_per_1u": -1.0,
+       "threshold": 0.6,
+       "brier": 0.2492,
+       "always_trade": {
+        "n": 6906,
+        "coverage": 1.0,
+        "win_rate": 0.5214,
+        "win_ci95": [
+         0.5096,
+         0.5332
+        ],
+        "ev_per_trade": -0.0614,
+        "total_pnl_per_1u": -424.2
+       }
+      },
+      "at_breakeven_ref": {
+       "n": 1357,
+       "coverage": 0.1965,
+       "win_rate": 0.5505,
+       "win_ci95": [
+        0.5239,
+        0.5768
+       ],
+       "ev_per_trade": -0.0091,
+       "total_pnl_per_1u": -12.4,
+       "threshold": 0.5555555555555556,
+       "brier": 0.2492,
+       "always_trade": {
+        "n": 6906,
+        "coverage": 1.0,
+        "win_rate": 0.5214,
+        "win_ci95": [
+         0.5096,
+         0.5332
+        ],
+        "ev_per_trade": -0.0614,
+        "total_pnl_per_1u": -424.2
+       }
+      },
+      "calibration": {
+       "brier": 0.24917,
+       "logloss": 0.69149,
+       "ece": 0.01189,
+       "bins": [
+        {
+         "bin": [
+          0.4,
+          0.5
+         ],
+         "n": 4471,
+         "pred": 0.4657,
+         "actual": 0.4818
+        },
+        {
+         "bin": [
+          0.5,
+          0.6
+         ],
+         "n": 2434,
+         "pred": 0.5233,
+         "actual": 0.5275
+        }
+       ]
+      }
+     },
+     "test_platt_calibrated": {
+      "at_60pct_signal": {
+       "n": 25,
+       "coverage": 0.0036,
+       "win_rate": 0.52,
+       "win_ci95": [
+        0.335,
+        0.6997
+       ],
+       "ev_per_trade": -0.064,
+       "total_pnl_per_1u": -1.6,
+       "threshold": 0.6,
+       "brier": 0.2491,
+       "always_trade": {
+        "n": 6906,
+        "coverage": 1.0,
+        "win_rate": 0.5253,
+        "win_ci95": [
+         0.5136,
+         0.5371
+        ],
+        "ev_per_trade": -0.0544,
+        "total_pnl_per_1u": -375.6
+       }
+      },
+      "at_breakeven_ref": {
+       "n": 1210,
+       "coverage": 0.1752,
+       "win_rate": 0.5521,
+       "win_ci95": [
+        0.5239,
+        0.5799
+       ],
+       "ev_per_trade": -0.0063,
+       "total_pnl_per_1u": -7.6,
+       "threshold": 0.5555555555555556,
+       "brier": 0.2491,
+       "always_trade": {
+        "n": 6906,
+        "coverage": 1.0,
+        "win_rate": 0.5253,
+        "win_ci95": [
+         0.5136,
+         0.5371
+        ],
+        "ev_per_trade": -0.0544,
+        "total_pnl_per_1u": -375.6
+       }
+      },
+      "calibration": {
+       "brier": 0.24907,
+       "logloss": 0.69128,
+       "ece": 0.00527,
+       "bins": [
+        {
+         "bin": [
+          0.4,
+          0.5
+         ],
+         "n": 3603,
+         "pred": 0.4663,
+         "actual": 0.4738
+        },
+        {
+         "bin": [
+          0.5,
+          0.6
+         ],
+         "n": 3278,
+         "pred": 0.5273,
+         "actual": 0.5244
+        }
+       ]
+      }
+     },
+     "test_BTC_60": {
+      "n": 0,
+      "coverage": 0.0,
+      "win_rate": null,
+      "ev_per_trade": null,
+      "threshold": 0.6,
+      "brier": 0.2487,
+      "always_trade": {
+       "n": 3453,
+       "coverage": 1.0,
+       "win_rate": 0.53,
+       "win_ci95": [
+        0.5133,
+        0.5466
+       ],
+       "ev_per_trade": -0.046,
+       "total_pnl_per_1u": -159.0
+      }
+     },
+     "test_ETH_60": {
+      "n": 1,
+      "coverage": 0.0003,
+      "win_rate": 0.0,
+      "win_ci95": [
+       0,
+       0.7935
+      ],
+      "ev_per_trade": -1.0,
+      "total_pnl_per_1u": -1.0,
+      "threshold": 0.6,
+      "brier": 0.2496,
+      "always_trade": {
+       "n": 3453,
+       "coverage": 1.0,
+       "win_rate": 0.5129,
+       "win_ci95": [
+        0.4962,
+        0.5295
+       ],
+       "ev_per_trade": -0.0768,
+       "total_pnl_per_1u": -265.2
+      }
+     }
+    }
+   },
+   "hyper": {
+    "logistic_l2": 100.0,
+    "bayes_sigma_prior": 0.25,
+    "gbm_trees": 60
+   },
+   "chosen_for_app": "logistic"
+  },
+  "10": {
+   "samples": 17264,
+   "up_rate": 0.49,
+   "rules": {
+    "动量5m": {
+     "test_period": {
+      "n": 3448,
+      "coverage": 0.9986,
+      "win_rate": 0.4829,
+      "win_ci95": [
+       0.4662,
+       0.4996
+      ],
+      "ev_per_trade": -0.1308,
+      "total_pnl_per_1u": -451.0
+     }
+    },
+    "动量15m": {
+     "test_period": {
+      "n": 3447,
+      "coverage": 0.9983,
+      "win_rate": 0.4822,
+      "win_ci95": [
+       0.4655,
+       0.4989
+      ],
+      "ev_per_trade": -0.1321,
+      "total_pnl_per_1u": -455.4
+     }
+    },
+    "动量60m": {
+     "test_period": {
+      "n": 3453,
+      "coverage": 1.0,
+      "win_rate": 0.488,
+      "win_ci95": [
+       0.4713,
+       0.5047
+      ],
+      "ev_per_trade": -0.1216,
+      "total_pnl_per_1u": -420.0
+     }
+    },
+    "均线5/20趋势": {
+     "test_period": {
+      "n": 3453,
+      "coverage": 1.0,
+      "win_rate": 0.4816,
+      "win_ci95": [
+       0.465,
+       0.4983
+      ],
+      "ev_per_trade": -0.1331,
+      "total_pnl_per_1u": -459.6
+     }
+    },
+    "RSI反转(>60跌<40涨)": {
+     "test_period": {
+      "n": 1845,
+      "coverage": 0.5343,
+      "win_rate": 0.5236,
+      "win_ci95": [
+       0.5008,
+       0.5463
+      ],
+      "ev_per_trade": -0.0576,
+      "total_pnl_per_1u": -106.2
+     }
+    },
+    "RSI趋势(>55涨<45跌)": {
+     "test_period": {
+      "n": 2613,
+      "coverage": 0.7567,
+      "win_rate": 0.4799,
+      "win_ci95": [
+       0.4608,
+       0.4991
+      ],
+      "ev_per_trade": -0.1362,
+      "total_pnl_per_1u": -355.8
+     }
+    },
+    "布林z反转(|z|>1)": {
+     "test_period": {
+      "n": 1712,
+      "coverage": 0.4958,
+      "win_rate": 0.5298,
+      "win_ci95": [
+       0.5061,
+       0.5533
+      ],
+      "ev_per_trade": -0.0464,
+      "total_pnl_per_1u": -79.4
+     }
+    },
+    "布林z趋势(|z|>1)": {
+     "test_period": {
+      "n": 1712,
+      "coverage": 0.4958,
+      "win_rate": 0.4702,
+      "win_ci95": [
+       0.4467,
+       0.4939
+      ],
+      "ev_per_trade": -0.1536,
+      "total_pnl_per_1u": -263.0
+     }
+    },
+    "动量+均线共振": {
+     "test_period": {
+      "n": 2030,
+      "coverage": 0.5879,
+      "win_rate": 0.4709,
+      "win_ci95": [
+       0.4493,
+       0.4927
+      ],
+      "ev_per_trade": -0.1523,
+      "total_pnl_per_1u": -309.2
+     }
+    },
+    "强动量5m(|score|>1.5)": {
+     "test_period": {
+      "n": 453,
+      "coverage": 0.1312,
+      "win_rate": 0.468,
+      "win_ci95": [
+       0.4225,
+       0.514
+      ],
+      "ev_per_trade": -0.1576,
+      "total_pnl_per_1u": -71.4
+     }
+    },
+    "强动量反转(|score|>1.5)": {
+     "test_period": {
+      "n": 453,
+      "coverage": 0.1312,
+      "win_rate": 0.532,
+      "win_ci95": [
+       0.486,
+       0.5775
+      ],
+      "ev_per_trade": -0.0424,
+      "total_pnl_per_1u": -19.2
+     }
+    }
+   },
+   "models": {
+    "logistic": {
+     "test": {
+      "at_60pct_signal": {
+       "n": 21,
+       "coverage": 0.0061,
+       "win_rate": 0.7143,
+       "win_ci95": [
+        0.5004,
+        0.8619
+       ],
+       "ev_per_trade": 0.2857,
+       "total_pnl_per_1u": 6.0,
+       "threshold": 0.6,
+       "brier": 0.25,
+       "always_trade": {
+        "n": 3453,
+        "coverage": 1.0,
+        "win_rate": 0.5169,
+        "win_ci95": [
+         0.5003,
+         0.5336
+        ],
+        "ev_per_trade": -0.0695,
+        "total_pnl_per_1u": -240.0
+       }
+      },
+      "at_breakeven_ref": {
+       "n": 627,
+       "coverage": 0.1816,
+       "win_rate": 0.5199,
+       "win_ci95": [
+        0.4808,
+        0.5588
+       ],
+       "ev_per_trade": -0.0641,
+       "total_pnl_per_1u": -40.2,
+       "threshold": 0.5555555555555556,
+       "brier": 0.25,
+       "always_trade": {
+        "n": 3453,
+        "coverage": 1.0,
+        "win_rate": 0.5169,
+        "win_ci95": [
+         0.5003,
+         0.5336
+        ],
+        "ev_per_trade": -0.0695,
+        "total_pnl_per_1u": -240.0
+       }
+      },
+      "calibration": {
+       "brier": 0.25004,
+       "logloss": 0.69323,
+       "ece": 0.03115,
+       "bins": [
+        {
+         "bin": [
+          0.4,
+          0.5
+         ],
+         "n": 2440,
+         "pred": 0.4629,
+         "actual": 0.4971
+        },
+        {
+         "bin": [
+          0.5,
+          0.6
+         ],
+         "n": 992,
+         "pred": 0.5231,
+         "actual": 0.5474
+        }
+       ]
+      }
+     },
+     "test_platt_calibrated": {
+      "at_60pct_signal": {
+       "n": 24,
+       "coverage": 0.007,
+       "win_rate": 0.6667,
+       "win_ci95": [
+        0.4671,
+        0.8203
+       ],
+       "ev_per_trade": 0.2,
+       "total_pnl_per_1u": 4.8,
+       "threshold": 0.6,
+       "brier": 0.2494,
+       "always_trade": {
+        "n": 3453,
+        "coverage": 1.0,
+        "win_rate": 0.5219,
+        "win_ci95": [
+         0.5052,
+         0.5385
+        ],
+        "ev_per_trade": -0.0606,
+        "total_pnl_per_1u": -209.4
+       }
+      },
+      "at_breakeven_ref": {
+       "n": 566,
+       "coverage": 0.1639,
+       "win_rate": 0.5601,
+       "win_ci95": [
+        0.5189,
+        0.6004
+       ],
+       "ev_per_trade": 0.0081,
+       "total_pnl_per_1u": 4.6,
+       "threshold": 0.5555555555555556,
+       "brier": 0.2494,
+       "always_trade": {
+        "n": 3453,
+        "coverage": 1.0,
+        "win_rate": 0.5219,
+        "win_ci95": [
+         0.5052,
+         0.5385
+        ],
+        "ev_per_trade": -0.0606,
+        "total_pnl_per_1u": -209.4
+       }
+      },
+      "calibration": {
+       "brier": 0.24937,
+       "logloss": 0.69189,
+       "ece": 0.01526,
+       "bins": [
+        {
+         "bin": [
+          0.4,
+          0.5
+         ],
+         "n": 1895,
+         "pred": 0.4675,
+         "actual": 0.4913
+        },
+        {
+         "bin": [
+          0.5,
+          0.6
+         ],
+         "n": 1534,
+         "pred": 0.5308,
+         "actual": 0.5359
+        }
+       ]
+      }
+     },
+     "test_BTC_60": {
+      "n": 10,
+      "coverage": 0.0058,
+      "win_rate": 0.7,
+      "win_ci95": [
+       0.3968,
+       0.8922
+      ],
+      "ev_per_trade": 0.26,
+      "total_pnl_per_1u": 2.6,
+      "threshold": 0.6,
+      "brier": 0.2501,
+      "always_trade": {
+       "n": 1726,
+       "coverage": 1.0,
+       "win_rate": 0.5191,
+       "win_ci95": [
+        0.4955,
+        0.5426
+       ],
+       "ev_per_trade": -0.0656,
+       "total_pnl_per_1u": -113.2
+      }
+     },
+     "test_ETH_60": {
+      "n": 11,
+      "coverage": 0.0064,
+      "win_rate": 0.7273,
+      "win_ci95": [
+       0.4343,
+       0.9025
+      ],
+      "ev_per_trade": 0.3091,
+      "total_pnl_per_1u": 3.4,
+      "threshold": 0.6,
+      "brier": 0.25,
+      "always_trade": {
+       "n": 1727,
+       "coverage": 1.0,
+       "win_rate": 0.5148,
+       "win_ci95": [
+        0.4912,
+        0.5383
+       ],
+       "ev_per_trade": -0.0734,
+       "total_pnl_per_1u": -126.8
+      }
+     },
+     "walk_forward": {
+      "at_60pct_signal": {
+       "n": 102,
+       "coverage": 0.0098,
+       "win_rate": 0.6275,
+       "win_ci95": [
+        0.5306,
+        0.7151
+       ],
+       "ev_per_trade": 0.1294,
+       "total_pnl_per_1u": 13.2,
+       "threshold": 0.6,
+       "brier": 0.2495,
+       "always_trade": {
+        "n": 10359,
+        "coverage": 1.0,
+        "win_rate": 0.518,
+        "win_ci95": [
+         0.5084,
+         0.5276
+        ],
+        "ev_per_trade": -0.0676,
+        "total_pnl_per_1u": -700.2
+       }
+      },
+      "at_breakeven_ref": {
+       "n": 1975,
+       "coverage": 0.1907,
+       "win_rate": 0.5428,
+       "win_ci95": [
+        0.5208,
+        0.5647
+       ],
+       "ev_per_trade": -0.023,
+       "total_pnl_per_1u": -45.4,
+       "threshold": 0.5555555555555556,
+       "brier": 0.2495,
+       "always_trade": {
+        "n": 10359,
+        "coverage": 1.0,
+        "win_rate": 0.518,
+        "win_ci95": [
+         0.5084,
+         0.5276
+        ],
+        "ev_per_trade": -0.0676,
+        "total_pnl_per_1u": -700.2
+       }
+      },
+      "calibration": {
+       "brier": 0.24954,
+       "logloss": 0.69222,
+       "ece": 0.01601,
+       "bins": [
+        {
+         "bin": [
+          0.3,
+          0.4
+         ],
+         "n": 85,
+         "pred": 0.3831,
+         "actual": 0.3647
+        },
+        {
+         "bin": [
+          0.4,
+          0.5
+         ],
+         "n": 6885,
+         "pred": 0.4634,
+         "actual": 0.4838
+        },
+        {
+         "bin": [
+          0.5,
+          0.6
+         ],
+         "n": 3372,
+         "pred": 0.5255,
+         "actual": 0.5184
+        }
+       ]
+      }
+     }
+    },
+    "bayes_logistic": {
+     "test": {
+      "at_60pct_signal": {
+       "n": 22,
+       "coverage": 0.0064,
+       "win_rate": 0.7273,
+       "win_ci95": [
+        0.5185,
+        0.8685
+       ],
+       "ev_per_trade": 0.3091,
+       "total_pnl_per_1u": 6.8,
+       "threshold": 0.6,
+       "brier": 0.25,
+       "always_trade": {
+        "n": 3453,
+        "coverage": 1.0,
+        "win_rate": 0.5167,
+        "win_ci95": [
+         0.5,
+         0.5333
+        ],
+        "ev_per_trade": -0.07,
+        "total_pnl_per_1u": -241.8
+       }
+      },
+      "at_breakeven_ref": {
+       "n": 620,
+       "coverage": 0.1796,
+       "win_rate": 0.5274,
+       "win_ci95": [
+        0.4881,
+        0.5664
+       ],
+       "ev_per_trade": -0.0506,
+       "total_pnl_per_1u": -31.4,
+       "threshold": 0.5555555555555556,
+       "brier": 0.25,
+       "always_trade": {
+        "n": 3453,
+        "coverage": 1.0,
+        "win_rate": 0.5167,
+        "win_ci95": [
+         0.5,
+         0.5333
+        ],
+        "ev_per_trade": -0.07,
+        "total_pnl_per_1u": -241.8
+       }
+      },
+      "calibration": {
+       "brier": 0.25,
+       "logloss": 0.69316,
+       "ece": 0.03121,
+       "bins": [
+        {
+         "bin": [
+          0.4,
+          0.5
+         ],
+         "n": 2434,
+         "pred": 0.463,
+         "actual": 0.4975
+        },
+        {
+         "bin": [
+          0.5,
+          0.6
+         ],
+         "n": 997,
+         "pred": 0.5229,
+         "actual": 0.5466
+        }
+       ]
+      }
+     },
+     "test_platt_calibrated": {
+      "at_60pct_signal": {
+       "n": 22,
+       "coverage": 0.0064,
+       "win_rate": 0.6364,
+       "win_ci95": [
+        0.4295,
+        0.8027
+       ],
+       "ev_per_trade": 0.1455,
+       "total_pnl_per_1u": 3.2,
+       "threshold": 0.6,
+       "brier": 0.2493,
+       "always_trade": {
+        "n": 3453,
+        "coverage": 1.0,
+        "win_rate": 0.5222,
+        "win_ci95": [
+         0.5055,
+         0.5388
+        ],
+        "ev_per_trade": -0.0601,
+        "total_pnl_per_1u": -207.6
+       }
+      },
+      "at_breakeven_ref": {
+       "n": 561,
+       "coverage": 0.1625,
+       "win_rate": 0.5651,
+       "win_ci95": [
+        0.5237,
+        0.6055
+       ],
+       "ev_per_trade": 0.0171,
+       "total_pnl_per_1u": 9.6,
+       "threshold": 0.5555555555555556,
+       "brier": 0.2493,
+       "always_trade": {
+        "n": 3453,
+        "coverage": 1.0,
+        "win_rate": 0.5222,
+        "win_ci95": [
+         0.5055,
+         0.5388
+        ],
+        "ev_per_trade": -0.0601,
+        "total_pnl_per_1u": -207.6
+       }
+      },
+      "calibration": {
+       "brier": 0.24934,
+       "logloss": 0.69183,
+       "ece": 0.01506,
+       "bins": [
+        {
+         "bin": [
+          0.4,
+          0.5
+         ],
+         "n": 1898,
+         "pred": 0.4675,
+         "actual": 0.4905
+        },
+        {
+         "bin": [
+          0.5,
+          0.6
+         ],
+         "n": 1533,
+         "pred": 0.5308,
+         "actual": 0.5362
+        }
+       ]
+      }
+     },
+     "test_BTC_60": {
+      "n": 10,
+      "coverage": 0.0058,
+      "win_rate": 0.7,
+      "win_ci95": [
+       0.3968,
+       0.8922
+      ],
+      "ev_per_trade": 0.26,
+      "total_pnl_per_1u": 2.6,
+      "threshold": 0.6,
+      "brier": 0.25,
+      "always_trade": {
+       "n": 1726,
+       "coverage": 1.0,
+       "win_rate": 0.5185,
+       "win_ci95": [
+        0.495,
+        0.542
+       ],
+       "ev_per_trade": -0.0666,
+       "total_pnl_per_1u": -115.0
+      }
+     },
+     "test_ETH_60": {
+      "n": 12,
+      "coverage": 0.0069,
+      "win_rate": 0.75,
+      "win_ci95": [
+       0.4677,
+       0.9111
+      ],
+      "ev_per_trade": 0.35,
+      "total_pnl_per_1u": 4.2,
+      "threshold": 0.6,
+      "brier": 0.25,
+      "always_trade": {
+       "n": 1727,
+       "coverage": 1.0,
+       "win_rate": 0.5148,
+       "win_ci95": [
+        0.4912,
+        0.5383
+       ],
+       "ev_per_trade": -0.0734,
+       "total_pnl_per_1u": -126.8
+      }
+     },
+     "walk_forward": {
+      "at_60pct_signal": {
+       "n": 114,
+       "coverage": 0.011,
+       "win_rate": 0.6316,
+       "win_ci95": [
+        0.5401,
+        0.7145
+       ],
+       "ev_per_trade": 0.1368,
+       "total_pnl_per_1u": 15.6,
+       "threshold": 0.6,
+       "brier": 0.2496,
+       "always_trade": {
+        "n": 10359,
+        "coverage": 1.0,
+        "win_rate": 0.5203,
+        "win_ci95": [
+         0.5107,
+         0.5299
+        ],
+        "ev_per_trade": -0.0634,
+        "total_pnl_per_1u": -657.0
+       }
+      },
+      "at_breakeven_ref": {
+       "n": 2028,
+       "coverage": 0.1958,
+       "win_rate": 0.5434,
+       "win_ci95": [
+        0.5217,
+        0.565
+       ],
+       "ev_per_trade": -0.0219,
+       "total_pnl_per_1u": -44.4,
+       "threshold": 0.5555555555555556,
+       "brier": 0.2496,
+       "always_trade": {
+        "n": 10359,
+        "coverage": 1.0,
+        "win_rate": 0.5203,
+        "win_ci95": [
+         0.5107,
+         0.5299
+        ],
+        "ev_per_trade": -0.0634,
+        "total_pnl_per_1u": -657.0
+       }
+      },
+      "calibration": {
+       "brier": 0.2496,
+       "logloss": 0.69234,
+       "ece": 0.01411,
+       "bins": [
+        {
+         "bin": [
+          0.3,
+          0.4
+         ],
+         "n": 96,
+         "pred": 0.3802,
+         "actual": 0.3438
+        },
+        {
+         "bin": [
+          0.4,
+          0.5
+         ],
+         "n": 6833,
+         "pred": 0.4633,
+         "actual": 0.4824
+        },
+        {
+         "bin": [
+          0.5,
+          0.6
+         ],
+         "n": 3412,
+         "pred": 0.5256,
+         "actual": 0.522
+        }
+       ]
+      }
+     }
+    },
+    "gaussian_nb": {
+     "test": {
+      "at_60pct_signal": {
+       "n": 2321,
+       "coverage": 0.6722,
+       "win_rate": 0.5123,
+       "win_ci95": [
+        0.4919,
+        0.5326
+       ],
+       "ev_per_trade": -0.0779,
+       "total_pnl_per_1u": -180.8,
+       "threshold": 0.6,
+       "brier": 0.2797,
+       "always_trade": {
+        "n": 3453,
+        "coverage": 1.0,
+        "win_rate": 0.5039,
+        "win_ci95": [
+         0.4872,
+         0.5206
+        ],
+        "ev_per_trade": -0.093,
+        "total_pnl_per_1u": -321.0
+       }
+      },
+      "at_breakeven_ref": {
+       "n": 2824,
+       "coverage": 0.8178,
+       "win_rate": 0.5046,
+       "win_ci95": [
+        0.4862,
+        0.523
+       ],
+       "ev_per_trade": -0.0917,
+       "total_pnl_per_1u": -259.0,
+       "threshold": 0.5555555555555556,
+       "brier": 0.2797,
+       "always_trade": {
+        "n": 3453,
+        "coverage": 1.0,
+        "win_rate": 0.5039,
+        "win_ci95": [
+         0.4872,
+         0.5206
+        ],
+        "ev_per_trade": -0.093,
+        "total_pnl_per_1u": -321.0
+       }
+      },
+      "calibration": {
+       "brier": 0.27966,
+       "logloss": 0.78085,
+       "ece": 0.14757,
+       "bins": [
+        {
+         "bin": [
+          0.1,
+          0.2
+         ],
+         "n": 144,
+         "pred": 0.1745,
+         "actual": 0.4444
+        },
+        {
+         "bin": [
+          0.2,
+          0.3
+         ],
+         "n": 863,
+         "pred": 0.256,
+         "actual": 0.4751
+        },
+        {
+         "bin": [
+          0.3,
+          0.4
+         ],
+         "n": 1010,
+         "pred": 0.3474,
+         "actual": 0.5099
+        },
+        {
+         "bin": [
+          0.4,
+          0.5
+         ],
+         "n": 753,
+         "pred": 0.4462,
+         "actual": 0.5418
+        },
+        {
+         "bin": [
+          0.5,
+          0.6
+         ],
+         "n": 379,
+         "pred": 0.5441,
+         "actual": 0.5435
+        },
+        {
+         "bin": [
+          0.6,
+          0.7
+         ],
+         "n": 166,
+         "pred": 0.6445,
+         "actual": 0.5663
+        },
+        {
+         "bin": [
+          0.7,
+          0.8
+         ],
+         "n": 71,
+         "pred": 0.7436,
+         "actual": 0.507
+        },
+        {
+         "bin": [
+          0.9,
+          1.0
+         ],
+         "n": 39,
+         "pred": 0.9627,
+         "actual": 0.5641
+        }
+       ]
+      }
+     },
+     "test_platt_calibrated": {
+      "at_60pct_signal": {
+       "n": 11,
+       "coverage": 0.0032,
+       "win_rate": 0.7273,
+       "win_ci95": [
+        0.4343,
+        0.9025
+       ],
+       "ev_per_trade": 0.3091,
+       "total_pnl_per_1u": 3.4,
+       "threshold": 0.6,
+       "brier": 0.2498,
+       "always_trade": {
+        "n": 3453,
+        "coverage": 1.0,
+        "win_rate": 0.5016,
+        "win_ci95": [
+         0.4849,
+         0.5183
+        ],
+        "ev_per_trade": -0.0971,
+        "total_pnl_per_1u": -335.4
+       }
+      },
+      "at_breakeven_ref": {
+       "n": 30,
+       "coverage": 0.0087,
+       "win_rate": 0.5667,
+       "win_ci95": [
+        0.392,
+        0.7262
+       ],
+       "ev_per_trade": 0.02,
+       "total_pnl_per_1u": 0.6,
+       "threshold": 0.5555555555555556,
+       "brier": 0.2498,
+       "always_trade": {
+        "n": 3453,
+        "coverage": 1.0,
+        "win_rate": 0.5016,
+        "win_ci95": [
+         0.4849,
+         0.5183
+        ],
+        "ev_per_trade": -0.0971,
+        "total_pnl_per_1u": -335.4
+       }
+      },
+      "calibration": {
+       "brier": 0.24982,
+       "logloss": 0.69286,
+       "ece": 0.0155,
+       "bins": [
+        {
+         "bin": [
+          0.4,
+          0.5
+         ],
+         "n": 2499,
+         "pred": 0.4882,
+         "actual": 0.5062
+        },
+        {
+         "bin": [
+          0.5,
+          0.6
+         ],
+         "n": 943,
+         "pred": 0.5106,
+         "actual": 0.5196
+        }
+       ]
+      }
+     },
+     "test_BTC_60": {
+      "n": 1160,
+      "coverage": 0.6721,
+      "win_rate": 0.5043,
+      "win_ci95": [
+       0.4756,
+       0.533
+      ],
+      "ev_per_trade": -0.0922,
+      "total_pnl_per_1u": -107.0,
+      "threshold": 0.6,
+      "brier": 0.2777,
+      "always_trade": {
+       "n": 1726,
+       "coverage": 1.0,
+       "win_rate": 0.5122,
+       "win_ci95": [
+        0.4886,
+        0.5357
+       ],
+       "ev_per_trade": -0.0781,
+       "total_pnl_per_1u": -134.8
+      }
+     },
+     "test_ETH_60": {
+      "n": 1161,
+      "coverage": 0.6723,
+      "win_rate": 0.5202,
+      "win_ci95": [
+       0.4915,
+       0.5489
+      ],
+      "ev_per_trade": -0.0636,
+      "total_pnl_per_1u": -73.8,
+      "threshold": 0.6,
+      "brier": 0.2816,
+      "always_trade": {
+       "n": 1727,
+       "coverage": 1.0,
+       "win_rate": 0.4957,
+       "win_ci95": [
+        0.4721,
+        0.5192
+       ],
+       "ev_per_trade": -0.1078,
+       "total_pnl_per_1u": -186.2
+      }
+     },
+     "walk_forward": {
+      "at_60pct_signal": {
+       "n": 6438,
+       "coverage": 0.6215,
+       "win_rate": 0.5213,
+       "win_ci95": [
+        0.5091,
+        0.5335
+       ],
+       "ev_per_trade": -0.0617,
+       "total_pnl_per_1u": -397.2,
+       "threshold": 0.6,
+       "brier": 0.2765,
+       "always_trade": {
+        "n": 10359,
+        "coverage": 1.0,
+        "win_rate": 0.5157,
+        "win_ci95": [
+         0.5061,
+         0.5253
+        ],
+        "ev_per_trade": -0.0718,
+        "total_pnl_per_1u": -743.4
+       }
+      },
+      "at_breakeven_ref": {
+       "n": 8155,
+       "coverage": 0.7872,
+       "win_rate": 0.5156,
+       "win_ci95": [
+        0.5048,
+        0.5265
+       ],
+       "ev_per_trade": -0.0719,
+       "total_pnl_per_1u": -586.0,
+       "threshold": 0.5555555555555556,
+       "brier": 0.2765,
+       "always_trade": {
+        "n": 10359,
+        "coverage": 1.0,
+        "win_rate": 0.5157,
+        "win_ci95": [
+         0.5061,
+         0.5253
+        ],
+        "ev_per_trade": -0.0718,
+        "total_pnl_per_1u": -743.4
+       }
+      },
+      "calibration": {
+       "brier": 0.27654,
+       "logloss": 0.78891,
+       "ece": 0.134,
+       "bins": [
+        {
+         "bin": [
+          0.0,
+          0.1
+         ],
+         "n": 104,
+         "pred": 0.0472,
+         "actual": 0.4327
+        },
+        {
+         "bin": [
+          0.1,
+          0.2
+         ],
+         "n": 408,
+         "pred": 0.1684,
+         "actual": 0.4436
+        },
+        {
+         "bin": [
+          0.2,
+          0.3
+         ],
+         "n": 1784,
+         "pred": 0.2571,
+         "actual": 0.4709
+        },
+        {
+         "bin": [
+          0.3,
+          0.4
+         ],
+         "n": 2469,
+         "pred": 0.3496,
+         "actual": 0.4868
+        },
+        {
+         "bin": [
+          0.4,
+          0.5
+         ],
+         "n": 2259,
+         "pred": 0.4472,
+         "actual": 0.5011
+        },
+        {
+         "bin": [
+          0.5,
+          0.6
+         ],
+         "n": 1662,
+         "pred": 0.5454,
+         "actual": 0.5168
+        },
+        {
+         "bin": [
+          0.6,
+          0.7
+         ],
+         "n": 906,
+         "pred": 0.6437,
+         "actual": 0.5276
+        },
+        {
+         "bin": [
+          0.7,
+          0.8
+         ],
+         "n": 428,
+         "pred": 0.7426,
+         "actual": 0.479
+        },
+        {
+         "bin": [
+          0.8,
+          0.9
+         ],
+         "n": 181,
+         "pred": 0.8434,
+         "actual": 0.5193
+        },
+        {
+         "bin": [
+          0.9,
+          1.0
+         ],
+         "n": 158,
+         "pred": 0.9608,
+         "actual": 0.519
+        }
+       ]
+      }
+     }
+    },
+    "gbm": {
+     "test": {
+      "at_60pct_signal": {
+       "n": 50,
+       "coverage": 0.0145,
+       "win_rate": 0.62,
+       "win_ci95": [
+        0.4815,
+        0.7414
+       ],
+       "ev_per_trade": 0.116,
+       "total_pnl_per_1u": 5.8,
+       "threshold": 0.6,
+       "brier": 0.2505,
+       "always_trade": {
+        "n": 3453,
+        "coverage": 1.0,
+        "win_rate": 0.5097,
+        "win_ci95": [
+         0.493,
+         0.5264
+        ],
+        "ev_per_trade": -0.0825,
+        "total_pnl_per_1u": -285.0
+       }
+      },
+      "at_breakeven_ref": {
+       "n": 689,
+       "coverage": 0.1995,
+       "win_rate": 0.5196,
+       "win_ci95": [
+        0.4823,
+        0.5567
+       ],
+       "ev_per_trade": -0.0647,
+       "total_pnl_per_1u": -44.6,
+       "threshold": 0.5555555555555556,
+       "brier": 0.2505,
+       "always_trade": {
+        "n": 3453,
+        "coverage": 1.0,
+        "win_rate": 0.5097,
+        "win_ci95": [
+         0.493,
+         0.5264
+        ],
+        "ev_per_trade": -0.0825,
+        "total_pnl_per_1u": -285.0
+       }
+      },
+      "calibration": {
+       "brier": 0.2505,
+       "logloss": 0.69416,
+       "ece": 0.02905,
+       "bins": [
+        {
+         "bin": [
+          0.4,
+          0.5
+         ],
+         "n": 2410,
+         "pred": 0.4627,
+         "actual": 0.5021
+        },
+        {
+         "bin": [
+          0.5,
+          0.6
+         ],
+         "n": 993,
+         "pred": 0.5273,
+         "actual": 0.5327
+        }
+       ]
+      }
+     },
+     "test_platt_calibrated": {
+      "at_60pct_signal": {
+       "n": 26,
+       "coverage": 0.0075,
+       "win_rate": 0.5769,
+       "win_ci95": [
+        0.3895,
+        0.7446
+       ],
+       "ev_per_trade": 0.0385,
+       "total_pnl_per_1u": 1.0,
+       "threshold": 0.6,
+       "brier": 0.2498,
+       "always_trade": {
+        "n": 3453,
+        "coverage": 1.0,
+        "win_rate": 0.5172,
+        "win_ci95": [
+         0.5006,
+         0.5339
+        ],
+        "ev_per_trade": -0.069,
+        "total_pnl_per_1u": -238.2
+       }
+      },
+      "at_breakeven_ref": {
+       "n": 386,
+       "coverage": 0.1118,
+       "win_rate": 0.5751,
+       "win_ci95": [
+        0.5253,
+        0.6235
+       ],
+       "ev_per_trade": 0.0352,
+       "total_pnl_per_1u": 13.6,
+       "threshold": 0.5555555555555556,
+       "brier": 0.2498,
+       "always_trade": {
+        "n": 3453,
+        "coverage": 1.0,
+        "win_rate": 0.5172,
+        "win_ci95": [
+         0.5006,
+         0.5339
+        ],
+        "ev_per_trade": -0.069,
+        "total_pnl_per_1u": -238.2
+       }
+      },
+      "calibration": {
+       "brier": 0.24976,
+       "logloss": 0.69267,
+       "ece": 0.01484,
+       "bins": [
+        {
+         "bin": [
+          0.4,
+          0.5
+         ],
+         "n": 2051,
+         "pred": 0.4731,
+         "actual": 0.4944
+        },
+        {
+         "bin": [
+          0.5,
+          0.6
+         ],
+         "n": 1376,
+         "pred": 0.5279,
+         "actual": 0.5334
+        }
+       ]
+      }
+     },
+     "test_BTC_60": {
+      "n": 19,
+      "coverage": 0.011,
+      "win_rate": 0.4737,
+      "win_ci95": [
+       0.2733,
+       0.6829
+      ],
+      "ev_per_trade": -0.1474,
+      "total_pnl_per_1u": -2.8,
+      "threshold": 0.6,
+      "brier": 0.2502,
+      "always_trade": {
+       "n": 1726,
+       "coverage": 1.0,
+       "win_rate": 0.5098,
+       "win_ci95": [
+        0.4863,
+        0.5334
+       ],
+       "ev_per_trade": -0.0823,
+       "total_pnl_per_1u": -142.0
+      }
+     },
+     "test_ETH_60": {
+      "n": 31,
+      "coverage": 0.018,
+      "win_rate": 0.7097,
+      "win_ci95": [
+       0.5341,
+       0.839
+      ],
+      "ev_per_trade": 0.2774,
+      "total_pnl_per_1u": 8.6,
+      "threshold": 0.6,
+      "brier": 0.2508,
+      "always_trade": {
+       "n": 1727,
+       "coverage": 1.0,
+       "win_rate": 0.5096,
+       "win_ci95": [
+        0.486,
+        0.5331
+       ],
+       "ev_per_trade": -0.0828,
+       "total_pnl_per_1u": -143.0
+      }
+     }
+    }
+   },
+   "hyper": {
+    "logistic_l2": 0.1,
+    "bayes_sigma_prior": 0.25,
+    "gbm_trees": 57
+   },
+   "chosen_for_app": "logistic"
+  },
+  "30": {
+   "samples": 5752,
+   "up_rate": 0.4922,
+   "rules": {
+    "动量5m": {
+     "test_period": {
+      "n": 1150,
+      "coverage": 0.9991,
+      "win_rate": 0.4939,
+      "win_ci95": [
+       0.4651,
+       0.5228
+      ],
+      "ev_per_trade": -0.111,
+      "total_pnl_per_1u": -127.6
+     }
+    },
+    "动量15m": {
+     "test_period": {
+      "n": 1149,
+      "coverage": 0.9983,
+      "win_rate": 0.5004,
+      "win_ci95": [
+       0.4716,
+       0.5293
+      ],
+      "ev_per_trade": -0.0992,
+      "total_pnl_per_1u": -114.0
+     }
+    },
+    "动量60m": {
+     "test_period": {
+      "n": 1151,
+      "coverage": 1.0,
+      "win_rate": 0.477,
+      "win_ci95": [
+       0.4482,
+       0.5059
+      ],
+      "ev_per_trade": -0.1414,
+      "total_pnl_per_1u": -162.8
+     }
+    },
+    "均线5/20趋势": {
+     "test_period": {
+      "n": 1151,
+      "coverage": 1.0,
+      "win_rate": 0.5152,
+      "win_ci95": [
+       0.4863,
+       0.544
+      ],
+      "ev_per_trade": -0.0726,
+      "total_pnl_per_1u": -83.6
+     }
+    },
+    "RSI反转(>60跌<40涨)": {
+     "test_period": {
+      "n": 599,
+      "coverage": 0.5204,
+      "win_rate": 0.5058,
+      "win_ci95": [
+       0.4659,
+       0.5457
+      ],
+      "ev_per_trade": -0.0895,
+      "total_pnl_per_1u": -53.6
+     }
+    },
+    "RSI趋势(>55涨<45跌)": {
+     "test_period": {
+      "n": 865,
+      "coverage": 0.7515,
+      "win_rate": 0.5006,
+      "win_ci95": [
+       0.4673,
+       0.5338
+      ],
+      "ev_per_trade": -0.099,
+      "total_pnl_per_1u": -85.6
+     }
+    },
+    "布林z反转(|z|>1)": {
+     "test_period": {
+      "n": 558,
+      "coverage": 0.4848,
+      "win_rate": 0.5215,
+      "win_ci95": [
+       0.4801,
+       0.5627
+      ],
+      "ev_per_trade": -0.0613,
+      "total_pnl_per_1u": -34.2
+     }
+    },
+    "布林z趋势(|z|>1)": {
+     "test_period": {
+      "n": 558,
+      "coverage": 0.4848,
+      "win_rate": 0.4785,
+      "win_ci95": [
+       0.4373,
+       0.5199
+      ],
+      "ev_per_trade": -0.1387,
+      "total_pnl_per_1u": -77.4
+     }
+    },
+    "动量+均线共振": {
+     "test_period": {
+      "n": 685,
+      "coverage": 0.5951,
+      "win_rate": 0.5036,
+      "win_ci95": [
+       0.4663,
+       0.541
+      ],
+      "ev_per_trade": -0.0934,
+      "total_pnl_per_1u": -64.0
+     }
+    },
+    "强动量5m(|score|>1.5)": {
+     "test_period": {
+      "n": 150,
+      "coverage": 0.1303,
+      "win_rate": 0.5067,
+      "win_ci95": [
+       0.4275,
+       0.5855
+      ],
+      "ev_per_trade": -0.088,
+      "total_pnl_per_1u": -13.2
+     }
+    },
+    "强动量反转(|score|>1.5)": {
+     "test_period": {
+      "n": 150,
+      "coverage": 0.1303,
+      "win_rate": 0.4933,
+      "win_ci95": [
+       0.4145,
+       0.5725
+      ],
+      "ev_per_trade": -0.112,
+      "total_pnl_per_1u": -16.8
+     }
+    }
+   },
+   "models": {
+    "logistic": {
+     "test": {
+      "at_60pct_signal": {
+       "n": 0,
+       "coverage": 0.0,
+       "win_rate": null,
+       "ev_per_trade": null,
+       "threshold": 0.6,
+       "brier": 0.2514,
+       "always_trade": {
+        "n": 1151,
+        "coverage": 1.0,
+        "win_rate": 0.4909,
+        "win_ci95": [
+         0.4621,
+         0.5197
+        ],
+        "ev_per_trade": -0.1164,
+        "total_pnl_per_1u": -134.0
+       }
+      },
+      "at_breakeven_ref": {
+       "n": 72,
+       "coverage": 0.0626,
+       "win_rate": 0.5694,
+       "win_ci95": [
+        0.4544,
+        0.6774
+       ],
+       "ev_per_trade": 0.025,
+       "total_pnl_per_1u": 1.8,
+       "threshold": 0.5555555555555556,
+       "brier": 0.2514,
+       "always_trade": {
+        "n": 1151,
+        "coverage": 1.0,
+        "win_rate": 0.4909,
+        "win_ci95": [
+         0.4621,
+         0.5197
+        ],
+        "ev_per_trade": -0.1164,
+        "total_pnl_per_1u": -134.0
+       }
+      },
+      "calibration": {
+       "brier": 0.25142,
+       "logloss": 0.69599,
+       "ece": 0.03649,
+       "bins": [
+        {
+         "bin": [
+          0.4,
+          0.5
+         ],
+         "n": 979,
+         "pred": 0.4703,
+         "actual": 0.5128
+        },
+        {
+         "bin": [
+          0.5,
+          0.6
+         ],
+         "n": 172,
+         "pred": 0.5094,
+         "actual": 0.5116
+        }
+       ]
+      }
+     },
+     "test_platt_calibrated": {
+      "at_60pct_signal": {
+       "n": 0,
+       "coverage": 0.0,
+       "win_rate": null,
+       "ev_per_trade": null,
+       "threshold": 0.6,
+       "brier": 0.25,
+       "always_trade": {
+        "n": 1151,
+        "coverage": 1.0,
+        "win_rate": 0.5204,
+        "win_ci95": [
+         0.4915,
+         0.5492
+        ],
+        "ev_per_trade": -0.0632,
+        "total_pnl_per_1u": -72.8
+       }
+      },
+      "at_breakeven_ref": {
+       "n": 18,
+       "coverage": 0.0156,
+       "win_rate": 0.4444,
+       "win_ci95": [
+        0.2456,
+        0.6628
+       ],
+       "ev_per_trade": -0.2,
+       "total_pnl_per_1u": -3.6,
+       "threshold": 0.5555555555555556,
+       "brier": 0.25,
+       "always_trade": {
+        "n": 1151,
+        "coverage": 1.0,
+        "win_rate": 0.5204,
+        "win_ci95": [
+         0.4915,
+         0.5492
+        ],
+        "ev_per_trade": -0.0632,
+        "total_pnl_per_1u": -72.8
+       }
+      },
+      "calibration": {
+       "brier": 0.25002,
+       "logloss": 0.6932,
+       "ece": 0.00707,
+       "bins": [
+        {
+         "bin": [
+          0.4,
+          0.5
+         ],
+         "n": 155,
+         "pred": 0.4924,
+         "actual": 0.471
+        },
+        {
+         "bin": [
+          0.5,
+          0.6
+         ],
+         "n": 996,
+         "pred": 0.5239,
+         "actual": 0.5191
+        }
+       ]
+      }
+     },
+     "test_BTC_60": {
+      "n": 0,
+      "coverage": 0.0,
+      "win_rate": null,
+      "ev_per_trade": null,
+      "threshold": 0.6,
+      "brier": 0.2516,
+      "always_trade": {
+       "n": 575,
+       "coverage": 1.0,
+       "win_rate": 0.4957,
+       "win_ci95": [
+        0.4549,
+        0.5364
+       ],
+       "ev_per_trade": -0.1078,
+       "total_pnl_per_1u": -62.0
+      }
+     },
+     "test_ETH_60": {
+      "n": 0,
+      "coverage": 0.0,
+      "win_rate": null,
+      "ev_per_trade": null,
+      "threshold": 0.6,
+      "brier": 0.2513,
+      "always_trade": {
+       "n": 576,
+       "coverage": 1.0,
+       "win_rate": 0.4861,
+       "win_ci95": [
+        0.4455,
+        0.5269
+       ],
+       "ev_per_trade": -0.125,
+       "total_pnl_per_1u": -72.0
+      }
+     },
+     "walk_forward": {
+      "at_60pct_signal": {
+       "n": 45,
+       "coverage": 0.013,
+       "win_rate": 0.5778,
+       "win_ci95": [
+        0.433,
+        0.7103
+       ],
+       "ev_per_trade": 0.04,
+       "total_pnl_per_1u": 1.8,
+       "threshold": 0.6,
+       "brier": 0.251,
+       "always_trade": {
+        "n": 3452,
+        "coverage": 1.0,
+        "win_rate": 0.5009,
+        "win_ci95": [
+         0.4842,
+         0.5175
+        ],
+        "ev_per_trade": -0.0984,
+        "total_pnl_per_1u": -339.8
+       }
+      },
+      "at_breakeven_ref": {
+       "n": 380,
+       "coverage": 0.1101,
+       "win_rate": 0.5105,
+       "win_ci95": [
+        0.4604,
+        0.5604
+       ],
+       "ev_per_trade": -0.0811,
+       "total_pnl_per_1u": -30.8,
+       "threshold": 0.5555555555555556,
+       "brier": 0.251,
+       "always_trade": {
+        "n": 3452,
+        "coverage": 1.0,
+        "win_rate": 0.5009,
+        "win_ci95": [
+         0.4842,
+         0.5175
+        ],
+        "ev_per_trade": -0.0984,
+        "total_pnl_per_1u": -339.8
+       }
+      },
+      "calibration": {
+       "brier": 0.25099,
+       "logloss": 0.69517,
+       "ece": 0.02708,
+       "bins": [
+        {
+         "bin": [
+          0.3,
+          0.4
+         ],
+         "n": 36,
+         "pred": 0.3741,
+         "actual": 0.4444
+        },
+        {
+         "bin": [
+          0.4,
+          0.5
+         ],
+         "n": 2549,
+         "pred": 0.4692,
+         "actual": 0.5029
+        },
+        {
+         "bin": [
+          0.5,
+          0.6
+         ],
+         "n": 858,
+         "pred": 0.514,
+         "actual": 0.5082
+        }
+       ]
+      }
+     }
+    },
+    "bayes_logistic": {
+     "test": {
+      "at_60pct_signal": {
+       "n": 40,
+       "coverage": 0.0348,
+       "win_rate": 0.425,
+       "win_ci95": [
+        0.2851,
+        0.5781
+       ],
+       "ev_per_trade": -0.235,
+       "total_pnl_per_1u": -9.4,
+       "threshold": 0.6,
+       "brier": 0.2525,
+       "always_trade": {
+        "n": 1151,
+        "coverage": 1.0,
+        "win_rate": 0.5056,
+        "win_ci95": [
+         0.4768,
+         0.5345
+        ],
+        "ev_per_trade": -0.0898,
+        "total_pnl_per_1u": -103.4
+       }
+      },
+      "at_breakeven_ref": {
+       "n": 283,
+       "coverage": 0.2459,
+       "win_rate": 0.5018,
+       "win_ci95": [
+        0.4439,
+        0.5596
+       ],
+       "ev_per_trade": -0.0968,
+       "total_pnl_per_1u": -27.4,
+       "threshold": 0.5555555555555556,
+       "brier": 0.2525,
+       "always_trade": {
+        "n": 1151,
+        "coverage": 1.0,
+        "win_rate": 0.5056,
+        "win_ci95": [
+         0.4768,
+         0.5345
+        ],
+        "ev_per_trade": -0.0898,
+        "total_pnl_per_1u": -103.4
+       }
+      },
+      "calibration": {
+       "brier": 0.25249,
+       "logloss": 0.69826,
+       "ece": 0.03662,
+       "bins": [
+        {
+         "bin": [
+          0.3,
+          0.4
+         ],
+         "n": 37,
+         "pred": 0.384,
+         "actual": 0.5676
+        },
+        {
+         "bin": [
+          0.4,
+          0.5
+         ],
+         "n": 808,
+         "pred": 0.4606,
+         "actual": 0.5012
+        },
+        {
+         "bin": [
+          0.5,
+          0.6
+         ],
+         "n": 303,
+         "pred": 0.5263,
+         "actual": 0.5347
+        }
+       ]
+      }
+     },
+     "test_platt_calibrated": {
+      "at_60pct_signal": {
+       "n": 0,
+       "coverage": 0.0,
+       "win_rate": null,
+       "ev_per_trade": null,
+       "threshold": 0.6,
+       "brier": 0.2499,
+       "always_trade": {
+        "n": 1151,
+        "coverage": 1.0,
+        "win_rate": 0.5091,
+        "win_ci95": [
+         0.4803,
+         0.5379
+        ],
+        "ev_per_trade": -0.0836,
+        "total_pnl_per_1u": -96.2
+       }
+      },
+      "at_breakeven_ref": {
+       "n": 2,
+       "coverage": 0.0017,
+       "win_rate": 0.5,
+       "win_ci95": [
+        0.0945,
+        0.9055
+       ],
+       "ev_per_trade": -0.1,
+       "total_pnl_per_1u": -0.2,
+       "threshold": 0.5555555555555556,
+       "brier": 0.2499,
+       "always_trade": {
+        "n": 1151,
+        "coverage": 1.0,
+        "win_rate": 0.5091,
+        "win_ci95": [
+         0.4803,
+         0.5379
+        ],
+        "ev_per_trade": -0.0836,
+        "total_pnl_per_1u": -96.2
+       }
+      },
+      "calibration": {
+       "brier": 0.2499,
+       "logloss": 0.69294,
+       "ece": 0.01057,
+       "bins": [
+        {
+         "bin": [
+          0.4,
+          0.5
+         ],
+         "n": 46,
+         "pred": 0.4947,
+         "actual": 0.5435
+        },
+        {
+         "bin": [
+          0.5,
+          0.6
+         ],
+         "n": 1105,
+         "pred": 0.5203,
+         "actual": 0.5113
+        }
+       ]
+      }
+     },
+     "test_BTC_60": {
+      "n": 20,
+      "coverage": 0.0348,
+      "win_rate": 0.45,
+      "win_ci95": [
+       0.2582,
+       0.6579
+      ],
+      "ev_per_trade": -0.19,
+      "total_pnl_per_1u": -3.8,
+      "threshold": 0.6,
+      "brier": 0.252,
+      "always_trade": {
+       "n": 575,
+       "coverage": 1.0,
+       "win_rate": 0.513,
+       "win_ci95": [
+        0.4722,
+        0.5537
+       ],
+       "ev_per_trade": -0.0765,
+       "total_pnl_per_1u": -44.0
+      }
+     },
+     "test_ETH_60": {
+      "n": 20,
+      "coverage": 0.0347,
+      "win_rate": 0.4,
+      "win_ci95": [
+       0.2188,
+       0.6134
+      ],
+      "ev_per_trade": -0.28,
+      "total_pnl_per_1u": -5.6,
+      "threshold": 0.6,
+      "brier": 0.253,
+      "always_trade": {
+       "n": 576,
+       "coverage": 1.0,
+       "win_rate": 0.4983,
+       "win_ci95": [
+        0.4576,
+        0.539
+       ],
+       "ev_per_trade": -0.1031,
+       "total_pnl_per_1u": -59.4
+      }
+     },
+     "walk_forward": {
+      "at_60pct_signal": {
+       "n": 239,
+       "coverage": 0.0692,
+       "win_rate": 0.5105,
+       "win_ci95": [
+        0.4474,
+        0.5732
+       ],
+       "ev_per_trade": -0.0812,
+       "total_pnl_per_1u": -19.4,
+       "threshold": 0.6,
+       "brier": 0.252,
+       "always_trade": {
+        "n": 3452,
+        "coverage": 1.0,
+        "win_rate": 0.507,
+        "win_ci95": [
+         0.4903,
+         0.5236
+        ],
+        "ev_per_trade": -0.0875,
+        "total_pnl_per_1u": -302.0
+       }
+      },
+      "at_breakeven_ref": {
+       "n": 915,
+       "coverage": 0.2651,
+       "win_rate": 0.5137,
+       "win_ci95": [
+        0.4813,
+        0.5459
+       ],
+       "ev_per_trade": -0.0754,
+       "total_pnl_per_1u": -69.0,
+       "threshold": 0.5555555555555556,
+       "brier": 0.252,
+       "always_trade": {
+        "n": 3452,
+        "coverage": 1.0,
+        "win_rate": 0.507,
+        "win_ci95": [
+         0.4903,
+         0.5236
+        ],
+        "ev_per_trade": -0.0875,
+        "total_pnl_per_1u": -302.0
+       }
+      },
+      "calibration": {
+       "brier": 0.25196,
+       "logloss": 0.69717,
+       "ece": 0.03386,
+       "bins": [
+        {
+         "bin": [
+          0.3,
+          0.4
+         ],
+         "n": 201,
+         "pred": 0.3718,
+         "actual": 0.5075
+        },
+        {
+         "bin": [
+          0.4,
+          0.5
+         ],
+         "n": 2083,
+         "pred": 0.4618,
+         "actual": 0.4964
+        },
+        {
+         "bin": [
+          0.5,
+          0.6
+         ],
+         "n": 1130,
+         "pred": 0.528,
+         "actual": 0.5124
+        }
+       ]
+      }
+     }
+    },
+    "gaussian_nb": {
+     "test": {
+      "at_60pct_signal": {
+       "n": 1040,
+       "coverage": 0.9036,
+       "win_rate": 0.5192,
+       "win_ci95": [
+        0.4888,
+        0.5495
+       ],
+       "ev_per_trade": -0.0654,
+       "total_pnl_per_1u": -68.0,
+       "threshold": 0.6,
+       "brier": 0.3094,
+       "always_trade": {
+        "n": 1151,
+        "coverage": 1.0,
+        "win_rate": 0.5117,
+        "win_ci95": [
+         0.4829,
+         0.5405
+        ],
+        "ev_per_trade": -0.0789,
+        "total_pnl_per_1u": -90.8
+       }
+      },
+      "at_breakeven_ref": {
+       "n": 1096,
+       "coverage": 0.9522,
+       "win_rate": 0.5173,
+       "win_ci95": [
+        0.4877,
+        0.5468
+       ],
+       "ev_per_trade": -0.0688,
+       "total_pnl_per_1u": -75.4,
+       "threshold": 0.5555555555555556,
+       "brier": 0.3094,
+       "always_trade": {
+        "n": 1151,
+        "coverage": 1.0,
+        "win_rate": 0.5117,
+        "win_ci95": [
+         0.4829,
+         0.5405
+        ],
+        "ev_per_trade": -0.0789,
+        "total_pnl_per_1u": -90.8
+       }
+      },
+      "calibration": {
+       "brier": 0.30941,
+       "logloss": 0.88825,
+       "ece": 0.22146,
+       "bins": [
+        {
+         "bin": [
+          0.0,
+          0.1
+         ],
+         "n": 30,
+         "pred": 0.0304,
+         "actual": 0.5
+        },
+        {
+         "bin": [
+          0.4,
+          0.5
+         ],
+         "n": 34,
+         "pred": 0.4526,
+         "actual": 0.4706
+        },
+        {
+         "bin": [
+          0.5,
+          0.6
+         ],
+         "n": 77,
+         "pred": 0.56,
+         "actual": 0.4026
+        },
+        {
+         "bin": [
+          0.6,
+          0.7
+         ],
+         "n": 198,
+         "pred": 0.6615,
+         "actual": 0.5303
+        },
+        {
+         "bin": [
+          0.7,
+          0.8
+         ],
+         "n": 474,
+         "pred": 0.7557,
+         "actual": 0.5316
+        },
+        {
+         "bin": [
+          0.8,
+          0.9
+         ],
+         "n": 293,
+         "pred": 0.829,
+         "actual": 0.5017
+        }
+       ]
+      }
+     },
+     "test_platt_calibrated": {
+      "at_60pct_signal": {
+       "n": 0,
+       "coverage": 0.0,
+       "win_rate": null,
+       "ev_per_trade": null,
+       "threshold": 0.6,
+       "brier": 0.2499,
+       "always_trade": {
+        "n": 1151,
+        "coverage": 1.0,
+        "win_rate": 0.5126,
+        "win_ci95": [
+         0.4837,
+         0.5414
+        ],
+        "ev_per_trade": -0.0773,
+        "total_pnl_per_1u": -89.0
+       }
+      },
+      "at_breakeven_ref": {
+       "n": 0,
+       "coverage": 0.0,
+       "win_rate": null,
+       "ev_per_trade": null,
+       "threshold": 0.5555555555555556,
+       "brier": 0.2499,
+       "always_trade": {
+        "n": 1151,
+        "coverage": 1.0,
+        "win_rate": 0.5126,
+        "win_ci95": [
+         0.4837,
+         0.5414
+        ],
+        "ev_per_trade": -0.0773,
+        "total_pnl_per_1u": -89.0
+       }
+      },
+      "calibration": {
+       "brier": 0.24988,
+       "logloss": 0.69291,
+       "ece": 0.00629,
+       "bins": [
+        {
+         "bin": [
+          0.5,
+          0.6
+         ],
+         "n": 1151,
+         "pred": 0.5189,
+         "actual": 0.5126
+        }
+       ]
+      }
+     },
+     "test_BTC_60": {
+      "n": 523,
+      "coverage": 0.9096,
+      "win_rate": 0.5239,
+      "win_ci95": [
+       0.4811,
+       0.5664
+      ],
+      "ev_per_trade": -0.057,
+      "total_pnl_per_1u": -29.8,
+      "threshold": 0.6,
+      "brier": 0.3069,
+      "always_trade": {
+       "n": 575,
+       "coverage": 1.0,
+       "win_rate": 0.5148,
+       "win_ci95": [
+        0.474,
+        0.5554
+       ],
+       "ev_per_trade": -0.0734,
+       "total_pnl_per_1u": -42.2
+      }
+     },
+     "test_ETH_60": {
+      "n": 517,
+      "coverage": 0.8976,
+      "win_rate": 0.5145,
+      "win_ci95": [
+       0.4715,
+       0.5573
+      ],
+      "ev_per_trade": -0.0739,
+      "total_pnl_per_1u": -38.2,
+      "threshold": 0.6,
+      "brier": 0.312,
+      "always_trade": {
+       "n": 576,
+       "coverage": 1.0,
+       "win_rate": 0.5087,
+       "win_ci95": [
+        0.4679,
+        0.5493
+       ],
+       "ev_per_trade": -0.0844,
+       "total_pnl_per_1u": -48.6
+      }
+     },
+     "walk_forward": {
+      "at_60pct_signal": {
+       "n": 2712,
+       "coverage": 0.7856,
+       "win_rate": 0.5225,
+       "win_ci95": [
+        0.5037,
+        0.5412
+       ],
+       "ev_per_trade": -0.0595,
+       "total_pnl_per_1u": -161.4,
+       "threshold": 0.6,
+       "brier": 0.2952,
+       "always_trade": {
+        "n": 3452,
+        "coverage": 1.0,
+        "win_rate": 0.513,
+        "win_ci95": [
+         0.4964,
+         0.5297
+        ],
+        "ev_per_trade": -0.0765,
+        "total_pnl_per_1u": -264.2
+       }
+      },
+      "at_breakeven_ref": {
+       "n": 3047,
+       "coverage": 0.8827,
+       "win_rate": 0.5185,
+       "win_ci95": [
+        0.5008,
+        0.5362
+       ],
+       "ev_per_trade": -0.0666,
+       "total_pnl_per_1u": -203.0,
+       "threshold": 0.5555555555555556,
+       "brier": 0.2952,
+       "always_trade": {
+        "n": 3452,
+        "coverage": 1.0,
+        "win_rate": 0.513,
+        "win_ci95": [
+         0.4964,
+         0.5297
+        ],
+        "ev_per_trade": -0.0765,
+        "total_pnl_per_1u": -264.2
+       }
+      },
+      "calibration": {
+       "brier": 0.29523,
+       "logloss": 0.92517,
+       "ece": 0.18816,
+       "bins": [
+        {
+         "bin": [
+          0.0,
+          0.1
+         ],
+         "n": 230,
+         "pred": 0.0302,
+         "actual": 0.4609
+        },
+        {
+         "bin": [
+          0.1,
+          0.2
+         ],
+         "n": 95,
+         "pred": 0.1536,
+         "actual": 0.4211
+        },
+        {
+         "bin": [
+          0.2,
+          0.3
+         ],
+         "n": 154,
+         "pred": 0.2548,
+         "actual": 0.4935
+        },
+        {
+         "bin": [
+          0.3,
+          0.4
+         ],
+         "n": 269,
+         "pred": 0.3548,
+         "actual": 0.5316
+        },
+        {
+         "bin": [
+          0.4,
+          0.5
+         ],
+         "n": 310,
+         "pred": 0.4535,
+         "actual": 0.471
+        },
+        {
+         "bin": [
+          0.5,
+          0.6
+         ],
+         "n": 430,
+         "pred": 0.5536,
+         "actual": 0.4419
+        },
+        {
+         "bin": [
+          0.6,
+          0.7
+         ],
+         "n": 724,
+         "pred": 0.6552,
+         "actual": 0.5318
+        },
+        {
+         "bin": [
+          0.7,
+          0.8
+         ],
+         "n": 982,
+         "pred": 0.7486,
+         "actual": 0.5326
+        },
+        {
+         "bin": [
+          0.8,
+          0.9
+         ],
+         "n": 254,
+         "pred": 0.8259,
+         "actual": 0.4882
+        }
+       ]
+      }
+     }
+    },
+    "gbm": {
+     "test": {
+      "at_60pct_signal": {
+       "n": 0,
+       "coverage": 0.0,
+       "win_rate": null,
+       "ev_per_trade": null,
+       "threshold": 0.6,
+       "brier": 0.2518,
+       "always_trade": {
+        "n": 1151,
+        "coverage": 1.0,
+        "win_rate": 0.4822,
+        "win_ci95": [
+         0.4534,
+         0.5111
+        ],
+        "ev_per_trade": -0.1321,
+        "total_pnl_per_1u": -152.0
+       }
+      },
+      "at_breakeven_ref": {
+       "n": 90,
+       "coverage": 0.0782,
+       "win_rate": 0.4444,
+       "win_ci95": [
+        0.3462,
+        0.5473
+       ],
+       "ev_per_trade": -0.2,
+       "total_pnl_per_1u": -18.0,
+       "threshold": 0.5555555555555556,
+       "brier": 0.2518,
+       "always_trade": {
+        "n": 1151,
+        "coverage": 1.0,
+        "win_rate": 0.4822,
+        "win_ci95": [
+         0.4534,
+         0.5111
+        ],
+        "ev_per_trade": -0.1321,
+        "total_pnl_per_1u": -152.0
+       }
+      },
+      "calibration": {
+       "brier": 0.25176,
+       "logloss": 0.69669,
+       "ece": 0.04854,
+       "bins": [
+        {
+         "bin": [
+          0.4,
+          0.5
+         ],
+         "n": 909,
+         "pred": 0.4673,
+         "actual": 0.5193
+        },
+        {
+         "bin": [
+          0.5,
+          0.6
+         ],
+         "n": 242,
+         "pred": 0.5234,
+         "actual": 0.4876
+        }
+       ]
+      }
+     },
+     "test_platt_calibrated": {
+      "at_60pct_signal": {
+       "n": 0,
+       "coverage": 0.0,
+       "win_rate": null,
+       "ev_per_trade": null,
+       "threshold": 0.6,
+       "brier": 0.2501,
+       "always_trade": {
+        "n": 1151,
+        "coverage": 1.0,
+        "win_rate": 0.5065,
+        "win_ci95": [
+         0.4777,
+         0.5353
+        ],
+        "ev_per_trade": -0.0883,
+        "total_pnl_per_1u": -101.6
+       }
+      },
+      "at_breakeven_ref": {
+       "n": 30,
+       "coverage": 0.0261,
+       "win_rate": 0.5333,
+       "win_ci95": [
+        0.3614,
+        0.6977
+       ],
+       "ev_per_trade": -0.04,
+       "total_pnl_per_1u": -1.2,
+       "threshold": 0.5555555555555556,
+       "brier": 0.2501,
+       "always_trade": {
+        "n": 1151,
+        "coverage": 1.0,
+        "win_rate": 0.5065,
+        "win_ci95": [
+         0.4777,
+         0.5353
+        ],
+        "ev_per_trade": -0.0883,
+        "total_pnl_per_1u": -101.6
+       }
+      },
+      "calibration": {
+       "brier": 0.2501,
+       "logloss": 0.69335,
+       "ece": 0.01257,
+       "bins": [
+        {
+         "bin": [
+          0.4,
+          0.5
+         ],
+         "n": 57,
+         "pred": 0.4972,
+         "actual": 0.5614
+        },
+        {
+         "bin": [
+          0.5,
+          0.6
+         ],
+         "n": 1094,
+         "pred": 0.5199,
+         "actual": 0.5101
+        }
+       ]
+      }
+     },
+     "test_BTC_60": {
+      "n": 0,
+      "coverage": 0.0,
+      "win_rate": null,
+      "ev_per_trade": null,
+      "threshold": 0.6,
+      "brier": 0.2524,
+      "always_trade": {
+       "n": 575,
+       "coverage": 1.0,
+       "win_rate": 0.4835,
+       "win_ci95": [
+        0.4429,
+        0.5243
+       ],
+       "ev_per_trade": -0.1297,
+       "total_pnl_per_1u": -74.6
+      }
+     },
+     "test_ETH_60": {
+      "n": 0,
+      "coverage": 0.0,
+      "win_rate": null,
+      "ev_per_trade": null,
+      "threshold": 0.6,
+      "brier": 0.2511,
+      "always_trade": {
+       "n": 576,
+       "coverage": 1.0,
+       "win_rate": 0.4809,
+       "win_ci95": [
+        0.4404,
+        0.5217
+       ],
+       "ev_per_trade": -0.1344,
+       "total_pnl_per_1u": -77.4
+      }
+     }
+    }
+   },
+   "hyper": {
+    "logistic_l2": 1000.0,
+    "bayes_sigma_prior": 0.25,
+    "gbm_trees": 19
+   },
+   "chosen_for_app": "logistic"
+  }
+ }
+}
