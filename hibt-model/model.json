@@ -431,5 +431,15 @@
  },
  "signal_threshold": 0.6,
  "trained_at": "2027-01-01T07:03:37.963571+00:00",
- "note": "BTC/ETH共用; 29维1m特征(借鉴33rsi多指标,已去stale); 概率经走步OOF Platt校准到真实胜率, 非保证; 不自动下单"
+ "note": "BTC/ETH共用; 29维1m特征; Kalshi共识门控: 动量60s+上一周期结果+趋势MA5/20至少2/3与模型方向一致才信号; 概率经Platt校准, 非保证; 不自动下单",
+ "strategy": {
+  "name": "kalshi_consensus",
+  "min_votes": 2,
+  "components": [
+   "momentum_60s",
+   "previous_horizon_result",
+   "trend_ma5_ma20"
+  ],
+  "signal_threshold": 0.5
+ }
 }
