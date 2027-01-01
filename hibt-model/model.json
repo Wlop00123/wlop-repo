@@ -40,7 +40,7 @@
  "feature_dim": 36,
  "strategy": {
   "name": "model36_ev_gate",
-  "ev_margin": 0.0144,
+  "ev_margin": 0.0,
   "borrowed": [
    "reversal_features",
    "consensus_vote_features",
@@ -536,7 +536,7 @@
    "platt_b": 0.01768120010527935
   }
  },
- "signal_threshold": 0.57,
+ "signal_threshold": 0.5556,
  "trained_at": "2027-01-01T11:06:43.236685+00:00",
- "note": "BTC/ETH共用; 36维1m特征(原29+反转5+共识投票2); EV门槛57%; 概率经走步OOF Platt校准到真实胜率, 非保证; 不自动下单"
+ "note": "BTC/ETH共用; 36维1m特征(原29+反转5+共识投票2); 门槛55.56%(保本); 概率经走步OOF Platt校准到真实胜率, 非保证; 不自动下单"
 }
