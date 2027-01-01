@@ -638,3 +638,200 @@ Size: 777394
 MD5sum: 0d9d138f94aa5ed493275437c4963978
 SHA1: 0dff0a69417dfdb65f8c0620be52d1005072bbdc
 SHA256: 32fb7975c7ca0024ca85bacedd30b7d2d6cf589b2a18f52f32b0408e0db90712
+
+Package: com.wlop.filza
+Name: Filza文件管理器
+Version: 4.0.1-4~roothide
+Architecture: iphoneos-arm64e
+Section: 系统增强
+Maintainer: wlop
+Author: TIGI Software
+Sponsor: wlop
+Pre-Depends: patches-com.tigisoftware.filza64bit(= 4.0.1-4~roothide)
+Recommends: zip, unzip, gzip, p7zip, unrar, xz-utils
+Conflicts: com.tigisoftware.filza64bit, com.tigisoftware.filza, com.tigisoftware.filza39
+Icon: https://wlop00123.github.io/wlop-repo/icons/filza.png
+Description: Filza 文件管理器，浏览编辑系统文件、解压、终端等。原作者 TIGI Software。
+Filename: debs/com.wlop.filza_4.0.1-4~roothide_iphoneos-arm64e.deb
+Size: 6972708
+MD5sum: 5ef296da150d69ef46002cd37ac718a3
+SHA1: dd87468f285917165779f8a0a367996778f6a28c
+SHA256: 56b49806d888ac52cd2b5a0f453e62ad93f7fabeb0f81573bc3c6de51e457019
+
+Package: roothide.patches.filza
+Name: Filza补丁依赖
+Version: 0.6-1
+Architecture: iphoneos-arm64e
+Section: 系统依赖
+Maintainer: wlop
+Author: roothide
+Sponsor: wlop
+Depends: com.roothide.patchloader
+Recommends: com.wlop.filza (= 4.0.1-4~roothide)
+Conflicts: com.wlop.filza (>> 4.0.1-4~roothide), com.wlop.filza (<< 4.0.1-4~roothide)
+Provides: patches-com.tigisoftware.filza64bit(= 4.0.1-4~roothide)
+Installed-Size: 284
+Description: Filza 在 roothide 环境下的动态补丁依赖，Filza 文件管理器需要。原作者 roothide。
+Filename: debs/roothide.patches.filza_0.6-1_iphoneos-arm64e.deb
+Size: 36250
+MD5sum: 6dfe6860b5a50521e5135353929e7353
+SHA1: 0f4667233b633af635eb0d7be6b3f770a71c0bf1
+SHA256: 0618c6f3e8891dbed3710112130f9701c8cf9fa72738cd7c00e36b3c8055c578
+
+Package: com.roothide.patchloader
+Name: PatchLoader补丁加载依赖
+Version: 0.0.8
+Architecture: iphoneos-arm64e
+Section: 系统依赖
+Maintainer: wlop
+Author: roothide
+Sponsor: wlop
+Installed-Size: 132
+Description: roothide 动态补丁加载器依赖，Filza 补丁需要。原作者 roothide。
+Filename: debs/com.roothide.patchloader_0.0.8_iphoneos-arm64e.deb
+Size: 4020
+MD5sum: baff52ddbeb6998d8e39048da047acda
+SHA1: bd22a6c48ab57b7bdcbfb805743b3172c8192d18
+SHA256: fb4986059b20218518e26fe6a66dede0e0608af4c4ce79b51f00233f9f314645
+
+Package: zip
+Name: zip压缩依赖
+Version: 3.0-12
+Architecture: iphoneos-arm64e
+Section: 系统依赖
+Maintainer: wlop
+Author: RootHide
+Sponsor: wlop
+Depends: roothide (>= 0.0.6), libiosexec1 (>= 1.3.1)
+Installed-Size: 592
+Description: ZIP 压缩工具依赖，Filza 压缩文件需要。来源 roothide 官方 Procursus 源。
+Filename: debs/zip_3.0-12_iphoneos-arm64e.deb
+Size: 158310
+MD5sum: cbbae3d15427b4ed7f32ea4b3dca231d
+SHA1: 330df7fe63056c4e805215e772227e453d39d771
+SHA256: ee7a30ce7754a71d6dc82b5c34889447abefe0e2392432614d46e7ac754a436a
+
+Package: unzip
+Name: unzip解压依赖
+Version: 6.0-28
+Architecture: iphoneos-arm64e
+Section: 系统依赖
+Maintainer: wlop
+Author: RootHide
+Sponsor: wlop
+Depends: roothide (>= 0.0.6), libiosexec1 (>= 1.3.1)
+Installed-Size: 620
+Description: ZIP 解压工具依赖，Filza 解压文件需要。来源 roothide 官方 Procursus 源。
+Filename: debs/unzip_6.0-28_iphoneos-arm64e.deb
+Size: 148730
+MD5sum: 2acbaa691e3ce701bc66789e13ac5731
+SHA1: 21f5f684f89a7ba3dbd8e597546340d78fee41a3
+SHA256: 4431dee5d6dfca9402ee7caa27f7ab6b30b66d644d97cfe872d66af1ca938707
+
+Package: gzip
+Name: gzip压缩依赖
+Version: 1.12
+Architecture: iphoneos-arm64e
+Section: 系统依赖
+Maintainer: wlop
+Author: RootHide
+Sponsor: wlop
+Depends: roothide (>= 0.0.6), libiosexec1 (>= 1.3.1)
+Installed-Size: 324
+Description: gzip 压缩工具依赖，Filza 解压文件需要。来源 roothide 官方 Procursus 源。
+Filename: debs/gzip_1.12_iphoneos-arm64e.deb
+Size: 112858
+MD5sum: b37daf7a23e88806770054a373f2388d
+SHA1: 4e31e21abeb8affb86c33cedbbdd23e8e7ffefea
+SHA256: 9fd22ae4244cb6a86eb3559385b8618ef19a52dcef2bb2d7f105d72294ba5787
+
+Package: p7zip
+Name: p7zip解压依赖
+Version: 17.04
+Architecture: iphoneos-arm64e
+Section: 系统依赖
+Maintainer: wlop
+Author: RootHide
+Sponsor: wlop
+Depends: roothide (>= 0.0.7), libiosexec1 (>= 1.3.1)
+Installed-Size: 9764
+Description: 7z 压缩解压工具依赖，Filza 解压文件需要。来源 roothide 官方 Procursus 源。
+Filename: debs/p7zip_17.04_iphoneos-arm64e.deb
+Size: 4355020
+MD5sum: 1c6416f880b797f8e7ebcf4d282acc1f
+SHA1: 80574a556eb74575e2189adb58c93d8319deb185
+SHA256: 1ff6f103cd8f8a69b836ebe794775fefa3fdff02ea9290b42db7cec32043a033
+
+Package: unrar
+Name: unrar解压依赖
+Version: 6.2.6
+Architecture: iphoneos-arm64e
+Section: 系统依赖
+Maintainer: wlop
+Author: RootHide
+Sponsor: wlop
+Depends: roothide (>= 0.0.6), libiosexec1 (>= 1.3.1)
+Installed-Size: 420
+Description: RAR 解压工具依赖，Filza 解压文件需要。来源 roothide 官方 Procursus 源。
+Filename: debs/unrar_6.2.6_iphoneos-arm64e.deb
+Size: 194700
+MD5sum: 95b5d743cf83b180fffc278d6b636c4b
+SHA1: 98fffcd90bc30395aaa7835b62ff275366205efc
+SHA256: 80bf7410b3ca1712e3210dafced2c016560fda4bba1afd3e9f422a1ef95a1919
+
+Package: xz-utils
+Name: xz-utils解压依赖
+Version: 5.4.1
+Architecture: iphoneos-arm64e
+Section: 系统依赖
+Maintainer: wlop
+Author: RootHide
+Sponsor: wlop
+Depends: roothide (>= 0.0.6), libiosexec1 (>= 1.3.1), liblzma5 (>= 5.4.1), libintl8
+Conflicts: xz (<<1:0), lzma (<<3:0)
+Provides: xz (=1:0), lzma (=3:0)
+Replaces: xz, lzma
+Installed-Size: 888
+Description: XZ 压缩解压工具依赖，Filza 解压文件需要。来源 roothide 官方 Procursus 源。
+Filename: debs/xz-utils_5.4.1_iphoneos-arm64e.deb
+Size: 214406
+MD5sum: 62c0064a2ce7463680fa9643cbcd2fd0
+SHA1: b982dc7da2b3e14298da1b72273aa1c73561a8e4
+SHA256: b35b89ebe4dc609e66943f8197becc1890ae5e09294255075b9924324768e280
+
+Package: liblzma5
+Name: liblzma5依赖
+Version: 5.4.1
+Architecture: iphoneos-arm64e
+Section: 系统依赖
+Maintainer: wlop
+Author: RootHide
+Sponsor: wlop
+Depends: roothide (>= 0.0.6), libiosexec1 (>= 1.3.1)
+Conflicts: xz (<<1:0), lzma (<<3:0)
+Replaces: xz, lzma
+Installed-Size: 232
+Description: XZ/LZMA 压缩库依赖，xz-utils 需要。来源 roothide 官方 Procursus 源。
+Filename: debs/liblzma5_5.4.1_iphoneos-arm64e.deb
+Size: 115222
+MD5sum: 0a3f90930d9d57118080cb73ded9a527
+SHA1: b28c47aed46bba33289f3652eb36726ed09a407a
+SHA256: e5023910db30297efa8259acaf754f7167cc53c79ddb53b0f25b1f5fc3444917
+
+Package: libintl8
+Name: libintl8依赖
+Version: 0.21.1
+Architecture: iphoneos-arm64e
+Section: 系统依赖
+Maintainer: wlop
+Author: RootHide
+Sponsor: wlop
+Depends: roothide (>= 0.0.6), libiosexec1 (>= 1.3.1)
+Installed-Size: 156
+Description: 国际化字符串库依赖，xz-utils 需要。来源 roothide 官方 Procursus 源。
+Filename: debs/libintl8_0.21.1_iphoneos-arm64e.deb
+Size: 63680
+MD5sum: 995632d8b850de6d05291521adc36b35
+SHA1: c37571e47e30468b3d08d495e6a609502bd2734e
+SHA256: d70da53af5db129c5bcc94ed38ff2408201ab6f72c0d155a1bfa82ef085d1ce1
+
