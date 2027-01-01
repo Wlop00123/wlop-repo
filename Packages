@@ -621,3 +621,20 @@ MD5sum: 0ff03ea4d74c9e4bf48f8970e38a8f48
 SHA1: a1f04900eb8c4ea1dbc7c35bcdf547dfab745ff5
 SHA256: d0478c195559006a1fec9160b14e305258e4e694be6df26bb478b970bcb8efc1
 
+Package: com.wlop.pkq
+Name: 皮卡丘注销动画
+Version: 1.0-1
+Architecture: iphoneos-arm64e
+Section: 系统增强
+Maintainer: wlop
+Author: wkk
+Sponsor: wlop
+Pre-Depends: rootless-compat (>= 0.9)
+Conflicts: com.wkk.pkq
+Icon: https://wlop00123.github.io/wlop-repo/icons/pkq.png
+Description: 皮卡丘注销动画，仅支持无根/隐根越狱。先挂载注销动画路径 /System/Library/PrivateFrameworks/BackBoardServices.framework/ 再安装本插件，重启 SpringBoard 后注销即可看到动态皮卡丘。原作者 wkk。
+Filename: debs/com.wlop.pkq_1.0-1_iphoneos-arm64e.deb
+Size: 777394
+MD5sum: 0d9d138f94aa5ed493275437c4963978
+SHA1: 0dff0a69417dfdb65f8c0620be52d1005072bbdc
+SHA256: 32fb7975c7ca0024ca85bacedd30b7d2d6cf589b2a18f52f32b0408e0db90712
