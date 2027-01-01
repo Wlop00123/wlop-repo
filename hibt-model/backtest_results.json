@@ -6714,5 +6714,368 @@
     "oof_n": 3449
    }
   }
+ },
+ "kalshi_consensus_pure": {
+  "strategy": "kalshi_consensus_pure",
+  "components": [
+   "momentum_60s",
+   "previous_horizon_result",
+   "trend_ma5_ma20_substitute_for_orderbook_skew"
+  ],
+  "rule": "majority direction when >=2/3 agree; no model probability",
+  "sweet_spot": {
+   "range_cents": [
+    35,
+    57
+   ],
+   "payout_rate": 80.0,
+   "implied_price_cents": 55.56,
+   "in_sweet_spot": true,
+   "note": "固定80%支付率隐含价55.56c恒在甜区, 回测中过滤不剔除; 实盘支付率<75.44%时隐含价>57c会被过滤"
+  },
+  "remaining_rule": "Kalshi至少剩3分钟; HiBT滚动开仓剩余=周期>=3分钟恒满足",
+  "note": "60天1m BTC+ETH, 不重叠样本, 支付80%保本55.56%; 纯规则无训练/无校准",
+  "horizons": {
+   "3": {
+    "pure_consensus_2of3_sweet": {
+     "n": 57264,
+     "coverage": 0.9957,
+     "win_rate": 0.4769,
+     "win_ci95": [
+      0.4728,
+      0.481
+     ],
+     "ev_per_trade": -0.1416
+    },
+    "pure_consensus_3of3": {
+     "n": 21454,
+     "coverage": 0.373,
+     "win_rate": 0.4634,
+     "win_ci95": [
+      0.4567,
+      0.4701
+     ],
+     "ev_per_trade": -0.1659
+    },
+    "pure_consensus_exactly_2of3": {
+     "n": 35810,
+     "coverage": 0.6227,
+     "win_rate": 0.4849,
+     "win_ci95": [
+      0.4797,
+      0.4901
+     ],
+     "ev_per_trade": -0.1271
+    },
+    "momentum_alone": {
+     "n": 57071,
+     "coverage": 0.9924,
+     "win_rate": 0.4911,
+     "win_ci95": [
+      0.487,
+      0.4952
+     ],
+     "ev_per_trade": -0.116
+    },
+    "previous_alone": {
+     "n": 57388,
+     "coverage": 0.9979,
+     "win_rate": 0.4781,
+     "win_ci95": [
+      0.474,
+      0.4821
+     ],
+     "ev_per_trade": -0.1395
+    },
+    "trend_alone": {
+     "n": 57507,
+     "coverage": 0.9999,
+     "win_rate": 0.48,
+     "win_ci95": [
+      0.4759,
+      0.484
+     ],
+     "ev_per_trade": -0.1361
+    },
+    "samples": 57510,
+    "by_symbol": {
+     "BTCUSDT": {
+      "n": 28631,
+      "coverage": 0.9957,
+      "win_rate": 0.479,
+      "win_ci95": [
+       0.4732,
+       0.4848
+      ],
+      "ev_per_trade": -0.1378
+     },
+     "ETHUSDT": {
+      "n": 28633,
+      "coverage": 0.9958,
+      "win_rate": 0.4747,
+      "win_ci95": [
+       0.4689,
+       0.4805
+      ],
+      "ev_per_trade": -0.1455
+     }
+    }
+   },
+   "5": {
+    "pure_consensus_2of3_sweet": {
+     "n": 34360,
+     "coverage": 0.9958,
+     "win_rate": 0.4766,
+     "win_ci95": [
+      0.4714,
+      0.4819
+     ],
+     "ev_per_trade": -0.1421
+    },
+    "pure_consensus_3of3": {
+     "n": 13504,
+     "coverage": 0.3914,
+     "win_rate": 0.4613,
+     "win_ci95": [
+      0.4529,
+      0.4697
+     ],
+     "ev_per_trade": -0.1697
+    },
+    "pure_consensus_exactly_2of3": {
+     "n": 20856,
+     "coverage": 0.6044,
+     "win_rate": 0.4866,
+     "win_ci95": [
+      0.4798,
+      0.4934
+     ],
+     "ev_per_trade": -0.1242
+    },
+    "momentum_alone": {
+     "n": 34221,
+     "coverage": 0.9917,
+     "win_rate": 0.4878,
+     "win_ci95": [
+      0.4825,
+      0.4931
+     ],
+     "ev_per_trade": -0.122
+    },
+    "previous_alone": {
+     "n": 34452,
+     "coverage": 0.9984,
+     "win_rate": 0.4809,
+     "win_ci95": [
+      0.4757,
+      0.4862
+     ],
+     "ev_per_trade": -0.1343
+    },
+    "trend_alone": {
+     "n": 34505,
+     "coverage": 1.0,
+     "win_rate": 0.4776,
+     "win_ci95": [
+      0.4723,
+      0.4828
+     ],
+     "ev_per_trade": -0.1404
+    },
+    "samples": 34506,
+    "by_symbol": {
+     "BTCUSDT": {
+      "n": 17193,
+      "coverage": 0.9965,
+      "win_rate": 0.4755,
+      "win_ci95": [
+       0.468,
+       0.483
+      ],
+      "ev_per_trade": -0.1441
+     },
+     "ETHUSDT": {
+      "n": 17167,
+      "coverage": 0.995,
+      "win_rate": 0.4778,
+      "win_ci95": [
+       0.4703,
+       0.4853
+      ],
+      "ev_per_trade": -0.14
+     }
+    }
+   },
+   "10": {
+    "pure_consensus_2of3_sweet": {
+     "n": 17212,
+     "coverage": 0.9977,
+     "win_rate": 0.4765,
+     "win_ci95": [
+      0.469,
+      0.4839
+     ],
+     "ev_per_trade": -0.1424
+    },
+    "pure_consensus_3of3": {
+     "n": 7718,
+     "coverage": 0.4474,
+     "win_rate": 0.4601,
+     "win_ci95": [
+      0.449,
+      0.4712
+     ],
+     "ev_per_trade": -0.1718
+    },
+    "pure_consensus_exactly_2of3": {
+     "n": 9494,
+     "coverage": 0.5503,
+     "win_rate": 0.4898,
+     "win_ci95": [
+      0.4797,
+      0.4998
+     ],
+     "ev_per_trade": -0.1184
+    },
+    "momentum_alone": {
+     "n": 17118,
+     "coverage": 0.9922,
+     "win_rate": 0.4857,
+     "win_ci95": [
+      0.4783,
+      0.4932
+     ],
+     "ev_per_trade": -0.1257
+    },
+    "previous_alone": {
+     "n": 17231,
+     "coverage": 0.9988,
+     "win_rate": 0.4771,
+     "win_ci95": [
+      0.4697,
+      0.4846
+     ],
+     "ev_per_trade": -0.1412
+    },
+    "trend_alone": {
+     "n": 17252,
+     "coverage": 1.0,
+     "win_rate": 0.4782,
+     "win_ci95": [
+      0.4708,
+      0.4857
+     ],
+     "ev_per_trade": -0.1392
+    },
+    "samples": 17252,
+    "by_symbol": {
+     "BTCUSDT": {
+      "n": 8607,
+      "coverage": 0.9978,
+      "win_rate": 0.4798,
+      "win_ci95": [
+       0.4693,
+       0.4904
+      ],
+      "ev_per_trade": -0.1363
+     },
+     "ETHUSDT": {
+      "n": 8605,
+      "coverage": 0.9976,
+      "win_rate": 0.4731,
+      "win_ci95": [
+       0.4626,
+       0.4837
+      ],
+      "ev_per_trade": -0.1484
+     }
+    }
+   },
+   "30": {
+    "pure_consensus_2of3_sweet": {
+     "n": 5738,
+     "coverage": 0.9983,
+     "win_rate": 0.4859,
+     "win_ci95": [
+      0.473,
+      0.4988
+     ],
+     "ev_per_trade": -0.1254
+    },
+    "pure_consensus_3of3": {
+     "n": 2198,
+     "coverage": 0.3824,
+     "win_rate": 0.4813,
+     "win_ci95": [
+      0.4605,
+      0.5022
+     ],
+     "ev_per_trade": -0.1336
+    },
+    "pure_consensus_exactly_2of3": {
+     "n": 3540,
+     "coverage": 0.6159,
+     "win_rate": 0.4887,
+     "win_ci95": [
+      0.4723,
+      0.5052
+     ],
+     "ev_per_trade": -0.1203
+    },
+    "momentum_alone": {
+     "n": 5712,
+     "coverage": 0.9937,
+     "win_rate": 0.4993,
+     "win_ci95": [
+      0.4863,
+      0.5123
+     ],
+     "ev_per_trade": -0.1013
+    },
+    "previous_alone": {
+     "n": 5746,
+     "coverage": 0.9997,
+     "win_rate": 0.4878,
+     "win_ci95": [
+      0.4749,
+      0.5007
+     ],
+     "ev_per_trade": -0.1219
+    },
+    "trend_alone": {
+     "n": 5748,
+     "coverage": 1.0,
+     "win_rate": 0.4845,
+     "win_ci95": [
+      0.4716,
+      0.4974
+     ],
+     "ev_per_trade": -0.1279
+    },
+    "samples": 5748,
+    "by_symbol": {
+     "BTCUSDT": {
+      "n": 2868,
+      "coverage": 0.9979,
+      "win_rate": 0.4969,
+      "win_ci95": [
+       0.4786,
+       0.5152
+      ],
+      "ev_per_trade": -0.1056
+     },
+     "ETHUSDT": {
+      "n": 2870,
+      "coverage": 0.9986,
+      "win_rate": 0.4749,
+      "win_ci95": [
+       0.4567,
+       0.4932
+      ],
+      "ev_per_trade": -0.1452
+     }
+    }
+   }
+  }
  }
 }
