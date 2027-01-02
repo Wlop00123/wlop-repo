@@ -915,3 +915,59 @@ Size: 63680
 MD5sum: 995632d8b850de6d05291521adc36b35
 SHA1: c37571e47e30468b3d08d495e6a609502bd2734e
 SHA256: d70da53af5db129c5bcc94ed38ff2408201ab6f72c0d155a1bfa82ef085d1ce1
+
+Package: com.wlop.touchviz
+Name: Touch-Viz触摸轨迹
+Version: 2.8-1
+Architecture: iphoneos-arm64
+Description: 显示触摸屏幕的轨迹，带拖尾效果，做教程时让别人知道你点的哪里。
+Maintainer: wlop
+Author: Lessica
+Sponsor: wlop
+Icon: https://wlop00123.github.io/wlop-repo/icons/touchvis.png
+Section: 系统增强
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.Axs.touchvis
+Filename: debs/com.wlop.touchviz_2.8-1_iphoneos-arm64.deb
+Size: 739870
+MD5sum: 7c3e0a7461460e2f1b60b8fe2c227102
+SHA1: b373a0b59811ed40fe356f7e0dc66b58fa9cb6c1
+SHA256: f54c7b7053817c90fab174e82c0c961662cefaa200f7485328e53a9b6a91ac2d
+
+Package: com.wlop.blurrybadges
+Name: BlurryBadges角标颜色自适应
+Version: 1.5.3
+Architecture: iphoneos-arm64
+Description: 角标颜色自适应，APP是什么颜色，通知角标就是什么颜色。
+Maintainer: wlop
+Author: PoomSmart
+Sponsor: wlop
+Icon: https://wlop00123.github.io/wlop-repo/icons/blurrybadges.png
+Section: 系统增强
+Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
+Conflicts: byg.iosios.net.blurrybadges, org.thebigboss.blurrybadges, com.spicat.blurrybadges
+Installed-Size: 436
+Filename: debs/com.wlop.blurrybadges_1.5.3_iphoneos-arm64.deb
+Size: 43352
+MD5sum: 028c25eba7c6ccb9fa3ae3f687d49786
+SHA1: 7f4c60e2cc9d2671c3fc3a1e11c41f5def57f475
+SHA256: 7e5bab9b9599878efd9450f16599ad7a049904470d40023782bbd10f6fb710a9
+
+Package: com.wlop.atria
+Name: Atria桌面自定义布局
+Version: 2.2.1
+Architecture: iphoneos-arm64
+Description: 自定义桌面图标布局，5×5、4×4都可以，还可以缩小图标大小，美化桌面。三击桌面进入设置。
+Maintainer: wlop
+Author: Acreson
+Sponsor: wlop
+Icon: https://wlop00123.github.io/wlop-repo/icons/atria.png
+Section: 系统增强
+Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader, ws.hbang.alderis (>= 1.1)
+Conflicts: acreson.rootless.cj.atria, com.irepo.boxy4, me.kritanta.homepluspro
+Installed-Size: 724
+Filename: debs/com.wlop.atria_2.2.1_iphoneos-arm64.deb
+Size: 152738
+MD5sum: 19d16773686054434be99cec500ead8e
+SHA1: 6f50378531c9ed90358c33dcd5dfc796732c5e85
+SHA256: bf95f32a5484fbb234e267b54766cb17c4aef9a435911a9ab8f224c99ec5fd8e
