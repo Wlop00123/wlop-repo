@@ -516,6 +516,46 @@ MD5sum: ecd5a352aab6925ebd8cd866b041f11f
 SHA1: cd12aa744db080820c8798c9b4afbca1fc48c8c8
 SHA256: 769f2bac67662371dbf8f2cd9eff8b792ef18df57c37938712868c773a14c3e7
 
+Package: dev.px86.encore-lite
+Name: Encore Lite低系统装新应用
+Version: 0.7.0
+Architecture: iphoneos-arm64e
+Section: 系统增强
+Maintainer: wlop
+Author: px86
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Description: 运行需要更高 iOS 版本的 App Store 应用，最高支持到 iOS 27。像平常一样从 App Store 获取应用，Encore Lite 会让 iPhone 能安装它，并在手机上适配好让它打开。每次安装或更新后需要等一会儿适配，提前打开应用会提示。不是所有应用都能用。原作者 px86。
+Sponsor: wlop
+Icon: https://wlop00123.github.io/wlop-repo/icons/encore-lite.png
+Installed-Size: 99216
+Filename: debs/dev.px86.encore-lite_0.7.0_iphoneos-arm64e.deb
+Size: 12991908
+MD5sum: c33b35357dd2aa6489fe8db82dc2a35c
+SHA1: 754363a62c2eb66173f78233c63bb8151b2123e2
+SHA256: 2d196f9fb46f2a3c38b53a2726e035f18418226a290f0a6951041de38a22adb2
+
+Package: dev.px86.encore-lite
+Name: Encore Lite低系统装新应用
+Version: 0.7.1
+Architecture: iphoneos-arm64e
+Section: 系统增强
+Maintainer: wlop
+Author: px86
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Description: 运行需要更高 iOS 版本的 App Store 应用，最高支持到 iOS 27。像平常一样从 App Store 获取应用，Encore Lite 会让 iPhone 能安装它，并在手机上适配好让它打开。每次安装或更新后需要等一会儿适配，提前打开应用会提示。不是所有应用都能用。原作者 px86。
+Sponsor: wlop
+Icon: https://wlop00123.github.io/wlop-repo/icons/encore-lite.png
+Installed-Size: 99216
+Filename: debs/dev.px86.encore-lite_0.7.1_iphoneos-arm64e.deb
+Size: 12983564
+MD5sum: cd14260ee11495ff75115b1ad36ac655
+SHA1: c2b0b859e02640faef7f1e065946ae00b85d5ec6
+SHA256: cb4d48586fa22bfe4b8db87a5bba125e2e5671c7e0e9bb2d5e985d490ca01fb8
+
 Package: com.wlop.mobileuse
 Name: Mobile Use智能体操控
 Version: 1.1
@@ -875,4 +915,3 @@ Size: 63680
 MD5sum: 995632d8b850de6d05291521adc36b35
 SHA1: c37571e47e30468b3d08d495e6a609502bd2734e
 SHA256: d70da53af5db129c5bcc94ed38ff2408201ab6f72c0d155a1bfa82ef085d1ce1
-
